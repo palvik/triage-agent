@@ -1,0 +1,30 @@
+{
+  "case_id": "ca32b117f",
+  "commit": "ca32b117f5be3db65011c00ce3712e248e42bc71",
+  "subject": "fix: close dribbled response body stream",
+  "expected_category": "PRODUCT",
+  "buggy_files": [
+    "wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java"
+  ],
+  "tests_run": {
+    "": [
+      "com.github.tomakehurst.wiremock.ResponseDribbleAcceptanceTest"
+    ]
+  },
+  "totals": {
+    "tests": 4,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "class": "com.github.tomakehurst.wiremock.ResponseDribbleAcceptanceTest",
+      "test": "closesTheBodyStreamOfADribbledResponse()",
+      "kind": "failure",
+      "type": "org.awaitility.core.ConditionTimeoutException",
+      "message": "org.awaitility.core.ConditionTimeoutException: Condition with alias 'body streams opened but never closed' didn't complete within 10 seconds because lambda expression in org.awaitility.core.ConditionFactory expected <0> but was <1>."
+    }
+  ],
+  "usable": true
+}

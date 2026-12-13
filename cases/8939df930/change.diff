@@ -1,0 +1,35 @@
+diff --git a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java
+index af35c86aa..30614912a 100644
+--- a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java
++++ b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java
+@@ -20,7 +20,6 @@ import com.github.tomakehurst.wiremock.store.BlobStore;
+ import java.io.ByteArrayInputStream;
+ import java.io.IOException;
+ import java.io.InputStream;
+-import java.io.PushbackInputStream;
+ import java.nio.charset.Charset;
+ import java.util.zip.GZIPInputStream;
+ 
+@@ -97,8 +96,6 @@ public class StreamSources {
+   }
+ 
+   private static class GzipDecompressingInputStreamSource implements InputStreamSource {
+-    private static final int GZIP_MAGIC_LENGTH = 2;
+-
+     private final InputStreamSource source;
+ 
+     private GzipDecompressingInputStreamSource(InputStreamSource source) {
+@@ -112,12 +109,7 @@ public class StreamSources {
+         if (sourceStream == null) {
+           return null;
+         }
+-
+-        // Data labelled gzip that isn't (e.g. a mislabelled request body) is passed through as-is
+-        PushbackInputStream peekable = new PushbackInputStream(sourceStream, GZIP_MAGIC_LENGTH);
+-        byte[] header = peekable.readNBytes(GZIP_MAGIC_LENGTH);
+-        peekable.unread(header);
+-        return Gzip.isGzipped(header) ? new GZIPInputStream(peekable) : peekable;
++        return new GZIPInputStream(sourceStream);
+       } catch (IOException e) {
+         return Exceptions.throwUnchecked(e, InputStream.class);
+       }

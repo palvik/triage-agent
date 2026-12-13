@@ -1,0 +1,45 @@
+{
+  "case_id": "8939df930",
+  "commit": "8939df930113f7434f7e2c64d4d411ece9e6b628",
+  "subject": "Merge pull request #3682 from wiremock/fix-tolerate-mislabelled-gzip-request-body",
+  "expected_category": "PRODUCT",
+  "buggy_files": [
+    "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java"
+  ],
+  "tests_run": {
+    "": [
+      "com.github.tomakehurst.wiremock.GzipAcceptanceTest",
+      "com.github.tomakehurst.wiremock.common.entity.EntityTest"
+    ]
+  },
+  "totals": {
+    "tests": 19,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "class": "com.github.tomakehurst.wiremock.common.entity.EntityTest",
+      "test": "leavesDataUnchangedWhenLabelledGzipButNotGzipped()",
+      "kind": "failure",
+      "type": "java.util.zip.ZipException",
+      "message": "java.util.zip.ZipException: Not in GZIP format"
+    },
+    {
+      "class": "com.github.tomakehurst.wiremock.common.entity.EntityTest",
+      "test": "decompressesEmptyDataLabelledGzipToEmptyData()",
+      "kind": "failure",
+      "type": "java.io.EOFException",
+      "message": "java.io.EOFException"
+    },
+    {
+      "class": "com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding",
+      "test": "acceptsAndLogsRequestLabelledGzipWhoseBodyIsNotGzipped()",
+      "kind": "failure",
+      "type": "java.lang.AssertionError",
+      "message": "java.lang.AssertionError: \r\nExpected: is \"response body\"\r\n     but: was \"<html>\\n<head>\\n<meta http-equiv=\\\"Content-Type\\\" content=\\\"text/html;charset=ISO-8859-1\\\"/>\\n<title>Error 500 java.util.zip.ZipException: Not in GZIP format</title>\\n</head>\\n<body>\\n<h2>HTTP ERROR 500 java.util.zip.ZipExcepti"
+    }
+  ],
+  "usable": true
+}

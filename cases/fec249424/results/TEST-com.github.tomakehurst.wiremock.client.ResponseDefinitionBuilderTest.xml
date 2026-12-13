@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" tests="10" skipped="0" failures="1" errors="0" timestamp="2026-12-10T17:20:08.006Z" hostname="PAVELM-NB" time="1.588">
+  <properties/>
+  <testcase name="responseDefinitionBuilderWithGzipDisabled()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.362"/>
+  <testcase name="proxyResponseDefinitionWithoutProxyInformationIsNotInResponseDefinition()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.026"/>
+  <testcase name="likeShouldCreateCompleteResponseDefinitionCopy()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.028"/>
+  <testcase name="proxyResponseDefinitionWithExtraInformationIsInResponseDefinitionWithJsonBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="1.025"/>
+  <testcase name="proxyResponseDefinitionWithExtraInformationIsInResponseDefinition()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.002"/>
+  <testcase name="proxyResponseDefinitionWithExtraInformationIsInResponseDefinitionWithBinaryBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.002"/>
+  <testcase name="proxyResponseDefinitionWithoutProxyInformationIsNotInResponseDefinitionWithJsonBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.002"/>
+  <testcase name="withTransformerParameterShouldAcceptANullValue()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.018">
+    <failure message="java.lang.NullPointerException" type="java.lang.NullPointerException">java.lang.NullPointerException
+	at java.base/java.util.Objects.requireNonNull(Objects.java:233)
+	at java.base/java.util.ImmutableCollections$Map1.&lt;init&gt;(ImmutableCollections.java:1112)
+	at java.base/java.util.Map.of(Map.java:1365)
+	at com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilder.withTransformerParameter(ResponseDefinitionBuilder.java:161)
+	at com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest.withTransformerParameterShouldAcceptANullValue(ResponseDefinitionBuilderTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="proxyResponseDefinitionWithoutProxyInformationIsNotInResponseDefinitionWithBinaryBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.002"/>
+  <testcase name="withTransformerParameterShouldNotChangeOriginalTransformerParametersValue()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.011"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.ParametersTest" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-12-10T17:20:07.953Z" hostname="PAVELM-NB" time="1.593">
+  <properties/>
+  <testcase name="convertsParametersToAnObject()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="1.418"/>
+  <testcase name="convertsToParametersFromAnObject()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="0.054"/>
+  <testcase name="deepMergesParameters()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="0.003"/>
+  <testcase name="oneAcceptsANullValue()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="0.012">
+    <failure message="java.lang.NullPointerException" type="java.lang.NullPointerException">java.lang.NullPointerException
+	at java.base/java.util.Objects.requireNonNull(Objects.java:233)
+	at java.base/java.util.ImmutableCollections$Map1.&lt;init&gt;(ImmutableCollections.java:1112)
+	at java.base/java.util.Map.of(Map.java:1365)
+	at com.github.tomakehurst.wiremock.extension.Parameters.one(Parameters.java:54)
+	at com.github.tomakehurst.wiremock.extension.ParametersTest.oneAcceptsANullValue(ParametersTest.java:53)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
