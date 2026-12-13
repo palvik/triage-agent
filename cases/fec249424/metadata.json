@@ -1,0 +1,47 @@
+{
+  "case_id": "fec249424",
+  "commit": "fec249424ea823c9e1285457c8b790bf46e2c77e",
+  "subject": "Merge pull request #3681 from alex-martel/fix-null-transformer-parameter-value",
+  "expected_category": "PRODUCT",
+  "buggy_files": [
+    "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java",
+    "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java"
+  ],
+  "tests_run": {
+    "": [
+      "com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest",
+      "com.github.tomakehurst.wiremock.extension.ParametersTest",
+      "org.wiremock.webhooks.WebhookDefinitionTest"
+    ]
+  },
+  "totals": {
+    "tests": 21,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "class": "com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest",
+      "test": "withTransformerParameterShouldAcceptANullValue()",
+      "kind": "failure",
+      "type": "java.lang.NullPointerException",
+      "message": "java.lang.NullPointerException"
+    },
+    {
+      "class": "com.github.tomakehurst.wiremock.extension.ParametersTest",
+      "test": "oneAcceptsANullValue()",
+      "kind": "failure",
+      "type": "java.lang.NullPointerException",
+      "message": "java.lang.NullPointerException"
+    },
+    {
+      "class": "org.wiremock.webhooks.WebhookDefinitionTest",
+      "test": "deserialisesExtraParametersWithNullValues()",
+      "kind": "failure",
+      "type": "com.github.tomakehurst.wiremock.common.JsonException",
+      "message": "com.github.tomakehurst.wiremock.common.JsonException: {\r\n  \"errors\" : [ {\r\n    \"code\" : 10,\r\n    \"source\" : {\r\n      \"pointer\" : \"/\"\r\n    },\r\n    \"title\" : \"Error parsing JSON\"\r\n  } ]\r\n}"
+    }
+  ],
+  "usable": true
+}

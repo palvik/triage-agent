@@ -1,0 +1,14 @@
+diff --git a/wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java b/wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java
+index 851037571..a24809ad6 100644
+--- a/wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java
++++ b/wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java
+@@ -380,8 +380,7 @@ public class WireMockHandlerDispatchingServlet extends HttpServlet {
+       HttpServletResponse httpServletResponse,
+       InputStream bodyStream,
+       ChunkedDribbleDelay chunkedDribbleDelay) {
+-    try (bodyStream;
+-        ServletOutputStream out = httpServletResponse.getOutputStream()) {
++    try (ServletOutputStream out = httpServletResponse.getOutputStream()) {
+       byte[] body = bodyStream.readAllBytes();
+ 
+       if (body.length < 1) {

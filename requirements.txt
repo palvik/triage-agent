@@ -1,0 +1,14 @@
+# Runtime
+langgraph>=0.6
+langgraph-checkpoint-sqlite>=2.0   # SqliteSaver (short-term memory) + SqliteStore (to check: index support)
+langchain-core>=0.3
+langchain-openai>=0.3              # ChatOpenAI + OpenAIEmbeddings (Store index)
+openai>=1.50
+pydantic>=2.7
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27                        # Jira REST client
+python-dotenv>=1.0
+
+# Dev
+pytest>=8

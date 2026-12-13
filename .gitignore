@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+cases/_worktrees/
+cases/*/gradle.log
+.pytest_cache/
+.idea/
+.vscode/
+*.sqlite
+*.sqlite3
+*.db
+data/

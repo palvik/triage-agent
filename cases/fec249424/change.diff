@@ -1,0 +1,34 @@
+diff --git a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java
+index aacca0ff1..8ce58c673 100644
+--- a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java
++++ b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java
+@@ -158,7 +158,7 @@ public class ResponseDefinitionBuilder {
+   }
+ 
+   public ResponseDefinitionBuilder withTransformerParameter(String name, Object value) {
+-    return withTransformerParameters(Collections.singletonMap(name, value));
++    return withTransformerParameters(Map.of(name, value));
+   }
+ 
+   public ResponseDefinitionBuilder withTransformer(
+diff --git a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java
+index fde7e4f21..9ea6aac9d 100644
+--- a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java
++++ b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java
+@@ -20,7 +20,6 @@ import static com.github.tomakehurst.wiremock.common.ParameterUtils.checkParamet
+ import com.fasterxml.jackson.annotation.JsonCreator;
+ import com.github.tomakehurst.wiremock.common.Json;
+ import com.github.tomakehurst.wiremock.common.Metadata;
+-import java.util.Collections;
+ import java.util.LinkedHashMap;
+ import java.util.Map;
+ import java.util.function.Consumer;
+@@ -52,7 +51,7 @@ public class Parameters extends Metadata {
+   }
+ 
+   public static Parameters one(String name, Object value) {
+-    return from(Collections.singletonMap(name, value));
++    return from(Map.of(name, value));
+   }
+ 
+   public static <T> Parameters of(T myData) {

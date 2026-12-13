@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.wiremock.webhooks.WebhookDefinitionTest" tests="7" skipped="0" failures="1" errors="0" timestamp="2026-12-10T17:20:08.108Z" hostname="PAVELM-NB" time="1.916">
+  <properties/>
+  <testcase name="deserialisesCorrectlyWhenBodyFileNameUsed()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="1.644"/>
+  <testcase name="deserialisesCorrectlyWhenStringBodyUsed()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="0.004"/>
+  <testcase name="deserialisesCorrectlyWhenBase64BodyUsed()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="0.005"/>
+  <testcase name="serialisesCorrectlyWhenStringBodyUsed()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="0.134"/>
+  <testcase name="deserialisesExtraParametersWithNullValues()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="0.025">
+    <failure message="com.github.tomakehurst.wiremock.common.JsonException: {&#13;&#10;  &quot;errors&quot; : [ {&#13;&#10;    &quot;code&quot; : 10,&#13;&#10;    &quot;source&quot; : {&#13;&#10;      &quot;pointer&quot; : &quot;/&quot;&#13;&#10;    },&#13;&#10;    &quot;title&quot; : &quot;Error parsing JSON&quot;&#13;&#10;  } ]&#13;&#10;}" type="com.github.tomakehurst.wiremock.common.JsonException">com.github.tomakehurst.wiremock.common.JsonException: {
+  &quot;errors&quot; : [ {
+    &quot;code&quot; : 10,
+    &quot;source&quot; : {
+      &quot;pointer&quot; : &quot;/&quot;
+    },
+    &quot;title&quot; : &quot;Error parsing JSON&quot;
+  } ]
+}
+	at com.github.tomakehurst.wiremock.common.JsonException.fromJackson(JsonException.java:65)
+	at com.github.tomakehurst.wiremock.common.Json.read(Json.java:78)
+	at org.wiremock.webhooks.WebhookDefinitionTest.deserialisesExtraParametersWithNullValues(WebhookDefinitionTest.java:199)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="deserialisesCorrectlyWhenJsonBodyUsed()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="0.005"/>
+  <testcase name="serialisesCorrectlyWhenBodyFileNameUsed()" classname="org.wiremock.webhooks.WebhookDefinitionTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
