@@ -9,5 +9,17 @@ Final project (Naya Junior AI Engineer): Test Failure Triage Agent for WireMock 
   `diff.py` (unified diff -> hunks), `grouping.py` (pass 1: stack-trace signature; pass 2: merge groups that
   point to the same diff hunk).
 - `python -m triage.cli cases/<id>` - show how a case's failures are grouped (`--json`, `--no-merge`, `--frames N`).
-- `tests/` - pytest: `.venv\Scripts\python -m pytest`.
+- `tests/` - pytest.
+
+## Python environment
+The agent runs in WSL2 Ubuntu: on Windows, Smart App Control blocks the `meteorjson` DLL that LangGraph needs.
+
+```bash
+python3 -m venv ~/venvs/triage-agent
+~/venvs/triage-agent/bin/pip install -r <(grep -v '^colorama==' requirements.lock | tr -d '\r')
+cd /mnt/c/dev/my/naya-final-project/triage-agent
+source ~/venvs/triage-agent/bin/activate
+python -m pytest -p no:cacheprovider
+python -m triage.cli cases/8939df930
+```
 - `.env.example` - Jira and OpenAI settings; copy to `.env`.
