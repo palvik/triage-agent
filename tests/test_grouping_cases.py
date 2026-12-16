@@ -61,6 +61,15 @@ def test_hunk_merge_points_to_the_reverted_hunk():
     assert len(merged.signatures) == 2
 
 
+def test_failure_and_group_order_is_the_same_on_every_os():
+    # "GzipAcceptanceTest" < "common" in plain string order; Windows Path sorting would put "common" first
+    run, hunks = load("8939df930")
+    assert [f.classname.rsplit(".", 1)[1] for f in run.failed] == [
+        "GzipAcceptanceTest$ChunkedTransferEncoding", "EntityTest", "EntityTest"
+    ]
+    assert [g.size for g in group_failures(run.failed, hunks)] == [1, 2]
+
+
 def test_group_ids_are_stable():
     run, hunks = load("fec249424")
     first = [g.id for g in group_failures(run.failed, hunks)]

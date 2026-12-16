@@ -1,19 +1,24 @@
-"""Tests for triage/graph.py (load_run -> group)."""
+"""Tests for triage/graph.py (load_run -> group -> classify). The LLM is a fake: no network, no cost."""
 from pathlib import Path
 
 import pytest
 
+from fakes import FakeLLM, make_verdict
 from triage.diff import Hunk
-from triage.graph import build_graph, group, load_run
+from triage.graph import build_graph, classify, group, load_run
 from triage.grouping import FailureGroup
 from triage.junit import TestRun
+from triage.verdict import FailureVerdict
 
 CASES = Path(__file__).resolve().parent.parent / "cases"
 
 
-def case_input(case_id: str) -> dict:
+def case_input(case_id: str, with_source: bool = False) -> dict:
     case = CASES / case_id
-    return {"results_dir": str(case / "results"), "diff_path": str(case / "change.diff")}
+    inp = {"results_dir": str(case / "results"), "diff_path": str(case / "change.diff")}
+    if with_source:
+        inp["source_root"] = str(CASES / "_worktrees" / case_id)
+    return inp
 
 
 # --- nodes, called directly -------------------------------------------------------------------
@@ -51,34 +56,79 @@ def test_group_returns_a_list_of_groups():
     assert all(isinstance(g, FailureGroup) for g in out["groups"])
 
 
+def test_classify_calls_the_llm_once_per_group_and_keys_by_group_id():
+    state = case_input("8939df930")
+    state.update(load_run(state))
+    state.update(group(state))
+    first, second = make_verdict(summary="first"), make_verdict(summary="second")
+    llm = FakeLLM(first, second)
+    out = classify(state, llm)
+    assert set(out) == {"verdicts"}
+    assert len(llm.calls) == len(state["groups"]) == 2
+    assert list(out["verdicts"]) == [g.id for g in state["groups"]]
+    assert [v.summary for v in out["verdicts"].values()] == ["first", "second"]
+
+
 # --- the compiled graph -----------------------------------------------------------------------
 
 
-def test_graph_shape_is_start_load_run_group_end():
-    edges = {(e.source, e.target) for e in build_graph().get_graph().edges}
-    assert edges == {("__start__", "load_run"), ("load_run", "group"), ("group", "__end__")}
+def test_graph_shape():
+    edges = {(e.source, e.target) for e in build_graph(FakeLLM()).get_graph().edges}
+    assert edges == {
+        ("__start__", "load_run"), ("load_run", "group"), ("group", "classify"), ("classify", "__end__")
+    }
 
 
 @pytest.mark.parametrize("case_id, failed, groups", [("ca32b117f", 1, 1), ("8939df930", 3, 2), ("fec249424", 3, 3)])
 def test_graph_on_golden_cases(case_id, failed, groups):
-    state = build_graph().invoke(case_input(case_id))
+    llm = FakeLLM()
+    state = build_graph(llm).invoke(case_input(case_id))
     assert len(state["run"].failed) == failed
     assert len(state["groups"]) == groups
     assert sum(g.size for g in state["groups"]) == failed  # every failure lands in exactly one group
+    assert len(llm.calls) == groups
+    assert set(state["verdicts"]) == {g.id for g in state["groups"]}
+    assert all(isinstance(v, FailureVerdict) for v in state["verdicts"].values())
+
+
+def test_graph_passes_source_root_to_the_prompt():
+    if not (CASES / "_worktrees" / "8939df930").is_dir():
+        pytest.skip("case worktree not present")
+    llm = FakeLLM()
+    build_graph(llm).invoke(case_input("8939df930", with_source=True))
+    human_texts = [messages[1].content for messages in llm.calls]
+    assert all("test source:" in text for text in human_texts)
+
+
+def test_graph_without_source_root_has_no_test_source():
+    llm = FakeLLM()
+    build_graph(llm).invoke(case_input("8939df930"))
+    assert not any("test source:" in messages[1].content for messages in llm.calls)
 
 
 def test_graph_keeps_input_fields():
     inp = case_input("ca32b117f")
-    state = build_graph().invoke(inp)
+    state = build_graph(FakeLLM()).invoke(inp)
     assert state["results_dir"] == inp["results_dir"] and state["diff_path"] == inp["diff_path"]
 
 
 def test_graph_without_diff_does_signature_grouping_only():
-    state = build_graph().invoke({"results_dir": str(CASES / "8939df930" / "results"), "diff_path": None})
+    state = build_graph(FakeLLM()).invoke({"results_dir": str(CASES / "8939df930" / "results"), "diff_path": None})
     assert len(state["groups"]) == 3
     assert all(g.hunks == [] for g in state["groups"])
 
 
 def test_graph_propagates_missing_folder_error(tmp_path):
+    llm = FakeLLM()
     with pytest.raises(FileNotFoundError):
-        build_graph().invoke({"results_dir": str(tmp_path / "nope"), "diff_path": None})
+        build_graph(llm).invoke({"results_dir": str(tmp_path / "nope"), "diff_path": None})
+    assert llm.calls == []
+
+
+def test_graph_propagates_llm_errors():
+    class BrokenLLM:
+        def invoke(self, messages):
+            raise RuntimeError("model unavailable")
+
+    with pytest.raises(RuntimeError, match="model unavailable"):
+        build_graph(BrokenLLM()).invoke(case_input("ca32b117f"))
