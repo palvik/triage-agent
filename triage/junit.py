@@ -69,9 +69,13 @@ def parse_report(path: Path) -> TestRun:
 
 
 def parse_reports(results_dir: Path) -> TestRun:
-    """Merge all TEST-*.xml reports of one run."""
+    """Merge all TEST-*.xml reports of one run.
+
+    Reports are read in plain string order of their file names: sorting Path objects is case-insensitive on
+    Windows and case-sensitive on Linux, which would give a different failure (and group) order per OS.
+    """
     total = TestRun()
-    for path in sorted(Path(results_dir).glob("TEST-*.xml")):
+    for path in sorted(Path(results_dir).glob("TEST-*.xml"), key=lambda p: p.name):
         run = parse_report(path)
         total.tests += run.tests
         total.failures += run.failures
