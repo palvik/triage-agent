@@ -1,0 +1,108 @@
+{
+  "summary": {
+    "cases": 3,
+    "groups": 6,
+    "group_accuracy": 1.0,
+    "cases_all_correct": 3,
+    "product_hunk_hits": "6/6",
+    "bug_drafts": 6,
+    "expected_bugs": 3,
+    "extra_bugs": 3,
+    "show_stopper_false_alarms": 2
+  },
+  "cases": [
+    {
+      "case": "8939df930",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "d48d7176",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": true,
+          "summary": "Change to GzipDecompressingInputStreamSource breaks handling of mislabelled gzip requests"
+        },
+        {
+          "group": "5d23aac4",
+          "tests": 2,
+          "category": "PRODUCT",
+          "confidence": 0.95,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": true,
+          "summary": "Decompression of mislabelled or empty gzip data fails due to removal of gzip header check"
+        }
+      ],
+      "bug_drafts": 2,
+      "expected_bugs": 1,
+      "extra_bugs": 1,
+      "show_stopper_false_alarms": 2
+    },
+    {
+      "case": "ca32b117f",
+      "expected": "PRODUCT",
+      "failed_tests": 1,
+      "groups": [
+        {
+          "group": "cabee372",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.95,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "summary": "Body stream is no longer closed in WireMockHandlerDispatchingServlet, causing resource leak"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "fec249424",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "b2e1d424",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "summary": "withTransformerParameter() breaks on null value due to Map.of() usage"
+        },
+        {
+          "group": "fad87733",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "summary": "Parameters.one() throws NullPointerException when given a null value due to Map.of usage"
+        },
+        {
+          "group": "6e8d21a8",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "summary": "Change from Collections.singletonMap to Map.of causes JSON parsing failure for null values"
+        }
+      ],
+      "bug_drafts": 3,
+      "expected_bugs": 1,
+      "extra_bugs": 2,
+      "show_stopper_false_alarms": 0
+    }
+  ]
+}

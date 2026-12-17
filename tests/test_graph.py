@@ -1,11 +1,12 @@
-"""Tests for triage/graph.py (load_run -> group -> classify). The LLM is a fake: no network, no cost."""
+"""Tests for triage/graph.py (load_run -> group -> classify -> propose_bugs). The LLM is a fake: no network, no cost."""
 from pathlib import Path
 
 import pytest
 
 from fakes import FakeLLM, make_verdict
 from triage.diff import Hunk
-from triage.graph import build_graph, classify, group, load_run
+from triage.bugs import BugDraft
+from triage.graph import build_graph, classify, group, load_run, propose_bugs
 from triage.grouping import FailureGroup
 from triage.junit import TestRun
 from triage.verdict import FailureVerdict
@@ -69,13 +70,37 @@ def test_classify_calls_the_llm_once_per_group_and_keys_by_group_id():
     assert [v.summary for v in out["verdicts"].values()] == ["first", "second"]
 
 
+def classified_state(case_id, *verdicts):
+    state = case_input(case_id)
+    state.update(load_run(state))
+    state.update(group(state))
+    state.update(classify(state, FakeLLM(*verdicts)))
+    return state
+
+
+def test_propose_bugs_makes_one_draft_per_group_in_group_order():
+    state = classified_state("8939df930", make_verdict(category="PRODUCT"), make_verdict(category="TEST"))
+    out = propose_bugs(state)
+    assert set(out) == {"drafts"}
+    assert all(isinstance(d, BugDraft) for d in out["drafts"])
+    assert [d.group_id for d in out["drafts"]] == [g.id for g in state["groups"]]
+    assert [d.project for d in out["drafts"]] == ["PROD", "AUT"]
+    assert all("run 8939df930" in d.description for d in out["drafts"])  # run name = case folder
+
+
+def test_propose_bugs_skips_unknown_verdicts():
+    state = classified_state("8939df930", make_verdict(category="UNKNOWN"), make_verdict(category="SYSTEM"))
+    assert [d.project for d in propose_bugs(state)["drafts"]] == ["SYS"]
+
+
 # --- the compiled graph -----------------------------------------------------------------------
 
 
 def test_graph_shape():
     edges = {(e.source, e.target) for e in build_graph(FakeLLM()).get_graph().edges}
     assert edges == {
-        ("__start__", "load_run"), ("load_run", "group"), ("group", "classify"), ("classify", "__end__")
+        ("__start__", "load_run"), ("load_run", "group"), ("group", "classify"),
+        ("classify", "propose_bugs"), ("propose_bugs", "__end__"),
     }
 
 
@@ -89,6 +114,7 @@ def test_graph_on_golden_cases(case_id, failed, groups):
     assert len(llm.calls) == groups
     assert set(state["verdicts"]) == {g.id for g in state["groups"]}
     assert all(isinstance(v, FailureVerdict) for v in state["verdicts"].values())
+    assert [d.group_id for d in state["drafts"]] == [g.id for g in state["groups"]]
 
 
 def test_graph_passes_source_root_to_the_prompt():

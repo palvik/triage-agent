@@ -1,10 +1,11 @@
-"""Triage graph (LangGraph): load_run -> group -> classify."""
+"""Triage graph (LangGraph): load_run -> group -> classify -> propose_bugs."""
 from functools import partial
 from pathlib import Path
 from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
 
+from triage.bugs import BugDraft, draft_bug
 from triage.classify import classify_group, make_llm
 from triage.diff import Hunk, parse_diff
 from triage.grouping import FailureGroup, group_failures
@@ -24,6 +25,8 @@ class TriageState(TypedDict):
     groups: list[FailureGroup]
     # filled by classify:
     verdicts: dict[str, FailureVerdict]
+    # filled by propose_bugs:
+    drafts: list[BugDraft]
 
 
 def load_run(state: TriageState) -> dict:
@@ -52,6 +55,17 @@ def classify(state: TriageState, llm) -> dict:
     return {"verdicts": verdicts}
 
 
+def propose_bugs(state: TriageState) -> dict:
+    run_name = Path(state["results_dir"]).parent.name
+    drafts = []
+    for g in state["groups"]:
+        verdict = state["verdicts"][g.id]
+        draft = draft_bug(g, verdict, state["hunks"], run_name)
+        if draft is not None:
+            drafts.append(draft)
+    return {"drafts": drafts}
+
+
 def build_graph(llm=None):
     if llm is None:
         llm = make_llm()
@@ -59,8 +73,10 @@ def build_graph(llm=None):
     builder.add_node("load_run", load_run)
     builder.add_node("group", group)
     builder.add_node("classify", partial(classify, llm=llm))
+    builder.add_node("propose_bugs", propose_bugs)
     builder.add_edge(START, "load_run")
     builder.add_edge("load_run", "group")
     builder.add_edge("group", "classify")
-    builder.add_edge("classify", END)
+    builder.add_edge("classify", "propose_bugs")
+    builder.add_edge("propose_bugs", END)
     return builder.compile()
