@@ -3,12 +3,14 @@
     python -m triage.run cases/8939df930                 # dry run: groups, verdicts, bug drafts
     python -m triage.run cases/8939df930 --jira          # + Jira: comment on duplicates, ask before new bugs
     python -m triage.run cases/8939df930 --jira --approval-mode none
+    python -m triage.run cases/8939df930 --allure        # + Allure results in out/allure-results/<case>
 
 Bug-opening policy, stage 1 (CLAUDE.md): a comment on an open duplicate is automatic; a new bug waits for
 the engineer's Approve (approval_mode=new_bugs, the default); a proposed show stopper is always asked.
 The approval here is a console prompt - a stand-in for the LangGraph interrupt + FastAPI endpoint.
 """
 import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -104,6 +106,8 @@ def main(argv=None) -> int:
     p.add_argument("--source-root", help="WireMock checkout for test sources (default: cases/_worktrees/<id>)")
     p.add_argument("--jira", action="store_true", help="act in Jira (default: dry run)")
     p.add_argument("--approval-mode", choices=APPROVAL_MODES, default="new_bugs")
+    p.add_argument("--allure", nargs="?", const="", metavar="DIR",
+                   help="write Allure results with the verdicts (default dir: out/allure-results/<case>)")
     args = p.parse_args(argv)
 
     load_dotenv()
@@ -112,16 +116,28 @@ def main(argv=None) -> int:
     result = build_graph().invoke(case_inputs(args.case, args.results, args.source_root))
     print_result(result)
 
+    log, jira_url = [], ""
     if not args.jira:
         print("\nDry run: nothing sent to Jira (add --jira to act).")
-        return 0
-    from triage.jira import JiraClient
+    else:
+        from triage.jira import JiraClient
 
-    jira = JiraClient.from_env()
-    try:
-        act(result.get("drafts", []), jira, args.approval_mode, run_name=args.case.name)
-    finally:
-        jira.close()
+        jira = JiraClient.from_env()
+        jira_url = jira.base_url
+        try:
+            log = act(result.get("drafts", []), jira, args.approval_mode, run_name=args.case.name)
+        finally:
+            jira.close()
+
+    if args.allure is not None:
+        from triage.allure import write_allure_results
+
+        out = Path(args.allure) if args.allure else Path("out") / "allure-results" / args.case.name
+        issues = {r["group"]: r["key"] for r in log if r.get("key")}
+        write_allure_results(result, out, issues, jira_url, run_name=args.case.name,
+                             extra_env={"Model": os.getenv("OPENAI_MODEL", "gpt-4.1-mini")})
+        print(f"\nAllure results: {out}  ->  allure generate --single-file {out} -o out/allure-report/"
+              f"{args.case.name} --clean")
     return 0
 
 

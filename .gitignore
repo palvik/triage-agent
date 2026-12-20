@@ -11,3 +11,4 @@ cases/*/gradle.log
 *.sqlite3
 *.db
 data/
+out/
