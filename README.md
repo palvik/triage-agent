@@ -20,7 +20,7 @@ a bug per failed test floods the tracker.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[JUnit XML<br/>+ git diff] --> B[load_run]
     subgraph G [LangGraph workflow]
         B --> C[group]
