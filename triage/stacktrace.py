@@ -20,6 +20,7 @@ WIREMOCK_PACKAGES = ("com.github.tomakehurst.wiremock.", "org.wiremock.")
 
 
 class Frame(BaseModel):
+    """One "at ..." line of a stack trace."""
     cls: str  # fully qualified, may contain $ for nested classes
     method: str
     file: str | None = None  # "Foo.java", None for "Native Method" / "Unknown Source"
@@ -28,10 +29,12 @@ class Frame(BaseModel):
 
     @property
     def outer_cls(self) -> str:
+        """Class without nested parts: Foo$Bar -> Foo."""
         return self.cls.split("$", 1)[0]
 
     @property
     def package(self) -> str:
+        """Package of the class."""
         return self.outer_cls.rpartition(".")[0]
 
     @property
@@ -43,9 +46,11 @@ class Frame(BaseModel):
         return f"{pkg}/{self.file}" if pkg else self.file
 
     def is_wiremock(self) -> bool:
+        """True for WireMock's own code (com.github.tomakehurst.wiremock, org.wiremock)."""
         return self.cls.startswith(WIREMOCK_PACKAGES)
 
     def short(self) -> str:
+        """class.method(File.java:line), as in the trace without the module prefix."""
         loc = f"{self.file}:{self.line}" if self.line is not None else (self.file or "?")
         return f"{self.cls}.{self.method}({loc})"
 

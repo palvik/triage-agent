@@ -9,6 +9,7 @@ _HUNK_RE = re.compile(r"^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@ ?(.*)$")
 
 
 class Hunk(BaseModel):
+    """One hunk of a unified diff: file, old/new line ranges and the body lines."""
     file: str  # repo-relative path on the new side (old side if the file was deleted)
     old_start: int
     old_len: int
@@ -19,6 +20,7 @@ class Hunk(BaseModel):
 
     @property
     def id(self) -> str:
+        """Stable id, e.g. path/File.java@@-112,12+109,7: what the verdict cites as suspected_hunk."""
         return f"{self.file}@@-{self.old_start},{self.old_len}+{self.new_start},{self.new_len}"
 
     @property
@@ -31,11 +33,13 @@ class Hunk(BaseModel):
         return self.new_start <= line <= self.new_end
 
     def text(self) -> str:
+        """The hunk as diff text: the @@ header line and the body."""
         head = f"@@ -{self.old_start},{self.old_len} +{self.new_start},{self.new_len} @@ {self.header}".rstrip()
         return "\n".join([head, *self.lines])
 
 
 def parse_diff(text: str) -> list[Hunk]:
+    """All hunks of a unified diff (git diff output), with the file path of each."""
     hunks: list[Hunk] = []
     old_path = new_path = None
     current: Hunk | None = None
@@ -80,6 +84,7 @@ def parse_diff(text: str) -> list[Hunk]:
 
 
 def _strip_prefix(path: str) -> str | None:
+    """File path from a ---/+++ line without the a/ or b/ prefix; None for /dev/null."""
     path = path.strip().split("\t", 1)[0]
     if path == "/dev/null":
         return None

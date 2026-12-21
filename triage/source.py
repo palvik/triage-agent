@@ -44,6 +44,7 @@ def failing_test_frame(failure: Failure) -> Frame | None:
 
 
 def find_source_file(frame: Frame, source_root: str | Path) -> Path | None:
+    """The .java file of a frame under one of the source roots, or None."""
     for root in source_roots(str(source_root)):
         candidate = root / frame.source_path
         if candidate.is_file():

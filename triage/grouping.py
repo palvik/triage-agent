@@ -41,6 +41,7 @@ MESSAGE_KEY_LIMIT = 300
 
 
 class FailureGroup(BaseModel):
+    """Failures that share one cause: the unit the LLM classifies and one bug is opened for."""
     id: str
     signatures: list[str]  # one per pass-1 group that went into this group
     failures: list[Failure]
@@ -48,10 +49,12 @@ class FailureGroup(BaseModel):
 
     @property
     def size(self) -> int:
+        """Number of failed tests in the group."""
         return len(self.failures)
 
 
 def is_test_frame(frame: Frame, failure: Failure | None = None) -> bool:
+    """True for a frame of test code: the failing test's own class or a *Test/*IT/testsupport class."""
     outer = frame.outer_cls
     if failure is not None and outer == failure.classname.split("$", 1)[0]:
         return True
@@ -67,6 +70,7 @@ def product_frames(failure: Failure) -> list[Frame]:
 
 
 def normalize_message(message: str | None) -> str:
+    """Message with volatile parts (numbers, UUIDs, paths, quoted values) replaced by placeholders."""
     text = message or ""
     for pattern, repl in _MESSAGE_RULES:
         text = pattern.sub(repl, text)
@@ -74,6 +78,7 @@ def normalize_message(message: str | None) -> str:
 
 
 def _frame_key(frame: Frame) -> str:
+    """class.method of a frame without line, lambda counter or generated-class suffix."""
     cls = _GENERATED_CLS_RE.sub("", frame.cls)
     m = _LAMBDA_RE.match(frame.method)
     method = m.group(1) if m else frame.method
@@ -81,6 +86,7 @@ def _frame_key(frame: Frame) -> str:
 
 
 def signature(failure: Failure, n_frames: int = DEFAULT_FRAMES) -> str:
+    """Grouping key: exception type + first N WireMock frames, or type + normalized message without them."""
     exc = failure.type or "<no type>"
     frames = product_frames(failure)[:n_frames]
     if frames:
@@ -92,6 +98,7 @@ def signature(failure: Failure, n_frames: int = DEFAULT_FRAMES) -> str:
 
 
 def _short_id(text: str) -> str:
+    """8-char hash of a text: a short stable id for a group."""
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
 
 

@@ -34,6 +34,7 @@ def case_inputs(case_dir: Path, results: str = "results", source_root: str | Non
 
 
 def print_result(result: dict, out=sys.stdout) -> None:
+    """Print groups, verdicts and bug drafts of a graph result to the console."""
     run = result["run"]
     groups = result["groups"]
     print(f"Run: {len(run.failed)} failed tests -> {len(groups)} groups", file=out)
@@ -52,6 +53,7 @@ def print_result(result: dict, out=sys.stdout) -> None:
 
 
 def ask(prompt: str, choices: str, default: str, input_fn=input) -> str:
+    """Ask until the answer is one of `choices`; Enter gives `default`."""
     while True:
         answer = input_fn(prompt).strip().lower() or default
         if answer in choices:
@@ -100,6 +102,7 @@ def act(drafts, jira, approval_mode: str = "new_bugs", run_name: str = "", input
 
 
 def main(argv=None) -> int:
+    """Run the graph on one case, print the result, then act in Jira (--jira) and write Allure results (--allure)."""
     p = argparse.ArgumentParser(prog="python -m triage.run", description=__doc__.split("\n")[0])
     p.add_argument("case", type=Path, help="case folder, e.g. cases/8939df930")
     p.add_argument("--results", default="results", help="results folder inside the case (results | results-full)")

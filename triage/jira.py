@@ -19,18 +19,21 @@ _SAFE_LABEL_RE = re.compile(r"^[A-Za-z0-9_.-]+$")
 
 
 class JiraError(RuntimeError):
-    pass
+    """A refused call (guard) or an HTTP error from Jira."""
 
 
 def allowed_projects() -> tuple[str, ...]:
+    """The projects the agent may touch: JIRA_PROJECT_PRODUCT/TEST/SYSTEM, default PROD, AUT, SYS."""
     return tuple(
         os.getenv(f"JIRA_PROJECT_{c}", d) for c, d in (("PRODUCT", "PROD"), ("TEST", "AUT"), ("SYSTEM", "SYS"))
     )
 
 
 class JiraClient:
+    """Jira Cloud REST client limited to the allowed projects (see the module docstring)."""
     def __init__(self, base_url: str, email: str, token: str, projects: tuple[str, ...] | None = None,
                  transport: httpx.BaseTransport | None = None):
+        """transport: a fake httpx transport for tests; None = real HTTP."""
         self.base_url = base_url.rstrip("/")
         self.projects = projects or allowed_projects()
         self._http = httpx.Client(
@@ -43,24 +46,29 @@ class JiraClient:
 
     @classmethod
     def from_env(cls) -> "JiraClient":
+        """Client from JIRA_BASE_URL, JIRA_EMAIL and JIRA_API_TOKEN (loaded from .env)."""
         missing = [k for k in ("JIRA_BASE_URL", "JIRA_EMAIL", "JIRA_API_TOKEN") if not os.getenv(k)]
         if missing:
             raise JiraError(f"missing in .env: {', '.join(missing)}")
         return cls(os.environ["JIRA_BASE_URL"], os.environ["JIRA_EMAIL"], os.environ["JIRA_API_TOKEN"])
 
     def __repr__(self) -> str:
+        """Without the token."""
         return f"JiraClient({self.base_url!r}, projects={self.projects})"
 
     def close(self) -> None:
+        """Close the HTTP connection."""
         self._http.close()
 
     # --- guards -------------------------------------------------------------------------------
 
     def _check_project(self, project: str) -> None:
+        """Raise JiraError unless the project is allowed."""
         if project not in self.projects:
             raise JiraError(f"project {project!r} is not allowed (allowed: {', '.join(self.projects)})")
 
     def _check_issue_key(self, key: str) -> None:
+        """Raise JiraError unless the key looks like PROJ-123 and PROJ is allowed."""
         m = _ISSUE_KEY_RE.match(key)
         if not m:
             raise JiraError(f"not an issue key: {key!r}")
@@ -73,6 +81,7 @@ class JiraClient:
     # --- calls --------------------------------------------------------------------------------
 
     def _request(self, method: str, path: str, **kwargs) -> dict:
+        """One HTTP call; JiraError on status >= 400; the JSON answer ({} when empty)."""
         r = self._http.request(method, path, **kwargs)
         if r.status_code >= 400:
             raise JiraError(f"{method} {path} -> HTTP {r.status_code}: {r.text[:500]}")
@@ -115,6 +124,7 @@ class JiraClient:
         return self._request("POST", f"/rest/api/2/issue/{key}/comment", json={"body": body})["id"]
 
     def browse_url(self, key: str) -> str:
+        """Link to the issue in the Jira web UI."""
         return f"{self.base_url}/browse/{key}"
 
     # --- cleanup (tools/jira_cleanup.py) ------------------------------------------------------
