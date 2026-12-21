@@ -11,13 +11,13 @@ from pydantic import BaseModel
 from triage.diff import Hunk
 from triage.grouping import FailureGroup
 from triage.junit import Failure
+from triage.stacktrace import shorten_trace
 from triage.verdict import FailureVerdict
 
 AGENT_LABEL = "triage-agent"
 SHOW_STOPPER_LABEL = "show-stopper"
 
 MAX_TESTS = 20
-MAX_MESSAGE = 1500
 MAX_HUNK_LINES = 60
 MAX_REPRO_TESTS = 5
 MAX_EXPECTED_ACTUAL = 300
@@ -80,13 +80,12 @@ def draft_bug(group: FailureGroup, verdict: FailureVerdict, hunks: list[Hunk], r
 
 
 def render_description(group: FailureGroup, verdict: FailureVerdict, hunks: list[Hunk], run_name: str = "") -> str:
-    """Bug description in Jira wiki markup: cause, failed tests, suspected change, evidence, first message."""
+    """Bug description in Jira wiki markup: cause, failed tests, how to reproduce, suspected change, evidence and
+    the first stack trace. Category and severity are not repeated: the project and the Priority field carry them;
+    the confidence goes into the footer, for whoever reviews the agent's decisions."""
     lines = [
         "h3. Root cause",
         verdict.root_cause,
-        "",
-        f"*Category:* {verdict.category} | *Confidence:* {verdict.confidence:.2f} | "
-        f"*Severity:* {verdict.severity} | *Show stopper proposed:* {'yes' if verdict.show_stopper else 'no'}",
         "",
         f"h3. Failed tests ({group.size})",
     ]
@@ -114,14 +113,13 @@ def render_description(group: FailureGroup, verdict: FailureVerdict, hunks: list
         lines.append(f"* _{e.kind}_ {{{{{_one_line(e.ref)[:200]}}}}} - {e.why}")
 
     first = group.failures[0]
-    message = first.message or ""
-    if len(message) > MAX_MESSAGE:
-        message = message[:MAX_MESSAGE] + " ... (cut)"
-    lines += ["", f"h3. Failure message ({first.test_id})", "{noformat}", message.replace("\r\n", "\n"), "{noformat}"]
+    trace = shorten_trace(first.stack_trace or first.message or "", first.classname)
+    lines += ["", f"h3. Stack trace ({first.test_id})", "{noformat}", trace, "{noformat}"]
 
     footer = f"Opened by triage-agent. Group {group.id}"
     if run_name:
         footer += f", run {run_name}"
+    footer += f", confidence {verdict.confidence:.2f}"
     lines += ["", f"_{footer}._"]
     return "\n".join(lines)
 
