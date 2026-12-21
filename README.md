@@ -190,6 +190,10 @@ python tools/jira_cleanup.py --close --label triage-group-<id> # one failure gro
 
 A closed issue no longer counts as a duplicate, so the next run opens a fresh bug for that group.
 
+## License
+
+[MIT](LICENSE). The golden cases contain material from WireMock under the Apache License 2.0.
+
 ## Acknowledgements
 
 [WireMock](https://github.com/wiremock/wiremock) (Apache License 2.0) is the system under test; the golden cases
