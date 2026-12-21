@@ -1,9 +1,10 @@
-"""Minimal Jira Cloud REST client: create a bug, find an open duplicate, comment.
+"""Minimal Jira Cloud REST client: create a bug, find an open duplicate, comment; close or delete the agent's issues.
 
 Safety rules (CLAUDE.md):
 - the agent may touch only the projects PROD, AUT, SYS (or what JIRA_PROJECT_* name); every JQL is
   scoped to them, so the answer key in GOLD is never read;
 - every issue the agent creates carries the label `triage-agent`; every comment starts with [triage-agent];
+- closing and deleting work only on issues that carry `triage-agent` (checked on the issue itself);
 - the API token comes from the environment and is never printed (repr hides it).
 """
 import os
@@ -115,3 +116,29 @@ class JiraClient:
 
     def browse_url(self, key: str) -> str:
         return f"{self.base_url}/browse/{key}"
+
+    # --- cleanup (tools/jira_cleanup.py) ------------------------------------------------------
+
+    def _check_agent_issue(self, key: str) -> None:
+        """Refuse unless the issue is in an allowed project AND carries the agent's label."""
+        self._check_issue_key(key)
+        labels = self._request("GET", f"/rest/api/2/issue/{key}", params={"fields": "labels"})["fields"]["labels"]
+        if AGENT_LABEL not in labels:
+            raise JiraError(f"{key} has no label {AGENT_LABEL!r}: not the agent's issue, left alone")
+
+    def close_issue(self, key: str, comment: str | None = None) -> str:
+        """Move one of the agent's issues to a Done status (optional comment first); returns the status name."""
+        self._check_agent_issue(key)
+        transitions = self._request("GET", f"/rest/api/2/issue/{key}/transitions")["transitions"]
+        done = next((t for t in transitions if t["to"]["statusCategory"]["key"] == "done"), None)
+        if done is None:
+            raise JiraError(f"{key}: no transition to a Done status ({[t['name'] for t in transitions]})")
+        if comment:
+            self.add_comment(key, comment)
+        self._request("POST", f"/rest/api/2/issue/{key}/transitions", json={"transition": {"id": done["id"]}})
+        return done["to"]["name"]
+
+    def delete_issue(self, key: str) -> None:
+        """Delete one of the agent's issues for good (no undo in Jira)."""
+        self._check_agent_issue(key)
+        self._request("DELETE", f"/rest/api/2/issue/{key}")

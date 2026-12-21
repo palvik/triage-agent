@@ -41,3 +41,15 @@ Behaviors tab = category -> bug -> tests. Each failed test: Description = the ag
 expected/actual, how to reproduce, suspected change, evidence); attachments "Triage analysis" (the same, formatted),
 "Bug draft (<project>)" (exactly what goes to Jira) and "Suspected change" (the hunk); the Jira link when the run
 used `--jira`. Allure strips styles and most tags from descriptions, hence the plain "■ HEADING" layout there.
+
+## Cleaning Jira (e.g. before the demo)
+
+`tools/jira_cleanup.py` works only on issues labelled `triage-agent` in PROD/AUT/SYS (GOLD and hand-made issues are
+never selected; the client also refuses an issue without the label):
+
+    python tools/jira_cleanup.py                 # list, change nothing
+    python tools/jira_cleanup.py --close         # comment + move the open ones to Done
+    python tools/jira_cleanup.py --delete        # delete for good, after you type "delete"
+    python tools/jira_cleanup.py --close --label triage-group-<id>   # one failure group only
+
+A closed issue no longer counts as a duplicate, so the next run opens a fresh bug for that group.
