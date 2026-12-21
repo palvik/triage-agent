@@ -40,6 +40,7 @@ Rules:
 
 
 def render_group(group: FailureGroup, hunks: list[Hunk], source_root: str | None = None) -> str:
+    """The user message for the LLM: each failed test (message, frames, test source) and the diff hunks."""
     lines = [f"## Failed tests ({group.size})"]
     for f in group.failures:
         lines.append(f"### {f.test_id}")
@@ -70,12 +71,14 @@ def render_group(group: FailureGroup, hunks: list[Hunk], source_root: str | None
 
 
 def make_llm():
+    """The model from .env (OPENAI_MODEL, default gpt-4.1-mini), temperature 0, answering as FailureVerdict."""
     load_dotenv()
     llm = ChatOpenAI(model=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"), temperature=0)
     return llm.with_structured_output(FailureVerdict)
 
 
 def classify_group(llm, group: FailureGroup, hunks: list[Hunk], source_root: str | None = None) -> FailureVerdict:
+    """Ask the LLM for the verdict of one failure group: system prompt + the rendered group."""
     messages = [
         SystemMessage(content=SYSTEM_PROMPT),
         HumanMessage(content=render_group(group, hunks, source_root)),

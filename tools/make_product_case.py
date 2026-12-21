@@ -28,6 +28,7 @@ IS_WIN = os.name == "nt"
 
 
 def git(repo, *args, check=True):
+    """Run git in `repo` and return stdout; exit with git's stderr on failure when check is set."""
     r = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True,
                        encoding="utf-8", errors="replace")
     if check and r.returncode != 0:
@@ -45,6 +46,7 @@ def module_of(path):
 
 
 def gradle_project(module):
+    """Gradle path prefix of a module: '' -> ':', 'wiremock-core' -> ':wiremock-core:'."""
     return ":" if not module else ":" + module.replace("/", ":") + ":"
 
 
@@ -55,6 +57,7 @@ def test_fqn(rel):
 
 
 def parse_results(xml_dir):
+    """Totals and failed tests of all TEST-*.xml in a folder (for metadata.json)."""
     failures, totals = [], {"tests": 0, "failures": 0, "errors": 0, "skipped": 0}
     for f in sorted(Path(xml_dir).glob("TEST-*.xml")):
         root = ET.parse(f).getroot()
@@ -72,6 +75,7 @@ def parse_results(xml_dir):
 
 
 def make_case(repo, cases_dir, sha, run):
+    """Build cases/<sha>/ from one fix commit: worktree with the buggy main code, the fix's tests, run, save."""
     full = git(repo, "rev-parse", sha).strip()
     short = full[:9]
     subject = git(repo, "log", "-1", "--format=%s", full).strip()
@@ -133,6 +137,7 @@ def make_case(repo, cases_dir, sha, run):
 
 
 def main():
+    """Build a case for each commit given on the command line."""
     ap = argparse.ArgumentParser()
     ap.add_argument("commits", nargs="+")
     ap.add_argument("--repo", default=str(Path(__file__).resolve().parents[2] / "wiremock"))

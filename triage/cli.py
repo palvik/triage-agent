@@ -17,6 +17,7 @@ from triage.junit import parse_reports
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Print the failure groups of a case (no LLM): pass 1 by signature, then the hunk merge."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("case", type=Path, help="case folder with change.diff and results/")
     ap.add_argument("--results", default="results", help="results subfolder (default: results)")

@@ -48,6 +48,7 @@ def group_label(group_id: str) -> str:
 
 
 class BugDraft(BaseModel):
+    """A bug the agent proposes for one failure group: plain data, the policy decides what to do with it."""
     group_id: str
     project: str
     summary: str
@@ -59,6 +60,7 @@ class BugDraft(BaseModel):
 
     @property
     def duplicate_label(self) -> str:
+        """The label that finds this group's issue again in a later run (duplicate search)."""
         return group_label(self.group_id)
 
 
@@ -173,9 +175,11 @@ def render_reproduce(group: FailureGroup, run_name: str = "") -> list[str]:
 
 
 def _short(text: str) -> str:
+    """One line, literal \\n turned into spaces, cut to MAX_EXPECTED_ACTUAL chars."""
     text = _one_line(text.replace("\\n", " "))
     return text if len(text) <= MAX_EXPECTED_ACTUAL else text[:MAX_EXPECTED_ACTUAL] + " ..."
 
 
 def _one_line(text: str) -> str:
+    """Collapse all whitespace (newlines included) into single spaces."""
     return " ".join(text.split())

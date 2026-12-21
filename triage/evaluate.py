@@ -23,6 +23,7 @@ RUNS = ROOT / "eval" / "runs"
 
 
 def load_cases(ids: list[str] | None = None) -> list[dict]:
+    """metadata.json of the usable golden cases (all, or only the given ids), sorted by id."""
     cases = []
     for meta_path in sorted(CASES.glob("*/metadata.json"), key=lambda p: p.parent.name):
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
@@ -65,6 +66,7 @@ def score_case(meta: dict, result: dict) -> dict:
 
 
 def summarize(scores: list[dict]) -> dict:
+    """Totals over all cases: group accuracy, hunk hits, bug drafts vs real bugs, false show stoppers."""
     groups = [g for s in scores for g in s["groups"]]
     product = [g for s in scores if s["expected"] == "PRODUCT" for g in s["groups"]]
     return {
@@ -81,6 +83,7 @@ def summarize(scores: list[dict]) -> dict:
 
 
 def print_table(scores: list[dict], summary: dict, out=sys.stdout) -> None:
+    """Print the per-case scores as a Markdown table, then the summary line."""
     print("| case | expected | failed | groups | verdicts (category confidence) | hunk ok | bugs / real | "
           "false show stoppers |", file=out)
     print("|---|---|---|---|---|---|---|---|", file=out)
@@ -97,6 +100,7 @@ def print_table(scores: list[dict], summary: dict, out=sys.stdout) -> None:
 
 
 def main(argv=None) -> int:
+    """Run the graph on every golden case, score it against metadata.json and save eval/runs/<time>.json."""
     p = argparse.ArgumentParser(prog="python -m triage.evaluate", description=__doc__.split("\n")[0])
     p.add_argument("cases", nargs="*", help="case ids (default: all usable)")
     p.add_argument("--results", default="results", help="results | results-full")

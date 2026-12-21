@@ -14,6 +14,7 @@ from triage.verdict import FailureVerdict
 
 
 class TriageState(TypedDict):
+    """The graph state: inputs first, then what each node adds."""
     # input:
     results_dir: str
     diff_path: str | None
@@ -30,6 +31,7 @@ class TriageState(TypedDict):
 
 
 def load_run(state: TriageState) -> dict:
+    """Node: read the JUnit XML reports and the diff -> run, hunks."""
     results_dir = Path(state["results_dir"])
     if not results_dir.is_dir():
         raise FileNotFoundError(f"results folder not found: {results_dir}")
@@ -44,11 +46,13 @@ def load_run(state: TriageState) -> dict:
 
 
 def group(state: TriageState) -> dict:
+    """Node: put failures with one cause together (signature, then shared hunk) -> groups."""
     groups = group_failures(state["run"].failed, state["hunks"])
     return {"groups": groups}
 
 
 def classify(state: TriageState, llm) -> dict:
+    """Node: one LLM call per group -> verdicts {group id: FailureVerdict}."""
     verdicts = {}
     for g in state["groups"]:
         verdicts[g.id] = classify_group(llm, g, state["hunks"], state.get("source_root"))
@@ -56,6 +60,7 @@ def classify(state: TriageState, llm) -> dict:
 
 
 def propose_bugs(state: TriageState) -> dict:
+    """Node: a bug draft per classified group (none for UNKNOWN) -> drafts."""
     run_name = Path(state["results_dir"]).parent.name
     drafts = []
     for g in state["groups"]:
@@ -67,6 +72,10 @@ def propose_bugs(state: TriageState) -> dict:
 
 
 def build_graph(llm=None):
+    """Compile the graph START -> load_run -> group -> classify -> propose_bugs -> END.
+
+    llm: the model to use; tests pass a fake, None means make_llm().
+    """
     if llm is None:
         llm = make_llm()
     builder = StateGraph(TriageState)

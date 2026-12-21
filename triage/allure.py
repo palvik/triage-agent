@@ -49,6 +49,7 @@ def _status(element_type: str | None) -> str:
 
 
 def _millis(timestamp: str | None) -> int:
+    """Epoch milliseconds of an ISO timestamp (JUnit `timestamp`); now when missing or unreadable."""
     if timestamp:
         try:
             return int(datetime.fromisoformat(timestamp.replace("Z", "+00:00")).timestamp() * 1000)
@@ -126,6 +127,7 @@ def _analysis_html(group, verdict, failure, issue: str | None, issue_url: str | 
 
 
 def _analysis_page(body: str, title: str) -> str:
+    """Wrap the styled analysis into a full HTML page for the "Triage analysis" attachment."""
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><title>{html.escape(title)}</title>'
             f"<style>{_ATTACHMENT_STYLE}</style></head><body>{body}</body></html>")
 

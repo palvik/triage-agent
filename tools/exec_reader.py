@@ -2,6 +2,7 @@
 Usage: python tools/exec_reader.py file.exec ..."""
 import struct, sys, glob, os
 def read_exec(path):
+    """Read a JaCoCo .exec file: {class name: probe array} of the executed classes."""
     d=open(path,'rb').read(); i=0; out={}
     def u16():
         nonlocal i; v=struct.unpack('>H',d[i:i+2])[0]; i+=2; return v

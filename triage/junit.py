@@ -10,6 +10,7 @@ from triage.stacktrace import Frame, parse_frames
 
 
 class Failure(BaseModel):
+    """One failed or errored test from a JUnit XML report."""
     classname: str  # e.g. com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding
     name: str  # e.g. acceptsGzippedRequest()
     kind: str  # "failure" (assertion) or "error" (unexpected exception)
@@ -23,10 +24,12 @@ class Failure(BaseModel):
 
     @property
     def test_id(self) -> str:
+        """Class#method(), the id used in prompts, bugs and the golden set."""
         return f"{self.classname}#{self.name}"
 
 
 class TestRun(BaseModel):
+    """Totals of a test run and its failed tests."""
     __test__ = False  # not a pytest test class
 
     tests: int = 0
@@ -37,6 +40,7 @@ class TestRun(BaseModel):
 
 
 def parse_report(path: Path) -> TestRun:
+    """Read one JUnit XML file (a <testsuite> or <testsuites>) into a TestRun."""
     root = ET.parse(path).getroot()
     suites = [root] if root.tag == "testsuite" else list(root.iter("testsuite"))
     run = TestRun()

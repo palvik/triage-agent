@@ -37,6 +37,7 @@ def select(jira: JiraClient, labels: list[str], open_only: bool) -> list[dict]:
 
 
 def show(issues: list[dict], out=print) -> None:
+    """Print one line per issue: key, status, priority, created date, summary."""
     for i in issues:
         f = i["fields"]
         priority = (f.get("priority") or {}).get("name", "-")
@@ -44,6 +45,7 @@ def show(issues: list[dict], out=print) -> None:
 
 
 def main(argv=None, input_fn=input, out=print, jira: JiraClient | None = None) -> int:
+    """List, close or delete the agent's issues; returns 1 when something failed or was not confirmed."""
     p = argparse.ArgumentParser(prog="python tools/jira_cleanup.py", description=__doc__.split("\n")[0])
     action = p.add_mutually_exclusive_group()
     action.add_argument("--close", action="store_true", help="close the open issues (comment + Done)")
