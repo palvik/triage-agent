@@ -64,8 +64,8 @@ def act(drafts, jira, approval_mode: str = "new_bugs", run_name: str = "", input
     """Apply the bug-opening policy to the drafts; returns one record per draft (what was done)."""
     log = []
     for d in drafts:
-        record = {"group": d.group_id, "project": d.project, "summary": d.summary}
-        duplicate = jira.find_open_by_label(d.duplicate_label)
+        record = {"group": d.group_id, "groups": d.groups, "project": d.project, "summary": d.summary}
+        duplicate = next(filter(None, (jira.find_open_by_label(label) for label in d.duplicate_labels)), None)
         if duplicate:
             if approval_mode == "all" and ask(f"\nComment on {duplicate} ({d.summary})? [y/N] ", "yn", "n", input_fn) != "y":
                 record["action"] = "rejected"
@@ -136,7 +136,7 @@ def main(argv=None) -> int:
         from triage.allure import write_allure_results
 
         out = Path(args.allure) if args.allure else Path("out") / "allure-results" / args.case.name
-        issues = {r["group"]: r["key"] for r in log if r.get("key")}
+        issues = {g: r["key"] for r in log if r.get("key") for g in r.get("groups", [r["group"]])}
         write_allure_results(result, out, issues, jira_url, run_name=args.case.name,
                              extra_env={"Model": os.getenv("OPENAI_MODEL", "gpt-4.1-mini")})
         print(f"\nAllure results: {out}  ->  allure generate --single-file {out} -o out/allure-report/"

@@ -163,7 +163,7 @@ def write_allure_results(result: dict, out_dir: Path, issues: dict[str, str] | N
     hunks = {h.id: h for h in result.get("hunks", [])}
     group_of = {f.test_id: g for g in result.get("groups", []) for f in g.failures}
     verdicts = result.get("verdicts", {})
-    drafts = {d.group_id: d for d in result.get("drafts", [])}
+    drafts = {g: d for d in result.get("drafts", []) for g in d.groups}  # a merged bug covers several groups
 
     count = 0
     for timestamp, tc in _test_cases(Path(result["results_dir"])):
