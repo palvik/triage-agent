@@ -15,6 +15,8 @@ Final project (Naya Junior AI Engineer): Test Failure Triage Agent for WireMock 
   duplicates, ask before new bugs); `--allure [DIR]` writes Allure results (default `out/allure-results/<id>`).
 - `python -m triage.evaluate` - run all usable cases and score them against `metadata.json` (`eval/runs/`).
 - `tests/` - pytest.
+- `docs/` - project brief (Russian), course map, graph picture and the consultation deck; copies of
+  `naya-final-project/docs/`, refreshed before a commit.
 
 ## Python environment
 The agent runs in WSL2 Ubuntu: on Windows, Smart App Control blocks the `meteorjson` DLL that LangGraph needs.
