@@ -56,10 +56,11 @@ def test_description_lists_tests_hunk_evidence_and_message():
     for f in g.failures:
         assert f"{{{{{f.test_id}}}}}" in text
     assert f"{{{{{HUNK}}}}}" in text and "{code:diff}" in text
-    assert "*Show stopper proposed:* yes" in text
+    assert "Category:" not in text and "Show stopper" not in text  # the project and Priority say it
     assert "the change removed the check" in text
-    assert "Not in GZIP format" in text
-    assert "run 8939df930" in text
+    assert "h3. Stack trace (" in text and "Not in GZIP format" in text
+    assert "StreamSources.java:112)" in text  # the frame of the changed line
+    assert "run 8939df930, confidence 0.90" in text
     assert "\r" not in text
 
 

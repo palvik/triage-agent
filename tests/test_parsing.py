@@ -1,6 +1,6 @@
 from triage.diff import parse_diff
 from triage.grouping import normalize_message
-from triage.stacktrace import parse_frames
+from triage.stacktrace import parse_frames, shorten_trace
 
 TRACE = """java.lang.IllegalStateException: boom
 \tat java.base/java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:81)
@@ -65,3 +65,35 @@ def test_normalize_message_replaces_volatile_parts():
     assert normalize_message(msg) == (
         "Expected: is <str> but was <str> at <url> in <path> id <uuid> after <n> seconds, didn't stop"
     )
+
+
+def test_shorten_trace_stops_at_the_test_frame():
+    trace = ("java.util.zip.ZipException: Not in GZIP format\r\n"
+             "\tat java.base/java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:81)\r\n"
+             "\tat com.example.Gzip.read(Gzip.java:10)\r\n"
+             "\tat com.example.GzipTest$Nested.reads(GzipTest.java:20)\r\n"
+             "\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n"
+             "\tat org.junit.Runner.run(Runner.java:1)\r\n"
+             "Caused by: java.io.EOFException\r\n"
+             "\tat com.example.Gzip.header(Gzip.java:3)\r\n"
+             "\t... 5 more\r\n")
+    short = shorten_trace(trace, "com.example.GzipTest$Nested")
+    assert short.splitlines() == [
+        "java.util.zip.ZipException: Not in GZIP format",
+        "\tat java.base/java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:81)",
+        "\tat com.example.Gzip.read(Gzip.java:10)",
+        "\tat com.example.GzipTest$Nested.reads(GzipTest.java:20)",
+        "\t... 2 more",
+        "Caused by: java.io.EOFException",
+        "\tat com.example.Gzip.header(Gzip.java:3)",
+    ]
+
+
+def test_shorten_trace_cuts_long_messages_and_frame_lists():
+    trace = "java.lang.AssertionError: \n" + "x" * 1000 + "\n" + "\n".join(
+        f"\tat com.example.Deep.m{i}(Deep.java:{i})" for i in range(30))
+    short = shorten_trace(trace, "com.example.SomeTest", max_frames=5).splitlines()
+    assert short[1] == "x" * 300 + " ... (cut)"
+    assert len(short) == 2 + 5 + 1 and short[-1] == "\t... 25 more"
+    many = shorten_trace("\n".join(f"line {i}" for i in range(15)), max_header_lines=3).splitlines()
+    assert many == ["line 0", "line 1", "line 2", "... (message cut)"]

@@ -74,3 +74,52 @@ def parse_frames(trace: str) -> list[Frame]:
             )
         )
     return frames
+
+
+_MORE_RE = re.compile(r"^\s*\.\.\. \d+ more\s*$")
+
+
+def shorten_trace(trace: str, test_class: str | None = None, max_frames: int = 20, max_line: int = 300,
+                  max_header_lines: int = 10) -> str:
+    """A stack trace a developer can read in a bug report.
+
+    Per section (the exception, then each "Caused by"/"Suppressed"): the message lines, cut to max_header_lines
+    lines of max_line chars, then the frames down to the test's own frame (test_class, nested classes included);
+    the frames below it (reflection, JUnit, Gradle) and frames past max_frames become "... N more".
+    """
+    test_outer = test_class.split("$", 1)[0] if test_class else None
+    out: list[str] = []
+    header_lines = frames = dropped = 0
+    reached_test = False
+
+    def flush() -> None:
+        nonlocal dropped
+        if dropped:
+            out.append(f"\t... {dropped} more")
+            dropped = 0
+
+    for raw in trace.replace("\r\n", "\n").split("\n"):
+        line = raw.rstrip()
+        if not line or _MORE_RE.match(line):
+            continue
+        m = _FRAME_RE.match(line)
+        if m is None:  # a message line, or the start of a new section
+            if _CAUSED_BY_RE.match(line) or frames or dropped:
+                flush()
+                header_lines = frames = 0
+                reached_test = False
+            header_lines += 1
+            if header_lines <= max_header_lines:
+                out.append(line if len(line) <= max_line else line[:max_line] + " ... (cut)")
+            elif header_lines == max_header_lines + 1:
+                out.append("... (message cut)")
+            continue
+        if reached_test or frames >= max_frames:
+            dropped += 1
+            continue
+        out.append(line)
+        frames += 1
+        if test_outer and m.group("cls").split("$", 1)[0] == test_outer:
+            reached_test = True
+    flush()
+    return "\n".join(out)
