@@ -33,6 +33,7 @@ _EXPECTED_ACTUAL_RES = [
 ]
 
 _DEFAULT_PROJECTS = {"PRODUCT": "PROD", "TEST": "AUT", "SYSTEM": "SYS"}
+SEVERITIES = ["Highest", "High", "Medium", "Low", "Lowest"]  # Jira Priority, most severe first
 
 
 def project_for(category: str) -> str | None:
@@ -48,8 +49,9 @@ def group_label(group_id: str) -> str:
 
 
 class BugDraft(BaseModel):
-    """A bug the agent proposes for one failure group: plain data, the policy decides what to do with it."""
-    group_id: str
+    """A bug the agent proposes for one cause (one or more failure groups): plain data, the policy decides."""
+    group_id: str  # the lead group: the one whose verdict the bug text comes from
+    group_ids: list[str] = []  # every group this bug covers (lead first); empty = only group_id
     project: str
     summary: str
     description: str  # Jira wiki markup (REST API v2)
@@ -60,28 +62,92 @@ class BugDraft(BaseModel):
 
     @property
     def duplicate_label(self) -> str:
-        """The label that finds this group's issue again in a later run (duplicate search)."""
+        """The label that finds the lead group's issue again in a later run (duplicate search)."""
         return group_label(self.group_id)
 
+    @property
+    def groups(self) -> list[str]:
+        """Ids of all groups this bug covers, lead first."""
+        return self.group_ids or [self.group_id]
 
-def draft_bug(group: FailureGroup, verdict: FailureVerdict, hunks: list[Hunk], run_name: str = "") -> BugDraft | None:
-    """Turn one classified group into a bug draft; None when the verdict is UNKNOWN."""
+    @property
+    def duplicate_labels(self) -> list[str]:
+        """Labels of all covered groups: an open issue with any of them is a duplicate."""
+        return [group_label(g) for g in self.groups]
+
+
+def draft_bug(group: FailureGroup, verdict: FailureVerdict, hunks: list[Hunk], run_name: str = "",
+              group_ids: list[str] | None = None) -> BugDraft | None:
+    """Turn one classified group into a bug draft; None when the verdict is UNKNOWN.
+
+    group_ids: when the group stands for several merged groups (see draft_bugs), all their ids, lead first.
+    """
     project = project_for(verdict.category)
     if project is None:
         return None
+    ids = group_ids or [group.id]
     return BugDraft(
         group_id=group.id,
+        group_ids=ids,
         project=project,
         summary=_one_line(verdict.summary)[:250],
-        description=render_description(group, verdict, hunks, run_name),
+        description=render_description(group, verdict, hunks, run_name, ids),
         priority=verdict.severity,
-        labels=[AGENT_LABEL, group_label(group.id)],
+        labels=[AGENT_LABEL, *(group_label(g) for g in ids)],
         show_stopper_proposed=verdict.show_stopper,
         confidence=verdict.confidence,
     )
 
 
-def render_description(group: FailureGroup, verdict: FailureVerdict, hunks: list[Hunk], run_name: str = "") -> str:
+def draft_bugs(groups: list[FailureGroup], verdicts: dict[str, FailureVerdict], hunks: list[Hunk],
+               run_name: str = "") -> list[BugDraft]:
+    """Bug drafts for a run, one per cause: groups whose verdicts give the same project and the same suspected
+    hunk (one that exists in the diff) become one bug - one cause, one bug. Groups without a hunk stay apart;
+    UNKNOWN groups get no draft. Order: the order of each bug's first group."""
+    hunk_ids = {h.id for h in hunks}
+    buckets: dict[tuple, list[FailureGroup]] = {}
+    for g in groups:
+        v = verdicts[g.id]
+        project = project_for(v.category)
+        if project is None:
+            continue
+        key = (project, v.suspected_hunk) if v.suspected_hunk in hunk_ids else (project, None, g.id)
+        buckets.setdefault(key, []).append(g)
+    drafts = []
+    for members in buckets.values():
+        if len(members) == 1:
+            drafts.append(draft_bug(members[0], verdicts[members[0].id], hunks, run_name))
+        else:
+            drafts.append(_merged_draft(members, verdicts, hunks, run_name))
+    return drafts
+
+
+def _merged_draft(members: list[FailureGroup], verdicts: dict[str, FailureVerdict], hunks: list[Hunk],
+                  run_name: str) -> BugDraft:
+    """One draft for several groups with one cause. The text comes from the most confident verdict (the lead);
+    the bug lists every failed test, takes the most severe priority, keeps a show-stopper proposal of any group
+    and the evidence of all of them."""
+    lead = max(members, key=lambda g: (verdicts[g.id].confidence, g.size))
+    ordered = [lead] + [g for g in members if g is not lead]
+    combined = FailureGroup(
+        id=lead.id,
+        signatures=[s for g in ordered for s in g.signatures],
+        failures=[f for g in ordered for f in g.failures],
+        hunks=list(dict.fromkeys(h for g in ordered for h in g.hunks)),
+    )
+    member_verdicts = [verdicts[g.id] for g in ordered]
+    evidence = list({(e.kind, e.ref): e for v in member_verdicts for e in v.evidence}.values())
+    verdict = verdicts[lead.id].model_copy(update={
+        "severity": min((v.severity for v in member_verdicts), key=SEVERITIES.index),
+        "show_stopper": any(v.show_stopper for v in member_verdicts),
+        "evidence": evidence,
+    })
+    ids = [g.id for g in ordered]
+    return draft_bug(combined, verdict, hunks, run_name, group_ids=ids)
+
+
+def render_description(group: FailureGroup, verdict: FailureVerdict, hunks: list[Hunk], run_name: str = "",
+                       group_ids: list[str] | None = None) -> str:
     """Bug description in Jira wiki markup: cause, failed tests, how to reproduce, suspected change, evidence and
     the first stack trace. Category and severity are not repeated: the project and the Priority field carry them;
     the confidence goes into the footer, for whoever reviews the agent's decisions."""
@@ -118,7 +184,11 @@ def render_description(group: FailureGroup, verdict: FailureVerdict, hunks: list
     trace = shorten_trace(first.stack_trace or first.message or "", first.classname)
     lines += ["", f"h3. Stack trace ({first.test_id})", "{noformat}", trace, "{noformat}"]
 
-    footer = f"Opened by triage-agent. Group {group.id}"
+    ids = group_ids or [group.id]
+    if len(ids) > 1:
+        footer = f"Opened by triage-agent. Groups {', '.join(ids)} (same suspected change)"
+    else:
+        footer = f"Opened by triage-agent. Group {group.id}"
     if run_name:
         footer += f", run {run_name}"
     footer += f", confidence {verdict.confidence:.2f}"

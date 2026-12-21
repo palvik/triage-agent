@@ -50,6 +50,7 @@ def score_case(meta: dict, result: dict) -> dict:
             "correct": v.category == expected,
             "hunk_in_buggy_file": hunk_file in buggy if hunk_file else False,
             "show_stopper_proposed": v.show_stopper,
+            "suspected_hunk": v.suspected_hunk,
             "summary": v.summary,
         })
     drafts = len(result.get("drafts", []))

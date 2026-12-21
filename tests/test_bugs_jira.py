@@ -6,7 +6,7 @@ import httpx
 import pytest
 
 from fakes import make_verdict
-from triage.bugs import (AGENT_LABEL, draft_bug, expected_actual, gradle_command, gradle_filter, group_label,
+from triage.bugs import (AGENT_LABEL, draft_bug, draft_bugs, expected_actual, gradle_command, gradle_filter, group_label,
                          project_for)
 from triage.diff import parse_diff
 from triage.grouping import group_failures
@@ -24,6 +24,52 @@ def load(case_id):
 
 
 # --- drafts -------------------------------------------------------------------------------------
+
+def test_groups_with_the_same_suspected_hunk_become_one_bug():
+    groups, hunks = load("8939df930")
+    a, b = groups
+    verdicts = {
+        a.id: make_verdict(suspected_hunk=HUNK, confidence=0.8, severity="Medium", summary="lead? no",
+                           evidence=[{"kind": "frame", "ref": "x", "why": "a"}]),
+        b.id: make_verdict(suspected_hunk=HUNK, confidence=0.95, severity="High", show_stopper=True,
+                           summary="Gzip body read as plain", evidence=[{"kind": "hunk", "ref": "y", "why": "b"}]),
+    }
+    drafts = draft_bugs(groups, verdicts, hunks, "r1")
+    assert len(drafts) == 1
+    d = drafts[0]
+    assert d.group_id == b.id and d.groups == [b.id, a.id]  # the most confident verdict leads
+    assert d.summary == "Gzip body read as plain"
+    assert d.priority == "High" and d.show_stopper_proposed  # most severe, any show-stopper proposal
+    assert d.labels == [AGENT_LABEL, group_label(b.id), group_label(a.id)]
+    assert d.duplicate_labels == [group_label(b.id), group_label(a.id)]
+    assert f"h3. Failed tests ({a.size + b.size})" in d.description
+    for f in a.failures + b.failures:
+        assert f.test_id in d.description
+    assert "_frame_ {{x}}" in d.description and "_hunk_ {{y}}" in d.description  # evidence of both
+    assert f"Groups {b.id}, {a.id} (same suspected change)" in d.description
+
+
+def test_groups_stay_apart_without_a_shared_known_hunk():
+    groups, hunks = load("8939df930")
+    a, b = groups
+    cases = [
+        {a.id: make_verdict(suspected_hunk=None), b.id: make_verdict(suspected_hunk=None)},  # no hunk
+        {a.id: make_verdict(suspected_hunk="Nope.java@@-1,1+1,1"),
+         b.id: make_verdict(suspected_hunk="Nope.java@@-1,1+1,1")},  # not in the diff
+        {a.id: make_verdict(suspected_hunk=HUNK), b.id: make_verdict(suspected_hunk=HUNK, category="TEST")},
+    ]
+    for verdicts in cases:
+        drafts = draft_bugs(groups, verdicts, hunks)
+        assert [d.groups for d in drafts] == [[a.id], [b.id]]
+        assert all("Groups " not in d.description for d in drafts)
+
+
+def test_draft_bugs_skips_unknown():
+    groups, hunks = load("8939df930")
+    verdicts = {groups[0].id: make_verdict(category="UNKNOWN", suspected_hunk=HUNK),
+                groups[1].id: make_verdict(suspected_hunk=HUNK)}
+    assert [d.groups for d in draft_bugs(groups, verdicts, hunks)] == [[groups[1].id]]
+
 
 def test_projects_by_category():
     assert (project_for("PRODUCT"), project_for("TEST"), project_for("SYSTEM")) == ("PROD", "AUT", "SYS")

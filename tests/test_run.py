@@ -82,7 +82,7 @@ def test_show_stopper_is_always_asked_even_in_mode_none():
 def test_duplicate_gets_an_automatic_comment_not_a_new_bug():
     jira = FakeJiraClient(duplicates={"triage-group-a": "PROD-9"})
     log = run_act([draft("a", show_stopper=True)], jira)  # no question even for a proposed show stopper
-    assert log == [{"group": "a", "project": "PROD", "summary": "bug a", "action": "commented", "key": "PROD-9"}]
+    assert log == [{"group": "a", "groups": ["a"], "project": "PROD", "summary": "bug a", "action": "commented", "key": "PROD-9"}]
     assert jira.created == [] and jira.comments[0][0] == "PROD-9" and "run r1" in jira.comments[0][1]
 
 
@@ -105,3 +105,12 @@ def test_print_result_shows_groups_verdicts_and_drafts():
     assert text.startswith("Run: 3 failed tests -> 2 groups")
     assert text.count("show stopper proposed: YES") == 2
     assert "Bug drafts: 2" in text
+
+
+def test_a_merged_bug_is_a_duplicate_when_any_of_its_groups_has_an_open_issue():
+    jira = FakeJiraClient(duplicates={"triage-group-g2": "PROD-7"})
+    d = draft("g1", group_ids=["g1", "g2"], labels=["triage-agent", "triage-group-g1", "triage-group-g2"])
+    log = run_act([d], jira)
+    assert log[0]["action"] == "commented" and log[0]["key"] == "PROD-7"
+    assert log[0]["groups"] == ["g1", "g2"]
+    assert jira.created == []

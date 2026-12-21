@@ -5,7 +5,7 @@ from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
 
-from triage.bugs import BugDraft, draft_bug
+from triage.bugs import BugDraft, draft_bugs
 from triage.classify import classify_group, make_llm
 from triage.diff import Hunk, parse_diff
 from triage.grouping import FailureGroup, group_failures
@@ -60,14 +60,9 @@ def classify(state: TriageState, llm) -> dict:
 
 
 def propose_bugs(state: TriageState) -> dict:
-    """Node: a bug draft per classified group (none for UNKNOWN) -> drafts."""
+    """Node: one bug draft per cause (groups with the same suspected hunk merged, none for UNKNOWN) -> drafts."""
     run_name = Path(state["results_dir"]).parent.name
-    drafts = []
-    for g in state["groups"]:
-        verdict = state["verdicts"][g.id]
-        draft = draft_bug(g, verdict, state["hunks"], run_name)
-        if draft is not None:
-            drafts.append(draft)
+    drafts = draft_bugs(state["groups"], state["verdicts"], state["hunks"], run_name)
     return {"drafts": drafts}
 
 
