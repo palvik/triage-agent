@@ -40,7 +40,8 @@ flowchart TD
    line ranges).
 2. **group** puts failures with one cause together, in two passes, without the LLM:
    - *signature*: exception type + `class.method` of the first 3 WireMock frames (no line numbers, test and
-     JUnit frames skipped); a trace without WireMock frames falls back to type + normalised message;
+     JUnit frames skipped); a trace without WireMock frames falls back to type + test class + normalised
+     message;
    - *shared hunk*: groups whose frames land inside the same diff hunk are merged.
 3. **classify** sends each group to the LLM: failed tests, messages, frames, the failing test's source and all
    diff hunks. The answer is a typed `FailureVerdict`: category (PRODUCT / TEST / SYSTEM / UNKNOWN), confidence,
@@ -76,21 +77,25 @@ PRODUCT, confidence above 0.95. Result: **one bug** in project PROD, listing all
 - **A fenced Jira client.** Every JQL the agent runs is scoped to `project in (PROD, AUT, SYS)`. The answer key
   lives in a separate Jira project the agent can never read. Every issue and comment it writes carries the label
   `triage-agent`, so its output is one query away and the cleanup script touches nothing else.
-- **Golden cases from real bugs.** `tools/make_product_case.py` takes a real WireMock fix commit, checks out the
-  buggy main code with the fix's new tests in a git worktree, runs them and stores the reports, the diff and
-  the known answer.
+- **Golden cases from real commits.** `tools/make_product_case.py` works in a git worktree and stores the reports, the
+  diff and the known answer. PRODUCT: the buggy main code from before a real fix + the fix's new tests. TEST: the new
+  main code of a commit that changed behaviour on purpose + the old tests it had to update.
 
 ## Evaluation
 
 `python -m triage.evaluate` runs the graph on every golden case and scores it against `cases/<id>/metadata.json`.
 
-| case | real bug | failed tests | groups | bugs drafted |
-|---|---|---|---|---|
-| `ca32b117f` | dribble stream not closed | 1 | 1 | 1 |
-| `8939df930` | gzip-mislabelled body | 3 | 2 | 1 |
-| `fec249424` | null transformer parameter | 3 | 3 | 2 |
+| case | expected | real cause | failed tests | groups | bugs drafted |
+|---|---|---|---|---|---|
+| `ca32b117f` | PRODUCT | dribble stream not closed | 1 | 1 | 1 |
+| `8939df930` | PRODUCT | gzip-mislabelled body | 3 | 2 | 1 |
+| `fec249424` | PRODUCT | null transformer parameter | 3 | 3 | 2 |
+| `268453e46` | TEST | tests expect the old `arrayRemove` error text | 2 | 1 | 1 |
+| `4e33f32d5` | TEST | test expects the old `toJson` result for null | 1 | 1 | 1 |
 
-Two models, same prompt, 3 runs each, 23.12.2026:
+gpt-6-luna, 23.12.2026: **8/8** groups classified right, **6 bugs for 5 real causes**, no false show stoppers.
+
+Two models on the three PRODUCT cases, same prompt, 3 runs each, 23.12.2026:
 
 | | gpt-4.1-mini (temperature 0) | gpt-6-luna (current) |
 |---|---|---|
@@ -103,8 +108,8 @@ OpenAI retires gpt-4.1-mini on 14.01.2027; gpt-6-luna is the replacement it reco
 brought the bugs down from 6 to 4. A human still decides on every show stopper.
 
 Known limits: in `fec249424` the same mistake sits in two files, i.e. two hunks, so it still gives two bugs
-(needs an LLM "same root cause" merge). All current cases are PRODUCT; TEST and SYSTEM cases come next, so the
-confusion matrix is not meaningful yet.
+(needs an LLM "same root cause" merge). Five cases are a first signal, not proof: both TEST cases are easy (the
+diff shows the changed value the test asserts), and SYSTEM and UNKNOWN have no case yet.
 
 ## Status and roadmap
 
@@ -115,7 +120,8 @@ confusion matrix is not meaningful yet.
 - [x] Playground: fixed vs. buggy WireMock builds of each golden case
 - [x] `validate` node: every cited test, frame, hunk and quote must exist; one retry, then UNKNOWN
 - [ ] Human approval as a LangGraph `interrupt` + FastAPI endpoint, state in a SQLite checkpointer
-- [ ] TEST and SYSTEM golden cases (outdated tests; busy port, low `-Xmx`, other time zone, no network)
+- [x] TEST golden cases from commits that changed behaviour on purpose
+- [ ] SYSTEM golden cases (busy port, low `-Xmx`, other time zone, no network), more and harder TEST cases
 - [ ] A second model that checks whether the verdict follows from the evidence (needs harder golden cases first)
 - [ ] Agent with tools (`rerun_tests`, `coverage_vs_diff`, `search_past_failures`, ...) vs. without, and long-term
       memory (LangGraph `Store`: flaky-test history, past verdicts as few-shot examples)
@@ -124,7 +130,7 @@ confusion matrix is not meaningful yet.
 ## Tech stack
 
 Python 3.12+, LangGraph, LangChain OpenAI (gpt-6-luna, structured output), Pydantic, httpx (Jira Cloud REST API),
-pytest (141 tests, no network: fake LLM and fake Jira transport), Allure 2, WireMock + Gradle + JaCoCo on the Java
+pytest (148 tests, no network: fake LLM and fake Jira transport), Allure 2, WireMock + Gradle + JaCoCo on the Java
 side.
 
 ## Project layout

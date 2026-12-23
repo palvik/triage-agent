@@ -1,0 +1,159 @@
+{
+  "summary": {
+    "model": "gpt-6-luna",
+    "cases": 5,
+    "groups": 8,
+    "group_accuracy": 1.0,
+    "cases_all_correct": 5,
+    "product_hunk_hits": "6/6",
+    "bug_drafts": 6,
+    "expected_bugs": 5,
+    "extra_bugs": 1,
+    "show_stopper_false_alarms": 0
+  },
+  "cases": [
+    {
+      "case": "268453e46",
+      "expected": "TEST",
+      "failed_tests": 2,
+      "groups": [
+        {
+          "group": "d48d7176",
+          "tests": 2,
+          "category": "TEST",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": false,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ArrayRemoveHelper.java@@-34,11+34,11",
+          "summary": "Array removal tests expect the old validation error text"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "4e33f32d5",
+      "expected": "TEST",
+      "failed_tests": 1,
+      "groups": [
+        {
+          "group": "d48d7176",
+          "tests": 1,
+          "category": "TEST",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": false,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ToJsonHelper.java@@-22,7+22,7",
+          "summary": "Null-to-JSON test expects outdated empty-string behavior"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "8939df930",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "d48d7176",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.98,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java@@-112,12+109,7",
+          "summary": "Gzip-labelled requests with uncompressed bodies now fail"
+        },
+        {
+          "group": "5d23aac4",
+          "tests": 2,
+          "category": "PRODUCT",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java@@-112,12+109,7",
+          "summary": "Gzip-labelled non-gzip data now fails during decompression"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "ca32b117f",
+      "expected": "PRODUCT",
+      "failed_tests": 1,
+      "groups": [
+        {
+          "group": "cabee372",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java@@-380,8+380,7",
+          "summary": "Dribbled responses no longer close their body stream"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "fec249424",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "b2e1d424",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 1.0,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java@@-158,7+158,7",
+          "summary": "withTransformerParameter now throws for null values"
+        },
+        {
+          "group": "fad87733",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java@@-52,7+51,7",
+          "summary": "Parameters.one throws when given a null value"
+        },
+        {
+          "group": "6e8d21a8",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.82,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java@@-52,7+51,7",
+          "summary": "Parameters.one rejects null values during webhook deserialization"
+        }
+      ],
+      "bug_drafts": 2,
+      "expected_bugs": 1,
+      "extra_bugs": 1,
+      "show_stopper_false_alarms": 0
+    }
+  ]
+}

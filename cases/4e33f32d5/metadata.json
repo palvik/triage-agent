@@ -1,0 +1,31 @@
+{
+  "case_id": "4e33f32d5",
+  "commit": "4e33f32d58b15c3a731c76d647b0a58d89cb4fd4",
+  "subject": "Fix toJson helper returning empty string for null",
+  "expected_category": "TEST",
+  "buggy_files": [],
+  "tests_run": {
+    "": [
+      "com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest"
+    ]
+  },
+  "outdated_test_files": [
+    "src/test/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ToJsonHelperTest.java"
+  ],
+  "totals": {
+    "tests": 7,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 1
+  },
+  "failures": [
+    {
+      "class": "com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest",
+      "test": "convertNullToJson()",
+      "kind": "failure",
+      "type": "java.lang.AssertionError",
+      "message": "java.lang.AssertionError: \r\nExpected: is \"\"\r\n     but: was \"null\""
+    }
+  ],
+  "usable": true
+}

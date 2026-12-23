@@ -1,13 +1,19 @@
-"""Build a PRODUCT golden case from a real WireMock bug-fix commit.
+"""Build a PRODUCT or TEST golden case from a real WireMock commit.
 
-Idea: take a fix commit that changed main code AND tests, put back the buggy
+PRODUCT (default): take a fix commit that changed main code AND tests, put back the buggy
 main code (from the parent commit) but keep the fix's tests. The tests that
 fail are real product-bug failures with a known cause (the reverted hunks).
+
+TEST (--category TEST): take a commit that changed behaviour on purpose, keep
+its new main code but put back the old tests it had to update. The tests that
+fail are outdated: they assert the old behaviour.
 
 Usage (PowerShell, from C:\\dev\\my\\naya-final-project\\triage-agent):
     python tools\\make_product_case.py ca32b117f
     python tools\\make_product_case.py 8939df930 fec249424
+    python tools\\make_product_case.py --category TEST 268453e46
 Options:
+    --category  PRODUCT | TEST              (default PRODUCT)
     --repo   path to the wiremock clone     (default ..\\wiremock)
     --cases  where to put the cases         (default cases)
     --no-run prepare the worktree only, do not run Gradle
@@ -18,6 +24,7 @@ folder cases/<sha>/ with: change.diff, metadata.json, results/*.xml, gradle.log
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -56,6 +63,12 @@ def test_fqn(rel):
     return p[:-5].replace("/", ".") if p and p.endswith(".java") else None
 
 
+def hide_hostname(report):
+    """Replace the machine name in a JUnit report: the cases are published. Bytes, so the rest stays exact."""
+    data = report.read_bytes()
+    report.write_bytes(re.sub(rb'hostname="[^"]*"', b'hostname="localhost"', data))
+
+
 def parse_results(xml_dir):
     """Totals and failed tests of all TEST-*.xml in a folder (for metadata.json)."""
     failures, totals = [], {"tests": 0, "failures": 0, "errors": 0, "skipped": 0}
@@ -74,8 +87,11 @@ def parse_results(xml_dir):
     return totals, failures
 
 
-def make_case(repo, cases_dir, sha, run):
-    """Build cases/<sha>/ from one fix commit: worktree with the buggy main code, the fix's tests, run, save."""
+def make_case(repo, cases_dir, sha, run, category="PRODUCT"):
+    """Build cases/<sha>/ from one commit: prepare the worktree, run the commit's test classes, save.
+
+    PRODUCT: old (buggy) main code + the commit's tests. TEST: the commit's main code + the old tests.
+    """
     full = git(repo, "rev-parse", sha).strip()
     short = full[:9]
     subject = git(repo, "log", "-1", "--format=%s", full).strip()
@@ -83,6 +99,9 @@ def make_case(repo, cases_dir, sha, run):
     files = [f for f in git(repo, "diff", "--name-only", full + "^1", full).splitlines() if f]
     main_files = [f for f in files if "/src/main/" in "/" + f]
     test_files = [f for f in files if "/src/test/" in "/" + f and f.endswith(".java")]
+    if category == "TEST":  # only tests that existed before the commit can be outdated
+        old = set(git(repo, "ls-tree", "-r", "--name-only", full + "^1").splitlines())
+        test_files = [f for f in test_files if f in old]
     if not main_files or not test_files:
         print(f"[{short}] skip: needs both main and test changes ({subject})")
         return
@@ -94,11 +113,16 @@ def make_case(repo, cases_dir, sha, run):
     if not wt.exists():
         wt.parent.mkdir(parents=True, exist_ok=True)
         git(repo, "worktree", "add", "--detach", str(wt), full)
-    # Put the buggy main code back, keep the fix's tests.
-    git(wt, "checkout", full + "^1", "--", *main_files)
-    # The change under test = fixed -> buggy (what a "bad PR" would look like).
-    (case / "change.diff").write_text(git(repo, "diff", full, full + "^1", "--", *main_files),
-                                      encoding="utf-8")
+    if category == "TEST":
+        # Put the old tests back, keep the new main code. The change under test = the commit itself.
+        git(wt, "checkout", full + "^1", "--", *test_files)
+        diff = git(repo, "diff", full + "^1", full, "--", *main_files)
+    else:
+        # Put the buggy main code back, keep the fix's tests.
+        git(wt, "checkout", full + "^1", "--", *main_files)
+        # The change under test = fixed -> buggy (what a "bad PR" would look like).
+        diff = git(repo, "diff", full, full + "^1", "--", *main_files)
+    (case / "change.diff").write_text(diff, encoding="utf-8")
 
     by_module = {}
     for f in test_files:
@@ -109,9 +133,11 @@ def make_case(repo, cases_dir, sha, run):
 
     meta = {
         "case_id": short, "commit": full, "subject": subject,
-        "expected_category": "PRODUCT",
-        "buggy_files": main_files, "tests_run": by_module,
+        "expected_category": category,
+        "buggy_files": main_files if category == "PRODUCT" else [], "tests_run": by_module,
     }
+    if category == "TEST":
+        meta["outdated_test_files"] = test_files
     if run:
         gradlew = str(wt / ("gradlew.bat" if IS_WIN else "gradlew"))
         cmd = [gradlew, "--continue", "-x", "jacocoTestReport"]
@@ -128,6 +154,7 @@ def make_case(repo, cases_dir, sha, run):
             src = wt / (mod or ".") / "build" / "test-results" / "test"
             for x in src.glob("TEST-*.xml"):
                 shutil.copy2(x, res / x.name)
+                hide_hostname(res / x.name)
         totals, failures = parse_results(res)
         meta.update({"totals": totals, "failures": failures, "usable": bool(failures)})
         status = f"{len(failures)} failing tests" if failures else "NO failures -> not usable"
@@ -142,10 +169,11 @@ def main():
     ap.add_argument("commits", nargs="+")
     ap.add_argument("--repo", default=str(Path(__file__).resolve().parents[2] / "wiremock"))
     ap.add_argument("--cases", default="cases")
+    ap.add_argument("--category", choices=("PRODUCT", "TEST"), default="PRODUCT")
     ap.add_argument("--no-run", action="store_true")
     a = ap.parse_args()
     for sha in a.commits:
-        make_case(a.repo, a.cases, sha, run=not a.no_run)
+        make_case(a.repo, a.cases, sha, run=not a.no_run, category=a.category)
 
 
 if __name__ == "__main__":

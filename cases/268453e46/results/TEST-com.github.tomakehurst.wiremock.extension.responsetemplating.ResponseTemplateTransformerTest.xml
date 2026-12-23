@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" tests="141" skipped="0" failures="2" errors="0" timestamp="2026-12-23T19:49:23.477Z" hostname="localhost" time="3.592">
+  <properties/>
+  <testcase name="repetition 1 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="2.289"/>
+  <testcase name="repetition 2 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.013"/>
+  <testcase name="repetition 3 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="repetition 4 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.009"/>
+  <testcase name="repetition 5 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="repetition 6 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="repetition 7 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.009"/>
+  <testcase name="repetition 8 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.007"/>
+  <testcase name="repetition 9 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="repetition 10 of 10" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="conditionalBranchingOnStringContainsBlock()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.014"/>
+  <testcase name="requestLinequeryParameters()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.027"/>
+  <testcase name="requestLinePathSegment0()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.015"/>
+  <testcase name="requestLineBaseUrlNonStandardPort()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="parsesJsonVariableToAMapOfMapsVariable()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.031"/>
+  <testcase name="base64EncodeValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="extractFormMultiValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="multiValueTemplatedResponseHeaders()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.053"/>
+  <testcase name="clearsTemplateCacheOnReset()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.018"/>
+  <testcase name="addsArrayItemWthSpecifiedStartPosition()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="joinWithNoParameterShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.012"/>
+  <testcase name="picksRandomElementFromLiteralList()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.029"/>
+  <testcase name="canTruncateARenderableDateToFirstOfMonth()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.021"/>
+  <testcase name="picksAsManyRandomItemsAsPossibleFromListVariableWhenCountSpecifiedHigherThanItemCount()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="requestLineUrl()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="parsesJsonVariableToAndReturns()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.007"/>
+  <testcase name="parsesEmptyJsonVariableToAnEmptyMap()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="jsonPathValueDefaultCanBeProvided()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.04"/>
+  <testcase name="correctlyRendersWhenContentExistsEitherSideOfTemplate()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="honours0CacheSizeLimit()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.011"/>
+  <testcase name="addsArrayItemWithMissingValueToAdd()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="deletesArrayItemWithNoPositionRemovesFromEnd()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="urlDecodeValueInline()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="valHelperReturnsDefaultsNullValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="parsesJsonLiteralToAMapOfMapsVariable()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="mathematicalOperations()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.01"/>
+  <testcase name="formatDecimalAsCurrencyWithLocale()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.034"/>
+  <testcase name="honoursCacheSizeLimit()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.013"/>
+  <testcase name="extractFormValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="requestHeaders()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="arrayStyleQueryParametersCanBeResolvedViaLookupHelper()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.01"/>
+  <testcase name="deletesArrayItemWithNegativePositionThrowsAnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.023">
+    <failure message="java.lang.AssertionError: &#13;&#10;Expected: is &quot;[ERROR: position must be greater than or equal to 0 and less than or equal to the size of the list]&quot;&#13;&#10;     but: was &quot;[ERROR: position must be greater than or equal to 0 and less than the size of the list]&quot;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Expected: is &quot;[ERROR: position must be greater than or equal to 0 and less than or equal to the size of the list]&quot;
+     but: was &quot;[ERROR: position must be greater than or equal to 0 and less than the size of the list]&quot;
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:6)
+	at com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest.deletesArrayItemWithNegativePositionThrowsAnError(ResponseTemplateTransformerTest.java:1007)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="clearsTemplateCacheWhenAnyStubRemovedReset()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="transformerParametersAreAppliedToTemplate()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.007"/>
+  <testcase name="joinWithItemsListedAndPrefixAndSuffix()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="joinWithObjectBody()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.01"/>
+  <testcase name="jsonPathValueDefaultsToEmptyString()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="templatizeBodyFile()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.01"/>
+  <testcase name="listElementOffsetFromEnd2()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="joinWithNumbersListedAndPrefixAndSuffix()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="base64DecodeValueWithoutPadding()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="conditionalBranchingOnStringMatchesRegexInline()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.012"/>
+  <testcase name="requestLineBaseUrlHttp()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="parsesEmptyJsonLiteralToAnEmptyMap()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="conditionalBranchingOnArrayContainsBlock()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.008"/>
+  <testcase name="generatesARandomInt()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.013"/>
+  <testcase name="deletesArrayItemWthSpecifiedStartPosition()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="conditionalBranchingOnStringContainsInline()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="base64EncodeContent()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="requestLineHost()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="requestLinePath()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="requestLinePort()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="fullUrl()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="trimValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="parseJsonReportsInvalidParameterErrors()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="dateTruncation()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.013"/>
+  <testcase name="trimContent()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="extractSingleRegexValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="urlEncodeValueInline()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="jsonExceptionShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.136"/>
+  <testcase name="requestLineBaseUrlHttps()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="multiValueCookies()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="stringHelper()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="joinWithItemsListed()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="urlPath()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="conditionalBranchingOnStringMatchesRegexBlock()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="addsArrayItemWithPositionGreaterThanTheArrayLengthThrowsAnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="addsArrayItemWthSpecifiedIntegerPosition()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="canTruncateARenderableDateToFirstHourOfDay()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="deletesArrayItemWthSpecifiedEndPosition()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="customHelper()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.007"/>
+  <testcase name="firstListElement()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="joinWithNumbersListed()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="singleValueTemplatedResponseHeaders()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="valHelperCanAssignValueToNamedVariableAndMaintainsType()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="nonExistentHelperShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="extractFormValueWithUrlDecoding()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="generatesARandomDecimal()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.01"/>
+  <testcase name="conditionalHelper()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="canParseLocalYearMonth()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="requestHeadersCaseInsensitive()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.007"/>
+  <testcase name="generatesARangeOfNumbersInAnArray()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.009"/>
+  <testcase name="regexExtractSupportsSpecifyingADefaultForWhenNothingMatches()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="deletesArrayItemWthSpecifiedIntegerPosition()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="extractMultipleRegexValues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="joinWithArrayOfStrings()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="calculateListSize()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="canParseLocalYear()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="picksRandomObjectFromListVariable()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="joinWithStringAsParameterShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="returnsReasonableDefaultWhenRegexExtractDoesNotMatchAnything()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="joinWithNoSeparatorShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="showsNothingWhenNoQueryParamsPresent()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="unknownTransformerParametersAreNotCausingIssues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="picksRandomElementFromListVariable()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="base64EncodeValueWithoutPadding()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="lastListElement()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="stringContainsCopesWithNullString()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="valHelperReturnsValueIfNotNullValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="clientIp()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="headersToRemoveFromProxyRequestAreUnchanged()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.006"/>
+  <testcase name="cookies()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="deletesArrayItemWithPositionGreaterThanTheArrayLengthThrowsAnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004">
+    <failure message="java.lang.AssertionError: &#13;&#10;Expected: is &quot;[ERROR: position must be greater than or equal to 0 and less than or equal to the size of the list]&quot;&#13;&#10;     but: was &quot;[ERROR: position must be greater than or equal to 0 and less than the size of the list]&quot;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Expected: is &quot;[ERROR: position must be greater than or equal to 0 and less than or equal to the size of the list]&quot;
+     but: was &quot;[ERROR: position must be greater than or equal to 0 and less than the size of the list]&quot;
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:6)
+	at com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest.deletesArrayItemWithPositionGreaterThanTheArrayLengthThrowsAnError(ResponseTemplateTransformerTest.java:1015)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="requestLineScheme()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="addsArrayItemWithNegativePositionThrowsAnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="urlPathNodes()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="requestBody()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="joinWithEmptyArray()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="requestLinePathSegment()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="valHelperCanAssignValueToNamedVariable()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.01"/>
+  <testcase name="generatesAnArrayLiteral()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.005"/>
+  <testcase name="joinWithNumbersListedAndPrefix()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="proxyBaseUrlWithAdditionalRequestHeader()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="joinWithNumbersListedAndSuffix()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="addsArrayItemWthSpecifiedEndPosition()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="calculateStringSize()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="templateCanBeUsedForWithBinaryContentType()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="base64DecodeValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="queryParameters()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="requestIdIsAvailableIdInTheTemplateModel()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="urlDecodeValueBlock()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.002"/>
+  <testcase name="joinWithDifferentSeparators()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.009"/>
+  <testcase name="squareBracketedRequestParameters1()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="squareBracketedRequestParameters2()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="urlPathNodesForRootPath()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="matchesRegexReturnsErrorIfMissingParameter()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="urlEncodeValueBlock()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.004"/>
+  <testcase name="calculateMapSize()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="areConditionalHelpersLoaded()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="addsArrayItemWithNoPositionAddsToEnd()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <testcase name="listElementOffsetFromEnd()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

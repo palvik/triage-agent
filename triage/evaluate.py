@@ -91,6 +91,8 @@ def print_table(scores: list[dict], summary: dict, out=sys.stdout) -> None:
     for s in scores:
         verdicts = ", ".join(f"{'✓' if g['correct'] else '✗'} {g['category']} {g['confidence']:.2f}" for g in s["groups"])
         hunks = f"{sum(g['hunk_in_buggy_file'] for g in s['groups'])}/{len(s['groups'])}"
+        if s["expected"] != "PRODUCT":
+            hunks = "-"  # only PRODUCT cases have a buggy hunk to find
         print(f"| {s['case']} | {s['expected']} | {s['failed_tests']} | {len(s['groups'])} | {verdicts} | {hunks} | "
               f"{s['bug_drafts']} / {s['expected_bugs']} | {s['show_stopper_false_alarms']} |", file=out)
     print(f"\nGroup accuracy {summary['group_accuracy']:.0%} ({summary['groups']} groups), "

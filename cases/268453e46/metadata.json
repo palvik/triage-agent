@@ -1,0 +1,40 @@
+{
+  "case_id": "268453e46",
+  "commit": "268453e463416362035da460054fb93d87e2b1a9",
+  "subject": "Return helper errors for out-of-range arrayRemove positions",
+  "expected_category": "TEST",
+  "buggy_files": [],
+  "tests_run": {
+    "": [
+      "com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest",
+      "com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayRemoveHelperTest"
+    ]
+  },
+  "outdated_test_files": [
+    "src/test/java/com/github/tomakehurst/wiremock/extension/responsetemplating/ResponseTemplateTransformerTest.java",
+    "src/test/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ArrayRemoveHelperTest.java"
+  ],
+  "totals": {
+    "tests": 143,
+    "failures": 2,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "class": "com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest",
+      "test": "deletesArrayItemWithNegativePositionThrowsAnError()",
+      "kind": "failure",
+      "type": "java.lang.AssertionError",
+      "message": "java.lang.AssertionError: \r\nExpected: is \"[ERROR: position must be greater than or equal to 0 and less than or equal to the size of the list]\"\r\n     but: was \"[ERROR: position must be greater than or equal to 0 and less than the size of the list]\""
+    },
+    {
+      "class": "com.github.tomakehurst.wiremock.extension.responsetemplating.ResponseTemplateTransformerTest",
+      "test": "deletesArrayItemWithPositionGreaterThanTheArrayLengthThrowsAnError()",
+      "kind": "failure",
+      "type": "java.lang.AssertionError",
+      "message": "java.lang.AssertionError: \r\nExpected: is \"[ERROR: position must be greater than or equal to 0 and less than or equal to the size of the list]\"\r\n     but: was \"[ERROR: position must be greater than or equal to 0 and less than the size of the list]\""
+    }
+  ],
+  "usable": true
+}

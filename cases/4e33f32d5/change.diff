@@ -1,0 +1,20 @@
+diff --git a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ToJsonHelper.java b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ToJsonHelper.java
+index 9d93a4cf3..b7987291e 100644
+--- a/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ToJsonHelper.java
++++ b/wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/responsetemplating/helpers/ToJsonHelper.java
+@@ -1,5 +1,5 @@
+ /*
+- * Copyright (C) 2024-2025 Thomas Akehurst
++ * Copyright (C) 2024-2026 Thomas Akehurst
+  *
+  * Licensed under the Apache License, Version 2.0 (the "License");
+  * you may not use this file except in compliance with the License.
+@@ -22,7 +22,7 @@ class ToJsonHelper extends HandlebarsHelper<Object> {
+   @Override
+   public String apply(Object obj, Options options) {
+     if (obj == null) {
+-      return "";
++      return "null";
+     } else {
+       return Json.write(obj);
+     }
