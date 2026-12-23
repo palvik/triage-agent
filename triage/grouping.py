@@ -2,7 +2,8 @@
 
 Pass 1 (signature, decided 13.12): exception type + `class.method` of the first N WireMock frames of the
 thrown exception (skip JDK/3rd-party, test classes, JUnit/Gradle; no line numbers). If the trace has no such
-frame (e.g. an HTTP acceptance test failing on an assertion), the key is type + normalized message.
+frame (e.g. an HTTP acceptance test failing on an assertion), the key is type + test class +
+normalized message: the message alone is too general ("Expected: is <str> but: was <str>" fits any test).
 
 Pass 2 (hunk merge, decided 14.12, option B): groups whose stack-trace frames fall inside the same diff hunk
 (new-side line range) are merged. Groups without such a frame stay as they are.
@@ -86,7 +87,7 @@ def _frame_key(frame: Frame) -> str:
 
 
 def signature(failure: Failure, n_frames: int = DEFAULT_FRAMES) -> str:
-    """Grouping key: exception type + first N WireMock frames, or type + normalized message without them."""
+    """Grouping key: exception type + first N WireMock frames, or type + test class + message without them."""
     exc = failure.type or "<no type>"
     frames = product_frames(failure)[:n_frames]
     if frames:
@@ -94,7 +95,8 @@ def signature(failure: Failure, n_frames: int = DEFAULT_FRAMES) -> str:
     message = failure.message or ""
     if message.startswith(exc):  # JUnit repeats the type in the message
         message = message[len(exc):].lstrip(": ")
-    return f"{exc} | msg: {normalize_message(message)}"
+    test_class = failure.classname.split("$", 1)[0]  # nested test classes count as their outer class
+    return f"{exc} | {test_class} | msg: {normalize_message(message)}"
 
 
 def _short_id(text: str) -> str:
