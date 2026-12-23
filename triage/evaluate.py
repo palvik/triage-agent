@@ -108,6 +108,7 @@ def main(argv=None) -> int:
     args = p.parse_args(argv)
 
     load_dotenv()
+    from triage.classify import model_name
     from triage.graph import build_graph
 
     graph = build_graph()
@@ -116,7 +117,7 @@ def main(argv=None) -> int:
         print(f"... {meta['case_id']}", file=sys.stderr)
         result = graph.invoke(case_inputs(CASES / meta["case_id"], args.results))
         scores.append(score_case(meta, result))
-    summary = summarize(scores)
+    summary = {"model": model_name(), **summarize(scores)}
     print_table(scores, summary)
 
     RUNS.mkdir(parents=True, exist_ok=True)

@@ -5,10 +5,11 @@ import pytest
 from langchain_core.messages import HumanMessage, SystemMessage
 
 from fakes import FakeLLM, make_verdict
-from triage.classify import MAX_MESSAGE, SYSTEM_PROMPT, classify_group, render_group
+from triage.classify import DEFAULT_MODEL, MAX_MESSAGE, SYSTEM_PROMPT, classify_group, make_llm, render_group
 from triage.diff import parse_diff
 from triage.grouping import group_failures
 from triage.junit import parse_reports
+from triage.verdict import FailureVerdict
 
 CASES = Path(__file__).resolve().parent.parent / "cases"
 WORKTREES = CASES / "_worktrees"
@@ -114,3 +115,24 @@ def test_classify_group_sends_system_and_human_messages():
 def test_system_prompt_names_all_categories():
     for category in ("PRODUCT", "TEST", "SYSTEM", "UNKNOWN"):
         assert f"- {category}:" in SYSTEM_PROMPT
+
+
+@pytest.mark.parametrize("env, expected", [(None, DEFAULT_MODEL), ("", DEFAULT_MODEL), ("other-model", "other-model")])
+def test_make_llm_takes_the_model_from_env_and_sends_no_temperature(monkeypatch, env, expected):
+    created = []
+
+    class FakeChat:
+        def __init__(self, **kwargs):
+            created.append(kwargs)
+
+        def with_structured_output(self, schema):
+            return schema
+
+    monkeypatch.setattr("triage.classify.load_dotenv", lambda: None)  # do not read the real .env
+    monkeypatch.setattr("triage.classify.ChatOpenAI", FakeChat)
+    if env is None:
+        monkeypatch.delenv("OPENAI_MODEL", raising=False)
+    else:
+        monkeypatch.setenv("OPENAI_MODEL", env)
+    assert make_llm() is FailureVerdict
+    assert created == [{"model": expected}]

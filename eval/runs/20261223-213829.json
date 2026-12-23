@@ -1,0 +1,115 @@
+{
+  "summary": {
+    "model": "gpt-6-luna",
+    "cases": 3,
+    "groups": 6,
+    "group_accuracy": 1.0,
+    "cases_all_correct": 3,
+    "product_hunk_hits": "6/6",
+    "bug_drafts": 4,
+    "expected_bugs": 3,
+    "extra_bugs": 1,
+    "show_stopper_false_alarms": 0
+  },
+  "cases": [
+    {
+      "case": "8939df930",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "d48d7176",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.97,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java@@-112,12+109,7",
+          "summary": "Mislabelled gzip request bodies now fail instead of passing through"
+        },
+        {
+          "group": "5d23aac4",
+          "tests": 2,
+          "category": "PRODUCT",
+          "confidence": 0.98,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java@@-112,12+109,7",
+          "summary": "Gzip-labelled non-gzip and empty bodies now fail during decompression"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "ca32b117f",
+      "expected": "PRODUCT",
+      "failed_tests": 1,
+      "groups": [
+        {
+          "group": "cabee372",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java@@-380,8+380,7",
+          "summary": "Dribbled responses leave their body stream open"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "fec249424",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "b2e1d424",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 1.0,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java@@-158,7+158,7",
+          "summary": "withTransformerParameter now throws when given a null value"
+        },
+        {
+          "group": "fad87733",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.99,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java@@-52,7+51,7",
+          "summary": "Parameters.one() now throws when given a null value"
+        },
+        {
+          "group": "6e8d21a8",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.78,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java@@-52,7+51,7",
+          "summary": "Parameters.one rejects null values used in webhook extra fields"
+        }
+      ],
+      "bug_drafts": 2,
+      "expected_bugs": 1,
+      "extra_bugs": 1,
+      "show_stopper_false_alarms": 0
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 import io
 from pathlib import Path
 
-from fakes import FakeLLM, make_verdict
+from fakes import HonestLLM, make_verdict
 from triage.evaluate import load_cases, print_table, score_case, summarize
 from triage.graph import build_graph
 from triage.run import case_inputs
@@ -12,7 +12,7 @@ HUNK = "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/Strea
 
 
 def result_for(case_id, *verdicts):
-    return build_graph(FakeLLM(*verdicts)).invoke(case_inputs(CASES / case_id))
+    return build_graph(HonestLLM(*verdicts)).invoke(case_inputs(CASES / case_id))
 
 
 def meta(case_id):

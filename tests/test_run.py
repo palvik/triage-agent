@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from fakes import FakeLLM, make_verdict
+from fakes import HonestLLM, make_verdict
 from triage.bugs import BugDraft
 from triage.graph import build_graph
 from triage.run import act, case_inputs, print_result
@@ -98,7 +98,7 @@ def test_invalid_answer_is_asked_again():
 
 
 def test_print_result_shows_groups_verdicts_and_drafts():
-    result = build_graph(FakeLLM(make_verdict(show_stopper=True))).invoke(case_inputs(CASES / "8939df930"))
+    result = build_graph(HonestLLM(make_verdict(show_stopper=True))).invoke(case_inputs(CASES / "8939df930"))
     out = io.StringIO()
     print_result(result, out)
     text = out.getvalue()
