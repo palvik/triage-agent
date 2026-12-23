@@ -2,6 +2,8 @@
 import io
 from pathlib import Path
 
+import pytest
+
 from fakes import HonestLLM, make_verdict
 from triage.evaluate import load_cases, print_table, score_case, summarize
 from triage.graph import build_graph
@@ -53,3 +55,22 @@ def test_summary_and_table():
     out = io.StringIO()
     print_table(scores, summary, out)
     assert out.getvalue().count("\n| ") == 2 and "Group accuracy 67%" in out.getvalue()
+
+
+@pytest.mark.parametrize("case_id, failed", [("268453e46", 2), ("4e33f32d5", 1)])
+def test_outdated_test_cases_expect_one_aut_bug(case_id, failed):
+    result = result_for(case_id, make_verdict(category="TEST"))
+    s = score_case(meta(case_id), result)
+    assert meta(case_id)["outdated_test_files"] and meta(case_id)["buggy_files"] == []
+    assert s["expected"] == "TEST" and s["failed_tests"] == failed
+    assert [d.project for d in result["drafts"]] == ["AUT"] * len(s["groups"])
+    summary = summarize([s])
+    assert summary["product_hunk_hits"] == "0/0"  # hunks are scored for PRODUCT cases only
+    out = io.StringIO()
+    print_table([s], summary, out)
+    assert "| - | 1 / 1 |" in out.getvalue()
+
+
+def test_an_outdated_test_reported_as_product_is_scored_wrong():
+    s = score_case(meta("4e33f32d5"), result_for("4e33f32d5", make_verdict(category="PRODUCT")))
+    assert [g["correct"] for g in s["groups"]] == [False]

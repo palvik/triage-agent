@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayRemoveHelperTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-23T19:49:23.141Z" hostname="localhost" time="1.831">
+  <properties/>
+  <testcase name="deletesTheValueAtTheIntegerPositionSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayRemoveHelperTest" time="1.752"/>
+  <testcase name="deletesTheLastValueWhenNoPositionSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayRemoveHelperTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
