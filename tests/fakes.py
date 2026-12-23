@@ -1,5 +1,7 @@
 """Test doubles: an LLM that answers without the network."""
-from triage.verdict import FailureVerdict
+import re
+
+from triage.verdict import Evidence, FailureVerdict
 
 
 def make_verdict(**overrides) -> FailureVerdict:
@@ -27,3 +29,18 @@ class FakeLLM:
     def invoke(self, messages):
         self.calls.append(messages)
         return self.verdicts[min(len(self.calls), len(self.verdicts)) - 1]
+
+
+class HonestLLM(FakeLLM):
+    """A FakeLLM that passes `validate`: it cites the first failed test of its prompt, and for PRODUCT without a
+    suspected hunk the first diff hunk of its prompt."""
+
+    def invoke(self, messages):
+        verdict = super().invoke(messages)
+        prompt = messages[-1].content
+        test_id = re.search(r"^### (\S+#.+)$", prompt, re.MULTILINE).group(1)
+        hunk = re.search(r"^### hunk id: (.+)$", prompt, re.MULTILINE)
+        update = {"evidence": [Evidence(kind="test", ref=test_id, why="it failed")]}
+        if verdict.category == "PRODUCT" and verdict.suspected_hunk is None and hunk:
+            update["suspected_hunk"] = hunk.group(1)
+        return verdict.model_copy(update=update)

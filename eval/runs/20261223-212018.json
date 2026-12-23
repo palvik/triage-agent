@@ -1,0 +1,114 @@
+{
+  "summary": {
+    "cases": 3,
+    "groups": 6,
+    "group_accuracy": 1.0,
+    "cases_all_correct": 3,
+    "product_hunk_hits": "6/6",
+    "bug_drafts": 4,
+    "expected_bugs": 3,
+    "extra_bugs": 1,
+    "show_stopper_false_alarms": 1
+  },
+  "cases": [
+    {
+      "case": "8939df930",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "d48d7176",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.95,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": true,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java@@-112,12+109,7",
+          "summary": "Change to GzipDecompressingInputStreamSource breaks handling of mislabelled gzip requests"
+        },
+        {
+          "group": "5d23aac4",
+          "tests": 2,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/common/StreamSources.java@@-112,12+109,7",
+          "summary": "Decompression of non-gzip data labeled as gzip now throws exceptions"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 1
+    },
+    {
+      "case": "ca32b117f",
+      "expected": "PRODUCT",
+      "failed_tests": 1,
+      "groups": [
+        {
+          "group": "cabee372",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-jetty/src/main/java/com/github/tomakehurst/wiremock/jetty/WireMockHandlerDispatchingServlet.java@@-380,8+380,7",
+          "summary": "Body stream is not closed in WireMockHandlerDispatchingServlet, causing resource leak"
+        }
+      ],
+      "bug_drafts": 1,
+      "expected_bugs": 1,
+      "extra_bugs": 0,
+      "show_stopper_false_alarms": 0
+    },
+    {
+      "case": "fec249424",
+      "expected": "PRODUCT",
+      "failed_tests": 3,
+      "groups": [
+        {
+          "group": "b2e1d424",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java@@-158,7+158,7",
+          "summary": "withTransformerParameter throws NullPointerException when value is null"
+        },
+        {
+          "group": "fad87733",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/extension/Parameters.java@@-52,7+51,7",
+          "summary": "Parameters.one() throws NullPointerException when given a null value due to Map.of() usage"
+        },
+        {
+          "group": "6e8d21a8",
+          "tests": 1,
+          "category": "PRODUCT",
+          "confidence": 0.9,
+          "correct": true,
+          "hunk_in_buggy_file": true,
+          "show_stopper_proposed": false,
+          "suspected_hunk": "wiremock-core/src/main/java/com/github/tomakehurst/wiremock/client/ResponseDefinitionBuilder.java@@-158,7+158,7",
+          "summary": "Change from Collections.singletonMap to Map.of causes JSON deserialization failure for null values"
+        }
+      ],
+      "bug_drafts": 2,
+      "expected_bugs": 1,
+      "extra_bugs": 1,
+      "show_stopper_false_alarms": 0
+    }
+  ]
+}

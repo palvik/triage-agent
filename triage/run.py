@@ -10,7 +10,6 @@ the engineer's Approve (approval_mode=new_bugs, the default); a proposed show st
 The approval here is a console prompt - a stand-in for the LangGraph interrupt + FastAPI endpoint.
 """
 import argparse
-import os
 import sys
 from pathlib import Path
 
@@ -134,11 +133,12 @@ def main(argv=None) -> int:
 
     if args.allure is not None:
         from triage.allure import write_allure_results
+        from triage.classify import model_name
 
         out = Path(args.allure) if args.allure else Path("out") / "allure-results" / args.case.name
         issues = {g: r["key"] for r in log if r.get("key") for g in r.get("groups", [r["group"]])}
         write_allure_results(result, out, issues, jira_url, run_name=args.case.name,
-                             extra_env={"Model": os.getenv("OPENAI_MODEL", "gpt-4.1-mini")})
+                             extra_env={"Model": model_name()})
         print(f"\nAllure results: {out}  ->  allure generate --single-file {out} -o out/allure-report/"
               f"{args.case.name} --clean")
     return 0

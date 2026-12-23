@@ -11,6 +11,8 @@ from triage.grouping import FailureGroup
 from triage.source import failing_test_source
 from triage.verdict import FailureVerdict
 
+DEFAULT_MODEL = "gpt-6-luna"
+
 MAX_MESSAGE = 1000
 MAX_FRAMES = 12
 
@@ -70,18 +72,35 @@ def render_group(group: FailureGroup, hunks: list[Hunk], source_root: str | None
     return "\n".join(lines)
 
 
-def make_llm():
-    """The model from .env (OPENAI_MODEL, default gpt-4.1-mini), temperature 0, answering as FailureVerdict."""
+def model_name() -> str:
+    """The model to use: OPENAI_MODEL from .env, else DEFAULT_MODEL."""
     load_dotenv()
-    llm = ChatOpenAI(model=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"), temperature=0)
+    return os.getenv("OPENAI_MODEL") or DEFAULT_MODEL
+
+
+def make_llm():
+    """The model answering as FailureVerdict. No temperature: gpt-6-luna accepts only its default."""
+    llm = ChatOpenAI(model=model_name())
     return llm.with_structured_output(FailureVerdict)
 
 
-def classify_group(llm, group: FailureGroup, hunks: list[Hunk], source_root: str | None = None) -> FailureVerdict:
-    """Ask the LLM for the verdict of one failure group: system prompt + the rendered group."""
+def render_problems(problems: list[str]) -> str:
+    """The retry hint for the LLM: what was wrong in its previous answer."""
+    lines = ["## Your previous answer was rejected"]
+    for problem in problems:
+        lines.append(f"- {problem}")
+    lines.append("Answer again. Cite only facts that appear in the input above, copied exactly.")
+    return "\n".join(lines)
+
+
+def classify_group(llm, group: FailureGroup, hunks: list[Hunk], source_root: str | None = None,
+                   problems: list[str] | None = None) -> FailureVerdict:
+    """Ask the LLM for the verdict of one failure group; problems = why its previous answer was rejected."""
+    text = render_group(group, hunks, source_root)
+    if problems:
+        text += "\n\n" + render_problems(problems)
     messages = [
         SystemMessage(content=SYSTEM_PROMPT),
-        HumanMessage(content=render_group(group, hunks, source_root)),
+        HumanMessage(content=text),
     ]
     return llm.invoke(messages)
-

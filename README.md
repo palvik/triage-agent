@@ -25,7 +25,9 @@ flowchart TD
     subgraph G [LangGraph workflow]
         B --> C[group]
         C --> D[classify<br/><i>LLM, one call per group</i>]
-        D --> E[propose_bugs]
+        D --> V{validate<br/><i>cited facts exist?</i>}
+        V -->|errors, 1 retry| D
+        V -->|valid, or UNKNOWN| E[propose_bugs]
     end
     E --> F{bug-opening policy}
     F -->|open duplicate| H[comment on it<br/><i>automatic</i>]
@@ -43,10 +45,13 @@ flowchart TD
 3. **classify** sends each group to the LLM: failed tests, messages, frames, the failing test's source and all
    diff hunks. The answer is a typed `FailureVerdict`: category (PRODUCT / TEST / SYSTEM / UNKNOWN), confidence,
    severity on the Jira Priority scale, show-stopper proposal, root cause, suspected hunk and evidence.
-4. **propose_bugs** turns verdicts into bug drafts in Jira wiki markup: root cause, failed tests, a Gradle
+4. **validate** checks in plain code that every cited test, frame, hunk and quote exists in the input, and that
+   PRODUCT names a hunk. A bad verdict goes back to the LLM once with the list of errors; if it is still bad, it
+   becomes UNKNOWN and gets no bug.
+5. **propose_bugs** turns verdicts into bug drafts in Jira wiki markup: root cause, failed tests, a Gradle
    command to reproduce with expected vs. actual, the suspected change and a shortened stack trace.
    *One bug per suspected change*: groups that cite the same hunk become one bug.
-5. **Bug-opening policy** (outside the graph for now): an open issue with the group's label is a duplicate and
+6. **Bug-opening policy** (outside the graph for now): an open issue with the group's label is a duplicate and
    gets a comment; a new bug waits for a human; a proposed show stopper is always asked, and only a human makes
    it Priority Highest. UNKNOWN gets no ticket.
 
@@ -56,7 +61,7 @@ Reverting a real WireMock fix makes 3 of 19 tests fail: `ZipException`, `EOFExce
 test that gets `500` instead of the body. The signatures give 3 groups; two of them share a frame inside the same
 hunk of `StreamSources.java`, so the hunk merge leaves 2. The HTTP test's stack trace never reaches WireMock code,
 but the model reads `ZipException: Not in GZIP format` in the response and names the same hunk. Both verdicts:
-PRODUCT, confidence 0.90-0.95. Result: **one bug** in project PROD, listing all 3 tests.
+PRODUCT, confidence above 0.95. Result: **one bug** in project PROD, listing all 3 tests.
 
 ## Design decisions
 
@@ -85,11 +90,17 @@ PRODUCT, confidence 0.90-0.95. Result: **one bug** in project PROD, listing all 
 | `8939df930` | gzip-mislabelled body | 3 | 2 | 1 |
 | `fec249424` | null transformer parameter | 3 | 3 | 2 |
 
-gpt-4.1-mini, temperature 0, 21.12.2026:
+Two models, same prompt, 3 runs each, 23.12.2026:
 
-- **6/6** groups classified right; **6/6** suspected hunks in the file the real fix changed;
-- **4 bugs for 3 real causes** (6 before the "one bug per suspected change" merge);
-- **2 false show-stopper proposals**: the model over-flags a rare path, so a human always decides.
+| | gpt-4.1-mini (temperature 0) | gpt-6-luna (current) |
+|---|---|---|
+| groups classified right | 6/6 | 6/6 |
+| suspected hunk in the file the real fix changed | 6/6 | 6/6 |
+| bugs for 3 real causes | 4 | 4 |
+| false show-stopper proposals per run | 2, 1, 2 | 0, 0, 0 |
+
+OpenAI retires gpt-4.1-mini on 14.01.2027; gpt-6-luna is the replacement it recommends. Merging by suspected change
+brought the bugs down from 6 to 4. A human still decides on every show stopper.
 
 Known limits: in `fec249424` the same mistake sits in two files, i.e. two hunks, so it still gives two bugs
 (needs an LLM "same root cause" merge). All current cases are PRODUCT; TEST and SYSTEM cases come next, so the
@@ -102,17 +113,18 @@ confusion matrix is not meaningful yet.
 - [x] Bug drafts with reproduce steps; Jira create / duplicate search / comment; cleanup script
 - [x] Evaluation harness on golden cases; Allure report with the verdicts
 - [x] Playground: fixed vs. buggy WireMock builds of each golden case
-- [ ] `validate` node: every cited test, file and line must exist; one retry, then UNKNOWN
+- [x] `validate` node: every cited test, frame, hunk and quote must exist; one retry, then UNKNOWN
 - [ ] Human approval as a LangGraph `interrupt` + FastAPI endpoint, state in a SQLite checkpointer
 - [ ] TEST and SYSTEM golden cases (outdated tests; busy port, low `-Xmx`, other time zone, no network)
+- [ ] A second model that checks whether the verdict follows from the evidence (needs harder golden cases first)
 - [ ] Agent with tools (`rerun_tests`, `coverage_vs_diff`, `search_past_failures`, ...) vs. without, and long-term
       memory (LangGraph `Store`: flaky-test history, past verdicts as few-shot examples)
 - [ ] Email summary per run; circuit breaker for mass failures
 
 ## Tech stack
 
-Python 3.12+, LangGraph, LangChain OpenAI (gpt-4.1-mini, structured output), Pydantic, httpx (Jira Cloud REST API),
-pytest (110 tests, no network: fake LLM and fake Jira transport), Allure 2, WireMock + Gradle + JaCoCo on the Java
+Python 3.12+, LangGraph, LangChain OpenAI (gpt-6-luna, structured output), Pydantic, httpx (Jira Cloud REST API),
+pytest (141 tests, no network: fake LLM and fake Jira transport), Allure 2, WireMock + Gradle + JaCoCo on the Java
 side.
 
 ## Project layout
@@ -123,6 +135,7 @@ triage/            the agent
   diff.py            unified diff -> hunks              grouping.py     signature + hunk merge
   graph.py           LangGraph workflow                 classify.py     prompt + LLM call
   verdict.py         FailureVerdict (structured output) source.py       failing test's source
+  validate.py        do the cited facts exist?
   bugs.py            bug drafts, one per cause          jira.py         fenced Jira client
   run.py             CLI: one case                      evaluate.py     CLI: all golden cases
   allure.py          Allure results                     cli.py          CLI: show the grouping
