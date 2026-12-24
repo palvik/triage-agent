@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:21.996Z" hostname="localhost" time="0.147">
+  <properties/>
+  <testcase name="static_dsl_throws_error_when_attempting_to_use_path_param_matchers_without_path_template()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.006"/>
+  <testcase name="returns_non_match_without_error_when_request_url_path_does_not_match_template()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.014"/>
+  <testcase name="matches_path_template_with_single_bound_variable()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.025"/>
+  <testcase name="instance_dsl_throws_error_when_attempting_to_use_path_param_matchers_without_path_template()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.004"/>
+  <testcase name="correctly_matches_when_query_parameters_present_in_request_and_last_path_node_is_variable()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.009"/>
+  <testcase name="matches_path_template_without_bound_variable()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.013"/>
+  <testcase name="correctly_matches_when_query_parameters_present_in_request_and_last_path_node_is_constant()" classname="com.github.tomakehurst.wiremock.UrlPathTemplateMatchingTest" time="0.01"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

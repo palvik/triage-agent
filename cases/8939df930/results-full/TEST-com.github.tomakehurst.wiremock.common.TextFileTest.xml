@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.TextFileTest" tests="2" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:36:47.704Z" hostname="localhost" time="0.008">
+  <properties/>
+  <testcase name="returnsPathToFileOnLinuxSystems()" classname="com.github.tomakehurst.wiremock.common.TextFileTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="returnsPathToFileOnWindowsSystems()" classname="com.github.tomakehurst.wiremock.common.TextFileTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

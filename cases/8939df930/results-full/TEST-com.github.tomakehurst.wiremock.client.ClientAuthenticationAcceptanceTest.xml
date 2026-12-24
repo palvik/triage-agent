@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:46.548Z" hostname="localhost" time="0.779">
+  <properties/>
+  <testcase name="supportsBasicAuthenticator()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.122"/>
+  <testcase name="supportsShorthandBasicAuthWithHttps()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.181"/>
+  <testcase name="canRequireHttpsOnAdminApi()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.09"/>
+  <testcase name="supportsCustomAuthenticator()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.093"/>
+  <testcase name="throwsNotAuthorisedExceptionWhenWrongBasicCredentialsProvided()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.096"/>
+  <testcase name="supportsTokenAuthenticatorViaStaticDsl()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.098"/>
+  <testcase name="supportsBasicAuthenticatorViaStaticDsl()" classname="com.github.tomakehurst.wiremock.client.ClientAuthenticationAcceptanceTest" time="0.092"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

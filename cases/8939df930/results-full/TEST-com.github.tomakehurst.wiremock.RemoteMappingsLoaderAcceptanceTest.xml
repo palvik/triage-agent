@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:19.007Z" hostname="localhost" time="0.604">
+  <properties/>
+  <testcase name="loadMultipleMappingsFromOneFile()" classname="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" time="0.094"/>
+  <testcase name="loadsTheMappingsFromTheDirectorySpecifiedIntoTheRemoteWireMockServer()" classname="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" time="0.076"/>
+  <testcase name="convertsBodyFileToStringBodyWhenAKnownTextTypeFromFileExtension()" classname="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" time="0.129"/>
+  <testcase name="convertsBodyFileToStringBodyWhenAKnownTextTypeFromContentTypeHeader()" classname="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" time="0.059"/>
+  <testcase name="convertsBodyFileToStringBodyWhenAKnownImageTypeFromFileExtension()" classname="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" time="0.064"/>
+  <testcase name="convertsBodyFileToStringBodyWhenAKnownImageTypeFromContentTypeHeader()" classname="com.github.tomakehurst.wiremock.RemoteMappingsLoaderAcceptanceTest" time="0.067"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock13019501465151734937
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

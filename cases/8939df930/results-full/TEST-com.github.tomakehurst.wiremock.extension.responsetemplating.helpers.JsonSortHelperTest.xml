@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" tests="81" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:01.915Z" hostname="localhost" time="0.327">
+  <properties/>
+  <testcase name="sortsComplexEmoji()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.006"/>
+  <testcase name="sortsArrayByDateFieldDescending()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.006"/>
+  <testcase name="sortsWithNullsLast()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsArrayWithDuplicateValues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="returnsSingleElementArrayUnchanged()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[1] invalid json" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.005"/>
+  <testcase name="[2] [ { &quot;id&quot;: 456 } " classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.001"/>
+  <testcase name="[3] " classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[4]  " classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsArrayWithAllNullValues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.005"/>
+  <testcase name="errorsWhenJsonPathUsesFilterInsteadOfWildcard()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="errorsWhenInputIsJsonNull()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[1] invalid" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[2] ascending" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="[3] descending" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[4] up" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[5] down" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[6] ASC" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[7] DESC" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="[8]  " classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[9] " classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.001"/>
+  <testcase name="errorsIfJsonPathDoesNotReferenceAnArray()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="providesHelpfulErrorMessageForMultipleWildcards()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsArrayWithBracketNotationPropertyAccess()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.006"/>
+  <testcase name="[1] {}" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.006"/>
+  <testcase name="[2] []" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[3] true" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[4] null" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[5] 123" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="handlesComplexJsonPathGracefully()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="errorsIfSortValuesDoNotMatchArraySize()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsStringsWithEmoji()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsWithNullsFirstByDefault()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="errorsIfNullsParameterIsInvalid()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsArrayWhenSortFieldIsMissingFromAllObjects()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="errorsIfJsonPathDoesNotMatchAnyValues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="errorsIfRootIsNotAnArrayWhenUsingRootPath()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="errorsIfJsonpathIsNotProvided()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="errorsIfSortFieldIsUnsupportedType()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="orderParameterIsOptionalAndDefaultsToAscending()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="acceptsNestedArrayJsonPath()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="maintainsSortStabilityForEqualValues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsStringFieldDescending()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsNumbersWithDuplicateValues()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsArrayWithSomeObjectsMissingSortField()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="errorsIfJsonPathExpressionIsInvalid()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[1] [{id=456, name=bob}, {id=123, name=alice}, {id=321, name=sam}]" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="[2] {id=456, name=bob}" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="[3] true" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[4] null" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[5] 123" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="sortsLargeIntegersCorrectly()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsMixedPositiveAndNegativeNumbers()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsMixedIntegerAndFloatNumbers()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.008"/>
+  <testcase name="sortsComplexObjectsByDateFieldWithMixedDataTypes()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.008"/>
+  <testcase name="errorsIfSortFieldHasMixedTypes()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsArrayByStringFieldAscending()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsArrayByNumericFieldDescending()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.005"/>
+  <testcase name="maintainsOrderForNestedFieldAccess()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="errorsIfInputJsonIsNotAnArray()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="sortsNestedArrayAtSpecificIndex()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsNumbersWithNullsFirst()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.006"/>
+  <testcase name="sortsSimpleArrayOfNumbers()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="errorsIfOrderParameterIsNotAString()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsUnicodeStringsCorrectly()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsSimpleArrayOfStrings()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.001"/>
+  <testcase name="errorsIfMoreThanOneParameterIsProvided()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="[1] $.name" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="[2] $.users.name" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="[3] $" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.005"/>
+  <testcase name="[4] name" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="acceptsValidJsonPathWithArrayWildcard()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsStringsByCaseSensitiveUnicodeOrder()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsArrayByDateFieldInIso8601Format()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="sortsArrayByBooleanField()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.004"/>
+  <testcase name="sortsNestedArrayByField()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="returnsEmptyArrayUnchanged()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="sortsVeryLargeNegativeNumbers()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <testcase name="sortsRightToLeftText()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsMixedAsciiAccentedAndEmoji()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.002"/>
+  <testcase name="sortsArrayByNumericFieldAscending()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.JsonSortHelperTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

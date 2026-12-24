@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.367Z" hostname="localhost" time="0.019">
+  <properties/>
+  <testcase name="returnsGivenProtocol()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.0"/>
+  <testcase name="returnsGivenBrowserProxyRequest()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.0"/>
+  <testcase name="builderThrowsOnMissingAbsoluteUrl()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.002"/>
+  <testcase name="returnsNoClientIpByDefault()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="builderThrowsOnMissingMethod()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="returnsGivenClientIp()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="returnsNoBrowserProxyRequestByDefault()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="returnsNoCookiesByDefault()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="returnsGivenMultipart()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="returnsGivenMethod()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.001"/>
+  <testcase name="builderCreatesMinimalRequest()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.0"/>
+  <testcase name="returnsGivenUrlPieces()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.0"/>
+  <testcase name="returnsNoProtocolByDefault()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.0"/>
+  <testcase name="returnsNoMultipartByDefault()" classname="com.github.tomakehurst.wiremock.http.ImmutableRequestTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

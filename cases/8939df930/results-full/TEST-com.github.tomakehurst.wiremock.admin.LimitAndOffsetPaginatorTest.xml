@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:38.291Z" hostname="localhost" time="0.007">
+  <properties/>
+  <testcase name="rejectsNegativeOffset()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.001"/>
+  <testcase name="returnsWholeListWhenBothParametersAreNull()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.0"/>
+  <testcase name="returnsEmptyListWhenSourceIsEmpty()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.001"/>
+  <testcase name="returnsFromOffSetToTheEndWhenOnlyOffsetIsSpecified()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.0"/>
+  <testcase name="rejectsNegativeLimit()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.001"/>
+  <testcase name="returnsRangeWhenBothAreSpecified()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.0"/>
+  <testcase name="returnsTruncatedListFromStartWhenOnlyLimitIsSpecified()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.0"/>
+  <testcase name="returnsToEndOfListWhenTopBoundIsGreaterThanListSize()" classname="com.github.tomakehurst.wiremock.admin.LimitAndOffsetPaginatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

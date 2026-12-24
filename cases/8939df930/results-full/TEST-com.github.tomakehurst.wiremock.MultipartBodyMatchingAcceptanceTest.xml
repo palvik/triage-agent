@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:09.856Z" hostname="localhost" time="0.408">
+  <properties/>
+  <testcase name="acceptsAMultipartRelatedRequestContainingATextAndAFilePart()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.096"/>
+  <testcase name="acceptsAMultipartRequestContainingATextAndAFilePart()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.014"/>
+  <testcase name="handlesAbsenceOfPartsInAMultipartRequest()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.015"/>
+  <testcase name="acceptsAMultipartRequestWithCamelcasedContentTypeInformationPrefixedWithSpaces()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.017"/>
+  <testcase name="matchesMultipartNameAndFileNameIndependently()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.047"/>
+  <testcase name="multipartBodiesCanBeMatchedWhenStubsWithOtherBodyMatchTypesArePresent()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.025"/>
+  <testcase name="acceptsAMultipartMixedRequestContainingATextAndAFilePart()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.014"/>
+  <testcase name="acceptsQueryMethodRequestWithMultipartBody()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.01"/>
+  <testcase name="handlesLargeMultipartBody()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.067"/>
+  <testcase name="acceptsAMultipartRequestWithCamelcasedContentTypeInformation()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.013"/>
+  <testcase name="acceptsAMultipartRelatedSOAPWithAttachmentRequest()" classname="com.github.tomakehurst.wiremock.MultipartBodyMatchingAcceptanceTest" time="0.016"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

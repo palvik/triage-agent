@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:34.503Z" hostname="localhost" time="3.352">
+  <properties/>
+  <testcase name="editMessageStubReturnsFalseIsPresentWhenNotFound()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.01"/>
+  <testcase name="canGetMessageStubMappingById()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.015"/>
+  <testcase name="messageStubMappingCanBeRemoved()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.444"/>
+  <testcase name="messageStubMappingPriorityDeterminesMatchOrder()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.143"/>
+  <testcase name="canFindMessageStubsByMetadata()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.022"/>
+  <testcase name="messageStubMappingMatchesWithRegexPattern()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.133"/>
+  <testcase name="messageStubMappingDslSupportsBroadcastToMatchingChannels()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.474"/>
+  <testcase name="messageStubMappingWithChannelPatternMatchesSpecificChannels()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.474"/>
+  <testcase name="messageStubMappingDslSupportsMultipleActions()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.377"/>
+  <testcase name="messageStubMappingRespondsToOriginatingChannel()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.143"/>
+  <testcase name="messageStubMappingCanSendToMatchingChannels()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.377"/>
+  <testcase name="messageStubMappingCanBeCreatedUsingDsl()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.13"/>
+  <testcase name="getMessageStubReturnsFalseIsPresentWhenNotFound()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.011"/>
+  <testcase name="canEditMessageStubMappingById()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.026"/>
+  <testcase name="messageStubMappingWithSamePriorityMatchesMostRecentlyAdded()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.132"/>
+  <testcase name="messageStubMappingWithMultipleActions()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.359"/>
+  <testcase name="canRemoveMessageStubsByMetadata()" classname="com.github.tomakehurst.wiremock.WebsocketMessageStubAcceptanceTest" time="0.029"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

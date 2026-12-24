@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.jetty.WarDeploymentAcceptanceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:29.072Z" hostname="localhost" time="0.899">
+  <properties/>
+  <testcase name="tryingToShutDownGives500()" classname="com.github.tomakehurst.wiremock.jetty.WarDeploymentAcceptanceTest" time="0.558"/>
+  <testcase name="acceptsAndReturnsStubMapping()" classname="com.github.tomakehurst.wiremock.jetty.WarDeploymentAcceptanceTest" time="0.113"/>
+  <testcase name="tryingToSaveMappingsGives500()" classname="com.github.tomakehurst.wiremock.jetty.WarDeploymentAcceptanceTest" time="0.119"/>
+  <testcase name="servesBakedInStubResponse()" classname="com.github.tomakehurst.wiremock.jetty.WarDeploymentAcceptanceTest" time="0.107"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

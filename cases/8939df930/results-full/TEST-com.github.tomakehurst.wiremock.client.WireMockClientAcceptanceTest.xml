@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:58.977Z" hostname="localhost" time="1.011">
+  <properties/>
+  <testcase name="testGetOrHeadRequestWhenNoMethodNotMatchesShouldReturn404()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.158"/>
+  <testcase name="testGetOrHeadRequestWhenHeadMatchesShouldNotReturnAResponseBody()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.13"/>
+  <testcase name="buildsMappingWithUrlOnlyRequestAndStatusOnlyResponse()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.144"/>
+  <testcase name="buildsMappingWithUrlOnyRequestAndResponseWithJsonBodyWithDiacriticSigns()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.124"/>
+  <testcase name="buildsMappingFromStaticSyntax()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.143"/>
+  <testcase name="testGetOrHeadRequestWhenPathDoesNotMatchShouldReturn404()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.147"/>
+  <testcase name="testGetOrHeadRequestWhenGetMatchesShouldReturnAResponseBody()" classname="com.github.tomakehurst.wiremock.client.WireMockClientAcceptanceTest" time="0.158"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

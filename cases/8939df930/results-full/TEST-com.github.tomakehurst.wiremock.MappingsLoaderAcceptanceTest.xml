@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MappingsLoaderAcceptanceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:06.573Z" hostname="localhost" time="0.126">
+  <properties/>
+  <testcase name="mappingsLoadedFromJsonFiles()" classname="com.github.tomakehurst.wiremock.MappingsLoaderAcceptanceTest" time="0.043"/>
+  <testcase name="mappingsLoadedViaClasspath()" classname="com.github.tomakehurst.wiremock.MappingsLoaderAcceptanceTest" time="0.044"/>
+  <testcase name="loadsStubMappingsFromAMixtureOfSingleAndMultiStubFiles()" classname="com.github.tomakehurst.wiremock.MappingsLoaderAcceptanceTest" time="0.038"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

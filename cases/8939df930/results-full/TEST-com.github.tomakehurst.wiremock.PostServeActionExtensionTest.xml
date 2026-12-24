@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:11.333Z" hostname="localhost" time="1.462">
+  <properties/>
+  <testcase name="multipleActionsOfTheSameNameCanBeSpecifiedViaTheDSL()" classname="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" time="0.306"/>
+  <testcase name="multipleActionsOfTheSameNameCanBeSpecifiedAsAJsonArray()" classname="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" time="0.328"/>
+  <testcase name="providesServeEventWithResponseFieldPopulated()" classname="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" time="0.225"/>
+  <testcase name="triggersActionWhenAppliedToAStubMapping()" classname="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" time="0.223"/>
+  <testcase name="canBeSpecifiedAsAJsonObject()" classname="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" time="0.24"/>
+  <testcase name="continuesWithNoEffectIfANonExistentActionIsReferenced()" classname="com.github.tomakehurst.wiremock.PostServeActionExtensionTest" time="0.134"/>
+  <system-out><![CDATA[2026-12-24 22:36:11.333 Verbose logging enabled
+2026-12-24 22:36:11.381 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:11.396 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65033]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [cb9dcac1-4501-46be-9b06-174c60a6d2b9]
+
+2026-12-24 22:36:11.400 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65033]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [cb9dcac1-4501-46be-9b06-174c60a6d2b9]
+
+2026-12-24 22:36:11.400 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65033]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [cb9dcac1-4501-46be-9b06-174c60a6d2b9]
+
+2026-12-24 22:36:11.519 Admin request received:
+127.0.0.1 - GET /named-counter/one
+
+Host: [localhost:65033]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+2026-12-24 22:36:11.628 Admin request received:
+127.0.0.1 - GET /named-counter/two
+
+Host: [localhost:65033]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+2026-12-24 22:36:11.642 Verbose logging enabled
+2026-12-24 22:36:11.688 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:11.706 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:65058]
+Content-Length: [345]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/count-me",
+    "method": "GET"
+  },
+  "response": {
+    "status": 200
+  },
+  "postServeActions": [
+    {
+      "name": "count-request",
+      "parameters": {
+        "counterName": "one"  
+      }
+    },
+    {
+      "name": "count-request",
+      "parameters": {
+        "counterName": "two"
+      }
+    }
+  ]
+}
+
+2026-12-24 22:36:11.717 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65058]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [60b797ca-34f6-4887-afc2-bcf6c0a7b57d]
+
+2026-12-24 22:36:11.720 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65058]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [60b797ca-34f6-4887-afc2-bcf6c0a7b57d]
+
+2026-12-24 22:36:11.723 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65058]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [60b797ca-34f6-4887-afc2-bcf6c0a7b57d]
+
+2026-12-24 22:36:11.846 Admin request received:
+127.0.0.1 - GET /named-counter/one
+
+Host: [localhost:65058]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+2026-12-24 22:36:11.959 Admin request received:
+127.0.0.1 - GET /named-counter/two
+
+Host: [localhost:65058]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+2026-12-24 22:36:12.423 Verbose logging enabled
+2026-12-24 22:36:12.487 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:12.515 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:65088]
+Content-Length: [203]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request" : {
+    "urlPath" : "/count-me",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200
+  },
+  "postServeActions": {
+    "count-request": {
+      "counterName": "things"
+    } 
+  }
+}
+
+2026-12-24 22:36:12.521 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65088]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [d7d30214-c78e-44a5-926b-6e683b5522be]
+
+2026-12-24 22:36:12.526 Request received:
+127.0.0.1 - GET /count-me
+
+Host: [localhost:65088]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [d7d30214-c78e-44a5-926b-6e683b5522be]
+
+2026-12-24 22:36:12.646 Admin request received:
+127.0.0.1 - GET /named-counter/things
+
+Host: [localhost:65088]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

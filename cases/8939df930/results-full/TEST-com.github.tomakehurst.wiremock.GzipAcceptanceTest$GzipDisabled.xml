@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.GzipAcceptanceTest$GzipDisabled" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:52.268Z" hostname="localhost" time="3.193">
+  <properties/>
+  <testcase name="doesNotGzipWhenDisabledInConfiguration()" classname="com.github.tomakehurst.wiremock.GzipAcceptanceTest$GzipDisabled" time="3.039"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

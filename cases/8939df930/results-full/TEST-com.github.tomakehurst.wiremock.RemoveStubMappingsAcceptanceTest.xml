@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.RemoveStubMappingsAcceptanceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:16.461Z" hostname="localhost" time="0.892">
+  <properties/>
+  <testcase name="removesOnlyTheStubsThatExist()" classname="com.github.tomakehurst.wiremock.RemoveStubMappingsAcceptanceTest" time="0.178"/>
+  <testcase name="removeStubsThatExistUsingRequestMatch()" classname="com.github.tomakehurst.wiremock.RemoveStubMappingsAcceptanceTest" time="0.179"/>
+  <testcase name="removeStubsThatExistUsingUUID()" classname="com.github.tomakehurst.wiremock.RemoveStubMappingsAcceptanceTest" time="0.215"/>
+  <testcase name="removesNothingWhenNoneOfTheStubsExist()" classname="com.github.tomakehurst.wiremock.RemoveStubMappingsAcceptanceTest" time="0.264"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock17608243257026265221
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock14077789547404339759
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock15221718115096621769
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock3972482932483259910
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" tests="7" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:36:48.744Z" hostname="localhost" time="0.025">
+  <properties/>
+  <testcase name="convertStringToJson()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.003"/>
+  <testcase name="convertNullToJson()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.003"/>
+  <testcase name="convertArrayToJson()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.004"/>
+  <testcase name="convertNumberToJson()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.003"/>
+  <testcase name="convertMapToJson()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="convertMapToJsonWindows()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.005"/>
+  <testcase name="convertBooleanToJson()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ToJsonHelperTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

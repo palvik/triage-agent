@@ -1,0 +1,2137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:27.727Z" hostname="localhost" time="5.124">
+  <properties/>
+  <testcase name="webhookBodyCanBeLoadedFromFile()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.23"/>
+  <testcase name="appliesTemplatingToUrlMethodHeadersAndBodyViaDSL()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.15"/>
+  <testcase name="webhookCanBeConfiguredFromJson()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.168"/>
+  <testcase name="doesNotFireAWebhookWhenRequestedForDeniedTarget()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.221"/>
+  <testcase name="webhookBodyCanBeLoadedFromDataStore()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.154"/>
+  <testcase name="[1] GET" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.128"/>
+  <testcase name="[2] POST" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.118"/>
+  <testcase name="[3] PUT" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.124"/>
+  <testcase name="[4] DELETE" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.129"/>
+  <testcase name="[5] PATCH" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.127"/>
+  <testcase name="[6] OPTIONS" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.125"/>
+  <testcase name="[7] HEAD" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.138"/>
+  <testcase name="[8] TRACE" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.136"/>
+  <testcase name="[9] QUERY" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.131"/>
+  <testcase name="addsFixedDelayViaDSL()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="1.149"/>
+  <testcase name="webhookBodyCanBeLoadedFromFileViaDSL()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.176"/>
+  <testcase name="appliesTemplatingToUrlMethodHeadersAndBodyViaJSON()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.145"/>
+  <testcase name="originalRequestIdIsTheSameAsRequestId()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.141"/>
+  <testcase name="webhooksHaveAccessToTemplateModelDataProviders()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.126"/>
+  <testcase name="firesASingleWebhookWhenRequested()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.235"/>
+  <testcase name="addsRandomDelayViaJSON()" classname="com.github.tomakehurst.wiremock.WebhooksAcceptanceViaServeEventTest" time="0.998"/>
+  <system-out><![CDATA[2026-12-24 22:36:27.728 Verbose logging enabled
+[Target] 2026-12-24 22:36:27.732 Verbose logging enabled
+[Main] 2026-12-24 22:36:27.732 Verbose logging enabled
+[Target] 2026-12-24 22:36:27.766 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:27.804 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:27.804 Using HTTP server impl: Jetty12HttpServer
+Target server port: 65503
+Under test server port: 65504
+2026-12-24 22:36:27.876 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:27.876 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:27.895 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:65507]
+Content-Length: [450]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/trigger-file-webhook",
+    "method": "POST"
+  },
+  "response": {
+    "status": 200
+  },
+  "serveEventListeners": [
+    {
+      "name": "webhook",
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:65503/callback-file",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "filePath": "webhook-body.json"
+        }
+      }
+    }
+  ]
+}
+
+
+[Main] 2026-12-24 22:36:27.895 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:65507]
+Content-Length: [450]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/trigger-file-webhook",
+    "method": "POST"
+  },
+  "response": {
+    "status": 200
+  },
+  "serveEventListeners": [
+    {
+      "name": "webhook",
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:65503/callback-file",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "filePath": "webhook-body.json"
+        }
+      }
+    }
+  ]
+}
+
+
+2026-12-24 22:36:27.895 Request received:
+127.0.0.1 - POST /trigger-file-webhook
+
+Host: [localhost:65507]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [42fd6b10-6e55-46cf-adb1-79b4d4de20ff]
+
+[Main] 2026-12-24 22:36:27.905 Request received:
+127.0.0.1 - POST /trigger-file-webhook
+
+Host: [localhost:65507]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [42fd6b10-6e55-46cf-adb1-79b4d4de20ff]
+
+[Target] 2026-12-24 22:36:27.936 Request received:
+127.0.0.1 - POST /callback-file
+
+Content-Type: [application/json]
+Host: [localhost:65503]
+Content-Length: [59]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "source": "file",
+  "message": "Hello from file"
+}
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [b3e898fa-b360-4d00-aa13-7ee695892b6a]
+
+2026-12-24 22:36:27.938 Webhook POST request to http://localhost:65503/callback-file returned status 200
+
+
+[Main] 2026-12-24 22:36:27.938 Webhook POST request to http://localhost:65503/callback-file returned status 200
+
+
+2026-12-24 22:36:27.963 Verbose logging enabled
+[Target] 2026-12-24 22:36:27.965 Verbose logging enabled
+[Main] 2026-12-24 22:36:27.965 Verbose logging enabled
+[Target] 2026-12-24 22:36:27.991 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:28.040 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:28.040 Using HTTP server impl: Jetty12HttpServer
+Target server port: 65511
+Under test server port: 65513
+[Target] 2026-12-24 22:36:28.060 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:65511]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:28.060 Request received:
+127.0.0.1 - POST /templating
+
+Host: [localhost:65513]
+Content-Length: [74]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "callbackPath": "/callback/123",
+  "method": "POST",
+  "name": "Tom"
+}
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [e4e40b6c-e0e3-49ba-a72a-7b586502ff34]
+
+[Main] 2026-12-24 22:36:28.060 Request received:
+127.0.0.1 - POST /templating
+
+Host: [localhost:65513]
+Content-Length: [74]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "callbackPath": "/callback/123",
+  "method": "POST",
+  "name": "Tom"
+}
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [e4e40b6c-e0e3-49ba-a72a-7b586502ff34]
+
+[Target] 2026-12-24 22:36:28.087 Request received:
+127.0.0.1 - POST /callback/123
+
+X-Single: [3]
+X-Multi: [6, param-one-value]
+Host: [localhost:65511]
+Content-Length: [3]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+Tom
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [263cf4cc-0d69-4b4b-a36b-439f814ac802]
+
+2026-12-24 22:36:28.091 Webhook POST request to http://localhost:65511/callback/123 returned status 200
+
+
+[Main] 2026-12-24 22:36:28.091 Webhook POST request to http://localhost:65511/callback/123 returned status 200
+
+
+[Target] 2026-12-24 22:36:28.091 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:65511]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:28.116 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.117 Verbose logging enabled
+[Main] 2026-12-24 22:36:28.117 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.160 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:28.222 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:28.222 Using HTTP server impl: Jetty12HttpServer
+Target server port: 65519
+Under test server port: 65521
+2026-12-24 22:36:28.242 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:65521]
+Content-Length: [550]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/hook",
+    "method": "POST"
+  },
+  "response": {
+    "status": 204
+  },
+  "serveEventListeners": [
+    {
+      "name": "webhook",
+      "parameters": {
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "method": "POST",
+        "body": "{ \"result\": \"SUCCESS\" }",
+        "url": "http://localhost:65519/callback1"
+      }
+    },
+    {
+      "name": "webhook",
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:65519/callback2"
+      }
+    }
+  ]
+}
+
+
+[Main] 2026-12-24 22:36:28.242 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:65521]
+Content-Length: [550]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/hook",
+    "method": "POST"
+  },
+  "response": {
+    "status": 204
+  },
+  "serveEventListeners": [
+    {
+      "name": "webhook",
+      "parameters": {
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "method": "POST",
+        "body": "{ \"result\": \"SUCCESS\" }",
+        "url": "http://localhost:65519/callback1"
+      }
+    },
+    {
+      "name": "webhook",
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:65519/callback2"
+      }
+    }
+  ]
+}
+
+
+[Target] 2026-12-24 22:36:28.242 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:65519]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:28.242 Request received:
+127.0.0.1 - POST /hook
+
+Host: [localhost:65521]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 204
+}
+
+Response:
+HTTP/1.1 204
+Matched-Stub-Id: [8466b822-fdf9-4cf3-bec4-c3d620a35a03]
+
+[Main] 2026-12-24 22:36:28.242 Request received:
+127.0.0.1 - POST /hook
+
+Host: [localhost:65521]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 204
+}
+
+Response:
+HTTP/1.1 204
+Matched-Stub-Id: [8466b822-fdf9-4cf3-bec4-c3d620a35a03]
+
+[Target] 2026-12-24 22:36:28.258 Request received:
+127.0.0.1 - POST /callback2
+
+Host: [localhost:65519]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [00434311-0184-4a49-a73e-c9cd0961daf4]
+
+[Target] 2026-12-24 22:36:28.258 Request received:
+127.0.0.1 - POST /callback1
+
+Content-Type: [application/json]
+Host: [localhost:65519]
+Content-Length: [23]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "result": "SUCCESS" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [00434311-0184-4a49-a73e-c9cd0961daf4]
+
+2026-12-24 22:36:28.258 Webhook POST request to http://localhost:65519/callback1 returned status 200
+
+
+[Main] 2026-12-24 22:36:28.258 Webhook POST request to http://localhost:65519/callback1 returned status 200
+
+
+2026-12-24 22:36:28.258 Webhook POST request to http://localhost:65519/callback2 returned status 200
+
+
+[Main] 2026-12-24 22:36:28.258 Webhook POST request to http://localhost:65519/callback2 returned status 200
+
+
+[Target] 2026-12-24 22:36:28.258 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:65519]
+Content-Length: [54]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "urlPath" : "/callback1",
+  "method" : "POST"
+}
+
+[Target] 2026-12-24 22:36:28.258 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:65519]
+Content-Length: [54]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "urlPath" : "/callback2",
+  "method" : "POST"
+}
+
+2026-12-24 22:36:28.286 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.288 Verbose logging enabled
+[Main] 2026-12-24 22:36:28.288 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.324 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:28.363 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:28.363 Using HTTP server impl: Jetty12HttpServer
+Target server port: 65531
+Under test server port: 65532
+2026-12-24 22:36:28.380 Request received:
+127.0.0.1 - POST /webhook
+
+Host: [localhost:65532]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [bb3fa3a0-2f64-4ec7-9c60-23f53ee17f40]
+
+[Main] 2026-12-24 22:36:28.381 Request received:
+127.0.0.1 - POST /webhook
+
+Host: [localhost:65532]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [bb3fa3a0-2f64-4ec7-9c60-23f53ee17f40]
+
+All info notifications:
+Request received:
+>>> 127.0.0.1 - POST /webhook
+>>> 
+>>> Host: [localhost:65532]
+>>> Content-Length: [0]
+>>> Connection: [keep-alive]
+>>> User-Agent: [WireMock Test Client]
+>>> 
+>>> 
+>>> 
+>>> Matched response definition:
+>>> {
+>>>   "status" : 200
+>>> }
+>>> 
+>>> Response:
+>>> HTTP/1.1 200
+>>> Matched-Stub-Id: [bb3fa3a0-2f64-4ec7-9c60-23f53ee17f40]
+>>> 
+2026-12-24 22:36:28.511 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.511 Verbose logging enabled
+[Main] 2026-12-24 22:36:28.511 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.547 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:28.600 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:28.600 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49160
+Under test server port: 49163
+2026-12-24 22:36:28.630 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:49163]
+Content-Length: [450]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/trigger-store-webhook",
+    "method": "POST"
+  },
+  "response": {
+    "status": 200
+  },
+  "serveEventListeners": [{
+    "name": "webhook",
+    "parameters": {
+      "method": "POST",
+      "url": "http://localhost:49160/callback-store",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "dataStore": "webhookStore",
+        "dataRef": "webhookData"
+      }
+    }
+  }]
+}
+
+
+[Main] 2026-12-24 22:36:28.630 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:49163]
+Content-Length: [450]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/trigger-store-webhook",
+    "method": "POST"
+  },
+  "response": {
+    "status": 200
+  },
+  "serveEventListeners": [{
+    "name": "webhook",
+    "parameters": {
+      "method": "POST",
+      "url": "http://localhost:49160/callback-store",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "dataStore": "webhookStore",
+        "dataRef": "webhookData"
+      }
+    }
+  }]
+}
+
+
+2026-12-24 22:36:28.630 Request received:
+127.0.0.1 - POST /trigger-store-webhook
+
+Host: [localhost:49163]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [95174a1e-ccfe-4a71-9633-fbb92e545995]
+
+[Main] 2026-12-24 22:36:28.630 Request received:
+127.0.0.1 - POST /trigger-store-webhook
+
+Host: [localhost:49163]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [95174a1e-ccfe-4a71-9633-fbb92e545995]
+
+[Target] 2026-12-24 22:36:28.645 Request received:
+127.0.0.1 - POST /callback-store
+
+Content-Type: [application/json]
+Host: [localhost:49160]
+Content-Length: [56]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "source": "dataStore", "message": "Hello from store" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [940818d5-e7e3-4d3d-91a4-6702eea33694]
+
+2026-12-24 22:36:28.645 Webhook POST request to http://localhost:49160/callback-store returned status 200
+
+
+[Main] 2026-12-24 22:36:28.645 Webhook POST request to http://localhost:49160/callback-store returned status 200
+
+
+2026-12-24 22:36:28.677 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.677 Verbose logging enabled
+[Main] 2026-12-24 22:36:28.677 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.724 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:28.769 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:28.769 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49173
+Under test server port: 49174
+2026-12-24 22:36:28.785 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49174]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [4d67d4dd-b237-4f40-b521-5e6e261982d4]
+
+[Main] 2026-12-24 22:36:28.786 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49174]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [4d67d4dd-b237-4f40-b521-5e6e261982d4]
+
+[Target] 2026-12-24 22:36:28.790 Request received:
+127.0.0.1 - GET /callback
+
+Content-Type: [application/json]
+Host: [localhost:49173]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [12a3b0a7-dd94-4d93-a948-2e920ccf6a76]
+
+2026-12-24 22:36:28.790 Webhook GET request to http://localhost:49173/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:28.792 Webhook GET request to http://localhost:49173/callback returned status 200
+
+
+2026-12-24 22:36:28.810 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.810 Verbose logging enabled
+[Main] 2026-12-24 22:36:28.810 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.847 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:28.887 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:28.889 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49181
+Under test server port: 49185
+2026-12-24 22:36:28.905 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49185]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f14ef6e1-8720-4bce-968b-12c901db4b8f]
+
+[Main] 2026-12-24 22:36:28.905 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49185]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f14ef6e1-8720-4bce-968b-12c901db4b8f]
+
+[Target] 2026-12-24 22:36:28.912 Request received:
+127.0.0.1 - POST /callback
+
+Content-Type: [application/json]
+Host: [localhost:49181]
+Content-Length: [18]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "test": "data" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [eb64eb10-504e-4092-b114-8f549a6c4cf4]
+
+2026-12-24 22:36:28.914 Webhook POST request to http://localhost:49181/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:28.914 Webhook POST request to http://localhost:49181/callback returned status 200
+
+
+2026-12-24 22:36:28.931 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.933 Verbose logging enabled
+[Main] 2026-12-24 22:36:28.933 Verbose logging enabled
+[Target] 2026-12-24 22:36:28.971 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.018 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.018 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49188
+Under test server port: 49189
+2026-12-24 22:36:29.034 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49189]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [266a9927-075f-45a0-a6d0-ff62c130a188]
+
+[Main] 2026-12-24 22:36:29.035 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49189]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [266a9927-075f-45a0-a6d0-ff62c130a188]
+
+[Target] 2026-12-24 22:36:29.040 Request received:
+127.0.0.1 - PUT /callback
+
+Content-Type: [application/json]
+Host: [localhost:49188]
+Content-Length: [18]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "test": "data" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [79a44ba0-27bd-4d3e-8177-7982a3d47834]
+
+2026-12-24 22:36:29.042 Webhook PUT request to http://localhost:49188/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.042 Webhook PUT request to http://localhost:49188/callback returned status 200
+
+
+2026-12-24 22:36:29.060 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.061 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.061 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.098 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.148 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.150 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49192
+Under test server port: 49193
+2026-12-24 22:36:29.168 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49193]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [9f3f64f0-4a90-44ee-95a1-c990b897243b]
+
+[Main] 2026-12-24 22:36:29.168 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49193]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [9f3f64f0-4a90-44ee-95a1-c990b897243b]
+
+[Target] 2026-12-24 22:36:29.174 Request received:
+127.0.0.1 - DELETE /callback
+
+Content-Type: [application/json]
+Host: [localhost:49192]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [3a0f417a-2cf5-4240-8762-2f8db1aa322f]
+
+2026-12-24 22:36:29.175 Webhook DELETE request to http://localhost:49192/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.176 Webhook DELETE request to http://localhost:49192/callback returned status 200
+
+
+2026-12-24 22:36:29.191 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.192 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.192 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.236 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.281 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.281 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49201
+Under test server port: 49202
+2026-12-24 22:36:29.297 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49202]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [3aa72c8f-69e8-41a0-b08d-eaaae2eb3f9e]
+
+[Main] 2026-12-24 22:36:29.297 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49202]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [3aa72c8f-69e8-41a0-b08d-eaaae2eb3f9e]
+
+[Target] 2026-12-24 22:36:29.303 Request received:
+127.0.0.1 - PATCH /callback
+
+Content-Type: [application/json]
+Host: [localhost:49201]
+Content-Length: [18]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "test": "data" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [017e60e8-5198-4520-969b-4a53dbd0aa13]
+
+2026-12-24 22:36:29.304 Webhook PATCH request to http://localhost:49201/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.304 Webhook PATCH request to http://localhost:49201/callback returned status 200
+
+
+2026-12-24 22:36:29.321 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.322 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.323 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.359 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.399 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.399 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49205
+Under test server port: 49208
+2026-12-24 22:36:29.416 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49208]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [a97560fe-b55e-4ccd-b666-8be669bd5fc4]
+
+[Main] 2026-12-24 22:36:29.416 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49208]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [a97560fe-b55e-4ccd-b666-8be669bd5fc4]
+
+[Target] 2026-12-24 22:36:29.423 Request received:
+127.0.0.1 - OPTIONS /callback
+
+Content-Type: [application/json]
+Host: [localhost:49205]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [c9914c88-a95d-4dcb-a895-2b31bf53e97e]
+
+2026-12-24 22:36:29.423 Webhook OPTIONS request to http://localhost:49205/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.423 Webhook OPTIONS request to http://localhost:49205/callback returned status 200
+
+
+2026-12-24 22:36:29.442 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.442 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.442 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.484 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.537 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.537 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49213
+Under test server port: 49214
+2026-12-24 22:36:29.563 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49214]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [755776bc-ca88-4bdb-b68b-34799869e911]
+
+[Main] 2026-12-24 22:36:29.563 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49214]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [755776bc-ca88-4bdb-b68b-34799869e911]
+
+[Target] 2026-12-24 22:36:29.572 Request received:
+127.0.0.1 - HEAD /callback
+
+Content-Type: [application/json]
+Host: [localhost:49213]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [339b41f5-c0c2-4bcf-876b-bcfb0480a72d]
+
+2026-12-24 22:36:29.574 Webhook HEAD request to http://localhost:49213/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.574 Webhook HEAD request to http://localhost:49213/callback returned status 200
+
+
+2026-12-24 22:36:29.589 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.589 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.589 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.629 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.675 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.675 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49218
+Under test server port: 49220
+2026-12-24 22:36:29.691 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49220]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [a9e34ecd-65f2-499c-8fd6-8855ce081f61]
+
+[Main] 2026-12-24 22:36:29.691 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49220]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [a9e34ecd-65f2-499c-8fd6-8855ce081f61]
+
+[Target] 2026-12-24 22:36:29.705 Request received:
+127.0.0.1 - TRACE /callback
+
+Content-Type: [application/json]
+Host: [localhost:49218]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [9bbac6cd-23f0-4334-a700-0555a392e91a]
+
+2026-12-24 22:36:29.705 Webhook TRACE request to http://localhost:49218/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.705 Webhook TRACE request to http://localhost:49218/callback returned status 200
+
+
+2026-12-24 22:36:29.731 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.731 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.731 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.785 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.826 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.826 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49228
+Under test server port: 49229
+2026-12-24 22:36:29.842 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49229]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f9cce861-d243-4bd1-8b3e-f50389dcaedf]
+
+[Main] 2026-12-24 22:36:29.842 Request received:
+127.0.0.1 - POST /trigger-webhook
+
+Host: [localhost:49229]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f9cce861-d243-4bd1-8b3e-f50389dcaedf]
+
+[Target] 2026-12-24 22:36:29.848 Request received:
+127.0.0.1 - QUERY /callback
+
+Content-Type: [application/json]
+Host: [localhost:49228]
+Content-Length: [18]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "test": "data" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [94c0e898-1dbe-4759-ac64-1634d67be28c]
+
+2026-12-24 22:36:29.850 Webhook QUERY request to http://localhost:49228/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:29.850 Webhook QUERY request to http://localhost:49228/callback returned status 200
+
+
+2026-12-24 22:36:29.866 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.866 Verbose logging enabled
+[Main] 2026-12-24 22:36:29.868 Verbose logging enabled
+[Target] 2026-12-24 22:36:29.903 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:29.947 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:29.947 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49234
+Under test server port: 49235
+[Target] 2026-12-24 22:36:29.966 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49234]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:29.966 Request received:
+127.0.0.1 - POST /delayed
+
+Host: [localhost:49235]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f47ea809-7b57-4b8a-8ef9-f6ea42772a31]
+
+[Main] 2026-12-24 22:36:29.966 Request received:
+127.0.0.1 - POST /delayed
+
+Host: [localhost:49235]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f47ea809-7b57-4b8a-8ef9-f6ea42772a31]
+
+[Target] 2026-12-24 22:36:30.990 Request received:
+127.0.0.1 - GET /callback
+
+Host: [localhost:49234]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [61175010-dd38-4870-a99b-90a86466e129]
+
+2026-12-24 22:36:30.991 Webhook GET request to http://localhost:49234/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:30.991 Webhook GET request to http://localhost:49234/callback returned status 200
+
+
+[Target] 2026-12-24 22:36:30.992 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49234]
+Content-Length: [24]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "GET"
+}
+
+[Target] 2026-12-24 22:36:30.995 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49234]
+Content-Length: [48]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "url" : "/callback",
+  "method" : "GET"
+}
+
+2026-12-24 22:36:31.011 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.011 Verbose logging enabled
+[Main] 2026-12-24 22:36:31.011 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.054 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.094 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.094 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49273
+Under test server port: 49276
+2026-12-24 22:36:31.140 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.140 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.154 Request received:
+127.0.0.1 - POST /trigger-file-dsl-webhook
+
+Host: [localhost:49279]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [43b44687-71e1-454b-868b-bb8c932ede1e]
+
+[Main] 2026-12-24 22:36:31.159 Request received:
+127.0.0.1 - POST /trigger-file-dsl-webhook
+
+Host: [localhost:49279]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [43b44687-71e1-454b-868b-bb8c932ede1e]
+
+[Target] 2026-12-24 22:36:31.166 Request received:
+127.0.0.1 - POST /callback-file-dsl
+
+Content-Type: [application/json]
+Host: [localhost:49273]
+Content-Length: [59]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "source": "file",
+  "message": "Hello from file"
+}
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [4cfaf6ed-6063-415d-b35f-dcb6bf6daf0b]
+
+2026-12-24 22:36:31.166 Webhook POST request to http://localhost:49273/callback-file-dsl returned status 200
+
+
+[Main] 2026-12-24 22:36:31.170 Webhook POST request to http://localhost:49273/callback-file-dsl returned status 200
+
+
+2026-12-24 22:36:31.189 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.189 Verbose logging enabled
+[Main] 2026-12-24 22:36:31.189 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.233 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.280 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.280 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49285
+Under test server port: 49288
+2026-12-24 22:36:31.296 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:49288]
+Content-Length: [670]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "id": "8a58e190-4a83-4244-a064-265fcca46884",
+  "request": {
+    "urlPath": "/templating",
+    "method": "POST"
+  },
+  "response": {
+    "status": 200
+  },
+  "uuid": "8a58e190-4a83-4244-a064-265fcca46884",
+  "serveEventListeners": [{
+    "name": "webhook",
+    "parameters": {
+      "method": "{{jsonPath originalRequest.body '$.method'}}",
+      "url": "http://localhost:49285{{{jsonPath originalRequest.body '$.callbackPath'}}}",
+      "headers": {
+        "X-Single": "{{math 1 '+' 2}}",
+        "X-Multi": ["{{math 3 'x' 2}}", "{{parameters.one}}"]
+      },
+      "body": "{{jsonPath originalRequest.body '$.name'}}",
+      "one": "param-one-value"
+    }
+  }]
+}
+
+
+[Main] 2026-12-24 22:36:31.296 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:49288]
+Content-Length: [670]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "id": "8a58e190-4a83-4244-a064-265fcca46884",
+  "request": {
+    "urlPath": "/templating",
+    "method": "POST"
+  },
+  "response": {
+    "status": 200
+  },
+  "uuid": "8a58e190-4a83-4244-a064-265fcca46884",
+  "serveEventListeners": [{
+    "name": "webhook",
+    "parameters": {
+      "method": "{{jsonPath originalRequest.body '$.method'}}",
+      "url": "http://localhost:49285{{{jsonPath originalRequest.body '$.callbackPath'}}}",
+      "headers": {
+        "X-Single": "{{math 1 '+' 2}}",
+        "X-Multi": ["{{math 3 'x' 2}}", "{{parameters.one}}"]
+      },
+      "body": "{{jsonPath originalRequest.body '$.name'}}",
+      "one": "param-one-value"
+    }
+  }]
+}
+
+
+[Target] 2026-12-24 22:36:31.302 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49285]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:31.304 Request received:
+127.0.0.1 - POST /templating
+
+Host: [localhost:49288]
+Content-Length: [74]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "callbackPath": "/callback/123",
+  "method": "POST",
+  "name": "Tom"
+}
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [8a58e190-4a83-4244-a064-265fcca46884]
+
+[Main] 2026-12-24 22:36:31.304 Request received:
+127.0.0.1 - POST /templating
+
+Host: [localhost:49288]
+Content-Length: [74]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "callbackPath": "/callback/123",
+  "method": "POST",
+  "name": "Tom"
+}
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [8a58e190-4a83-4244-a064-265fcca46884]
+
+[Target] 2026-12-24 22:36:31.314 Request received:
+127.0.0.1 - POST /callback/123
+
+X-Single: [3]
+X-Multi: [6, param-one-value]
+Host: [localhost:49285]
+Content-Length: [3]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+Tom
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [eae3bb85-02ce-48fa-be65-2ca9f14a2f5f]
+
+2026-12-24 22:36:31.316 Webhook POST request to http://localhost:49285/callback/123 returned status 200
+
+
+[Main] 2026-12-24 22:36:31.316 Webhook POST request to http://localhost:49285/callback/123 returned status 200
+
+
+[Target] 2026-12-24 22:36:31.316 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49285]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:31.344 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.345 Verbose logging enabled
+[Main] 2026-12-24 22:36:31.345 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.384 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.439 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.439 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49293
+Under test server port: 49297
+[Target] 2026-12-24 22:36:31.453 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49293]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:31.459 Request received:
+127.0.0.1 - POST /request-id
+
+Host: [localhost:49297]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "76d8b784-f968-4dbc-9207-61b703140510",
+  "transformers" : [ "response-template" ]
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [b5186783-1ded-459e-b1a3-7bc81b018dfd]
+
+[Main] 2026-12-24 22:36:31.459 Request received:
+127.0.0.1 - POST /request-id
+
+Host: [localhost:49297]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "76d8b784-f968-4dbc-9207-61b703140510",
+  "transformers" : [ "response-template" ]
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [b5186783-1ded-459e-b1a3-7bc81b018dfd]
+
+[Target] 2026-12-24 22:36:31.462 Request received:
+127.0.0.1 - POST /callback
+
+Content-Type: [application/json]
+Host: [localhost:49293]
+Content-Length: [55]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "requestId": "76d8b784-f968-4dbc-9207-61b703140510" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [2d2f2a86-7058-495b-a064-cec5a2d11065]
+
+2026-12-24 22:36:31.462 Webhook POST request to http://localhost:49293/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:31.462 Webhook POST request to http://localhost:49293/callback returned status 200
+
+
+2026-12-24 22:36:31.487 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.487 Verbose logging enabled
+[Main] 2026-12-24 22:36:31.487 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.520 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.569 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.569 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49305
+Under test server port: 49306
+[Target] 2026-12-24 22:36:31.584 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49305]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:31.590 Request received:
+127.0.0.1 - POST /helpers
+
+Host: [localhost:49306]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "dc6595d3-5753-4ad5-8bfc-911ef5bbe973",
+  "transformers" : [ "response-template" ]
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [d70fe856-5100-41f9-a795-c3429cb3675c]
+
+[Main] 2026-12-24 22:36:31.590 Request received:
+127.0.0.1 - POST /helpers
+
+Host: [localhost:49306]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "dc6595d3-5753-4ad5-8bfc-911ef5bbe973",
+  "transformers" : [ "response-template" ]
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [d70fe856-5100-41f9-a795-c3429cb3675c]
+
+[Target] 2026-12-24 22:36:31.595 Request received:
+127.0.0.1 - POST /callback
+
+Content-Type: [application/json]
+Host: [localhost:49305]
+Content-Length: [21]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "url": "/helpers" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [748fa177-fdbf-4869-a73c-f6c999c663d9]
+
+2026-12-24 22:36:31.595 Webhook POST request to http://localhost:49305/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:31.595 Webhook POST request to http://localhost:49305/callback returned status 200
+
+
+2026-12-24 22:36:31.615 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.615 Verbose logging enabled
+[Main] 2026-12-24 22:36:31.615 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.648 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.695 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.695 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49314
+Under test server port: 49315
+[Target] 2026-12-24 22:36:31.715 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49314]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:31.719 Request received:
+127.0.0.1 - POST /something-async
+
+Host: [localhost:49315]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [826e0c0b-9f87-4b99-9d97-24b506684877]
+
+[Main] 2026-12-24 22:36:31.719 Request received:
+127.0.0.1 - POST /something-async
+
+Host: [localhost:49315]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [826e0c0b-9f87-4b99-9d97-24b506684877]
+
+[Target] 2026-12-24 22:36:31.727 Request received:
+127.0.0.1 - POST /callback
+
+Content-Type: [application/json]
+X-Multi: [one, two]
+Host: [localhost:49314]
+Content-Length: [23]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{ "result": "SUCCESS" }
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [e6d6366a-a133-42ef-ada5-a7c5aeb75114]
+
+2026-12-24 22:36:31.729 Webhook POST request to http://localhost:49314/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:31.729 Webhook POST request to http://localhost:49314/callback returned status 200
+
+
+All info notifications:
+Request received:
+>>> 127.0.0.1 - POST /something-async
+>>> 
+>>> Host: [localhost:49315]
+>>> Content-Length: [0]
+>>> Connection: [keep-alive]
+>>> User-Agent: [WireMock Test Client]
+>>> 
+>>> 
+>>> 
+>>> Matched response definition:
+>>> {
+>>>   "status" : 200
+>>> }
+>>> 
+>>> Response:
+>>> HTTP/1.1 200
+>>> Matched-Stub-Id: [826e0c0b-9f87-4b99-9d97-24b506684877]
+>>> 
+>>> Webhook POST request to http://localhost:49314/callback returned status 200
+>>> 
+>>> 
+2026-12-24 22:36:31.852 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.852 Verbose logging enabled
+[Main] 2026-12-24 22:36:31.852 Verbose logging enabled
+[Target] 2026-12-24 22:36:31.882 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:31.930 Using HTTP server impl: Jetty12HttpServer
+[Main] 2026-12-24 22:36:31.930 Using HTTP server impl: Jetty12HttpServer
+Target server port: 49327
+Under test server port: 49328
+2026-12-24 22:36:31.946 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:49328]
+Content-Length: [321]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/delayed",
+    "method": "POST"
+  },
+  "serveEventListeners": [{
+    "name": "webhook",
+    "parameters": {
+      "method": "GET",
+      "url": "http://localhost:49327/callback",
+      "delay": {
+        "type": "uniform",
+        "lower": 500,
+        "upper": 1000
+      }
+    }
+  }]
+}
+
+
+[Main] 2026-12-24 22:36:31.951 Admin request received:
+127.0.0.1 - POST /mappings
+
+Host: [localhost:49328]
+Content-Length: [321]
+Content-Type: [application/json; charset=utf-8]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+{
+  "request": {
+    "urlPath": "/delayed",
+    "method": "POST"
+  },
+  "serveEventListeners": [{
+    "name": "webhook",
+    "parameters": {
+      "method": "GET",
+      "url": "http://localhost:49327/callback",
+      "delay": {
+        "type": "uniform",
+        "lower": 500,
+        "upper": 1000
+      }
+    }
+  }]
+}
+
+
+[Target] 2026-12-24 22:36:31.959 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49327]
+Content-Length: [25]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "method" : "POST"
+}
+
+2026-12-24 22:36:31.961 Request received:
+127.0.0.1 - POST /delayed
+
+Host: [localhost:49328]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [dd61cd57-4d14-4dc3-9734-6e6b03dddc96]
+
+[Main] 2026-12-24 22:36:31.961 Request received:
+127.0.0.1 - POST /delayed
+
+Host: [localhost:49328]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [dd61cd57-4d14-4dc3-9734-6e6b03dddc96]
+
+[Target] 2026-12-24 22:36:32.827 Request received:
+127.0.0.1 - GET /callback
+
+Host: [localhost:49327]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [defec56b-d652-4526-ac7c-e638d8f8bd24]
+
+2026-12-24 22:36:32.827 Webhook GET request to http://localhost:49327/callback returned status 200
+
+
+[Main] 2026-12-24 22:36:32.827 Webhook GET request to http://localhost:49327/callback returned status 200
+
+
+[Target] 2026-12-24 22:36:32.830 Admin request received:
+127.0.0.1 - POST /requests/count
+
+Content-Type: [application/json]
+Host: [localhost:49327]
+Content-Length: [48]
+Connection: [keep-alive]
+User-Agent: [WireMock X.X.X]
+{
+  "url" : "/callback",
+  "method" : "GET"
+}
+
+]]></system-out>
+  <system-err><![CDATA[2026-12-24 22:36:28.385 The target webhook address http://169.254.2.34/foo specified by stub bb3fa3a0-2f64-4ec7-9c60-23f53ee17f40 is denied in WireMock's configuration.
+[Main] 2026-12-24 22:36:28.385 The target webhook address http://169.254.2.34/foo specified by stub bb3fa3a0-2f64-4ec7-9c60-23f53ee17f40 is denied in WireMock's configuration.
+]]></system-err>
+</testsuite>

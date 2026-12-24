@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.RecordedStubPersistenceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:35.675Z" hostname="localhost" time="0.082">
+  <properties/>
+  <testcase name="importsAllRecordedStubsInASingleRequest()" classname="com.github.tomakehurst.wiremock.stubbing.RecordedStubPersistenceTest" time="0.082"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

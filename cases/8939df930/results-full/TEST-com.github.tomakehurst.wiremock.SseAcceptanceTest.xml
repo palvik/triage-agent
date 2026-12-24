@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.SseAcceptanceTest" tests="31" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:11.954Z" hostname="localhost" time="2.011">
+  <properties/>
+  <testcase name="stubApiRejectsLineBreaksInIdHeader()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.053"/>
+  <testcase name="sseDslStampsChannelTypeOnTarget()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.051"/>
+  <testcase name="repeatedWithCommentReplacesPreviousValue()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.013"/>
+  <testcase name="commentHeaderIsDeliveredAsCommentLineInFrame()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.787"/>
+  <testcase name="noStubGivesNotFound()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.018"/>
+  <testcase name="sseStreamReceivesNamedEventWithId()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.056"/>
+  <testcase name="stubApiRejectsLineBreaksInCommentHeader()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.015"/>
+  <testcase name="repeatedWithEventNameReplacesPreviousValue()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.01"/>
+  <testcase name="stubApiRejectsLineBreaksInRetryHeader()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.016"/>
+  <testcase name="openSseChannelRejectsFault()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.014"/>
+  <testcase name="openSseChannelRejectsProxy()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.011"/>
+  <testcase name="stubWithOpenSseChannelReturnsEventStreamContentType()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.047"/>
+  <testcase name="repeatedWithRetryReplacesPreviousValue()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.01"/>
+  <testcase name="multiValuedEventHeaderFromRawJsonUsesFirstValue()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.039"/>
+  <testcase name="openChannelOfTypeIsSingleValuedSoLastCallWins()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.011"/>
+  <testcase name="stubApiRejectsLineBreaksInEventHeaderOnEdit()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.026"/>
+  <testcase name="untypedStubWithLineBrokenEventHeaderIsDeliveredWithoutIt()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.038"/>
+  <testcase name="bodilessMessageIsDeliveredAsTerminatedEmptyDataEvent()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.048"/>
+  <testcase name="lineBreaksInEventNameAndIdRejectedAtCreationTime()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.012"/>
+  <testcase name="sseStreamReceivesEventFromHighestPriorityHttpTrigger()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.056"/>
+  <testcase name="stubWithoutOpenSseChannelServesRegularResponse()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.017"/>
+  <testcase name="channelIsRemovedOnSseDisconnect()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.335"/>
+  <testcase name="lineBreaksInBodyRejectedAtCreationTime()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.012"/>
+  <testcase name="lineBreaksInHeaderKeysAndValuesRejectedAtCreationTime()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.013"/>
+  <testcase name="stubApiRejectsLineBreaksInEventHeader()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.018"/>
+  <testcase name="headerValuesAreTemplatedFromTriggeringRequest()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.04"/>
+  <testcase name="multiValuedSseHeadersRejectedAtMutationTime()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.009"/>
+  <testcase name="openSseChannelRejectsBody()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.01"/>
+  <testcase name="retryHeaderIsDeliveredAsRetryFieldInFrame()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.049"/>
+  <testcase name="sseStreamReceivesMessageFromHttpStubTrigger()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.036"/>
+  <testcase name="stubApiRejectsLineBreaksInBody()" classname="com.github.tomakehurst.wiremock.SseAcceptanceTest" time="0.014"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

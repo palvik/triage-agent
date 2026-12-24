@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MessageTemplatingAcceptanceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:06.835Z" hostname="localhost" time="0.741">
+  <properties/>
+  <testcase name="templatesMessageBodyWithInitiatingRequestData()" classname="com.github.tomakehurst.wiremock.MessageTemplatingAcceptanceTest" time="0.147"/>
+  <testcase name="templatesMessageBodyWithJsonPath()" classname="com.github.tomakehurst.wiremock.MessageTemplatingAcceptanceTest" time="0.152"/>
+  <testcase name="templatesMessageBodyWithRandomValue()" classname="com.github.tomakehurst.wiremock.MessageTemplatingAcceptanceTest" time="0.147"/>
+  <testcase name="templatesMessageBodyWithMultipleHelpers()" classname="com.github.tomakehurst.wiremock.MessageTemplatingAcceptanceTest" time="0.148"/>
+  <testcase name="templatesMessageBodyWithIncomingMessageContent()" classname="com.github.tomakehurst.wiremock.MessageTemplatingAcceptanceTest" time="0.146"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsSoapHelperTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:01.131Z" hostname="localhost" time="0.094">
+  <properties/>
+  <testcase name="rendersASimpleValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsSoapHelperTest" time="0.077"/>
+  <testcase name="negativeTestResponseTemplate()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsSoapHelperTest" time="0.008"/>
+  <testcase name="extractsASimpleBodyValue()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsSoapHelperTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

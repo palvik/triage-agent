@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsByMetadataPersistenceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:58.555Z" hostname="localhost" time="0.35">
+  <properties/>
+  <testcase name="deletesNothingWhenNoRemovedStubsAreSetToPersist()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsByMetadataPersistenceTest" time="0.118"/>
+  <testcase name="deletesAllStubsTogetherWhenRemovingMultipleStubs()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsByMetadataPersistenceTest" time="0.125"/>
+  <testcase name="deletesNothingWhenNoStubsAreRemoved()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsByMetadataPersistenceTest" time="0.099"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.BodyTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.322Z" hostname="localhost" time="0.019">
+  <properties/>
+  <testcase name="constructsFromBytesWhichIsUnknowinglyAJson()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.002"/>
+  <testcase name="constructsFromBytes()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.003"/>
+  <testcase name="bodyAsJson()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.001"/>
+  <testcase name="constructsFromJsonBytes()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.002"/>
+  <testcase name="constructsFromJson()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.001"/>
+  <testcase name="hashCorrectly()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.0"/>
+  <testcase name="constructsFromBase64()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.003"/>
+  <testcase name="constructsFromString()" classname="com.github.tomakehurst.wiremock.http.BodyTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

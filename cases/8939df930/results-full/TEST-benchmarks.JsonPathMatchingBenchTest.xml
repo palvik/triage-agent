@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="benchmarks.JsonPathMatchingBenchTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:55.750Z" hostname="localhost" time="0.261">
+  <properties/>
+  <testcase name="simple()" classname="benchmarks.JsonPathMatchingBenchTest" time="0.172"/>
+  <testcase name="advanced()" classname="benchmarks.JsonPathMatchingBenchTest" time="0.086"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

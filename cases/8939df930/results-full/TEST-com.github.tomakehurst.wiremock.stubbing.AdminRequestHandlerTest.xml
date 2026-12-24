@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.AdminRequestHandlerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:35.642Z" hostname="localhost" time="0.032">
+  <properties/>
+  <testcase name="shouldClearMappingsJournalAndRequestDelayWhenResetCalled()" classname="com.github.tomakehurst.wiremock.stubbing.AdminRequestHandlerTest" time="0.006"/>
+  <testcase name="shouldClearJournalWhenResetRequestsCalled()" classname="com.github.tomakehurst.wiremock.stubbing.AdminRequestHandlerTest" time="0.005"/>
+  <testcase name="shouldSaveMappingsWhenSaveCalled()" classname="com.github.tomakehurst.wiremock.stubbing.AdminRequestHandlerTest" time="0.005"/>
+  <testcase name="shouldUpdateGlobalSettings()" classname="com.github.tomakehurst.wiremock.stubbing.AdminRequestHandlerTest" time="0.008"/>
+  <testcase name="shouldReturnCountOfMatchingRequests()" classname="com.github.tomakehurst.wiremock.stubbing.AdminRequestHandlerTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

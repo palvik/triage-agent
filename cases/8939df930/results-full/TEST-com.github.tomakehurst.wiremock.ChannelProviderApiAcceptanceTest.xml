@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:02.900Z" hostname="localhost" time="0.543">
+  <properties/>
+  <testcase name="getChannelProviderViaDslReturnsNotPresentResultForUnknownName()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.019"/>
+  <testcase name="renameChannelProviderViaApi()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.021"/>
+  <testcase name="renameChannelProviderViaDsl()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.035"/>
+  <testcase name="getChannelProviderByNameViaApiReturns404WhenNotFound()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.021"/>
+  <testcase name="renamingNonExistentProviderReturns404()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.02"/>
+  <testcase name="changingDriverTypeIsRejectedViaApi()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.026"/>
+  <testcase name="changingDriverTypeIsRejectedViaDsl()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.024"/>
+  <testcase name="getChannelProviderByNameViaApiIncludesSettings()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.021"/>
+  <testcase name="listChannelProvidersViaDslReflectsProviderDriverType()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.025"/>
+  <testcase name="changingSettingsIsRejectedViaApi()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.02"/>
+  <testcase name="changingSettingsIsRejectedViaDsl()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.021"/>
+  <testcase name="listChannelProvidersViaDsl()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.025"/>
+  <testcase name="renamedProviderAppearsUnderNewNameInList()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.031"/>
+  <testcase name="returnsSingleProviderAfterRegistration()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.026"/>
+  <testcase name="providerRemovedFromListAfterDeletion()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.034"/>
+  <testcase name="getChannelProviderByNameViaApiReturnsProviderJson()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.026"/>
+  <testcase name="returnsMultipleProviders()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.029"/>
+  <testcase name="getChannelProviderViaDslReturnsPresentResultForExistingProvider()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.019"/>
+  <testcase name="returnsEmptyListWhenNoProvidersRegistered()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.021"/>
+  <testcase name="listChannelProvidersViaDslReturnsEmptyWhenNoneRegistered()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.019"/>
+  <testcase name="providerWithSettingsIsIncludedInResponse()" classname="com.github.tomakehurst.wiremock.ChannelProviderApiAcceptanceTest" time="0.02"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

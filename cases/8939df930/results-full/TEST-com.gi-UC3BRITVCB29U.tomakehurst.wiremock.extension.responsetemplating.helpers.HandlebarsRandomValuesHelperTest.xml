@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:27.185Z" hostname="localhost" time="0.026">
+  <properties/>
+  <testcase name="generatesRandomAlphabeticOfSpecifiedLength()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.003"/>
+  <testcase name="generatesRandomAlphaNumericOfSpecifiedLength()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.002"/>
+  <testcase name="generatesRandomHexadecimalOfSpecifiedLength()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.003"/>
+  <testcase name="generatesUppercaseRandomAlphaNumericOfSpecifiedLength()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.002"/>
+  <testcase name="generatesRandomUUID()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.002"/>
+  <testcase name="generatesRandomNumericOfSpecifiedLength()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.002"/>
+  <testcase name="randomValuesCanBeAssignedToVariables()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.004"/>
+  <testcase name="generatesRandomStringOfSpecifiedLength()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HandlebarsRandomValuesHelperTest" time="0.002"/>
+  <system-out><![CDATA[2026-12-24 22:36:27.190 Verbose logging enabled
+2026-12-24 22:36:27.192 Verbose logging enabled
+2026-12-24 22:36:27.196 Verbose logging enabled
+2026-12-24 22:36:27.200 Verbose logging enabled
+2026-12-24 22:36:27.202 Verbose logging enabled
+2026-12-24 22:36:27.206 Verbose logging enabled
+2026-12-24 22:36:27.208 Verbose logging enabled
+2026-12-24 22:36:27.214 Verbose logging enabled
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:00.322Z" hostname="localhost" time="0.352">
+  <properties/>
+  <testcase name="returns3NearestMissesForTheGivenRequestPattern()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.329"/>
+  <testcase name="returns0NearMissesForSingleRequestPatternWhenNoRequestsLogged()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.001"/>
+  <testcase name="customMatcherIsUsedWhenCalculatingNearestMiss()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.003"/>
+  <testcase name="returns0NearMissesForSingleRequestWhenNoStubsPresent()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.001"/>
+  <testcase name="stubMappingsWithIdenticalMethodAndUrlWillRankHigherDespiteOtherParametersBeingAbsent()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.01"/>
+  <testcase name="returns1NearestMissForTheGivenRequestPatternWhenOnlyOneRequestLogged()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.004"/>
+  <testcase name="returnsNearest3MissesForSingleRequest()" classname="com.github.tomakehurst.wiremock.verification.NearMissCalculatorTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

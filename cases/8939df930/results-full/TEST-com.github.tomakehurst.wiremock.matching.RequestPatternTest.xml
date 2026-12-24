@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.RequestPatternTest" tests="64" skipped="2" failures="0" errors="0" timestamp="2026-12-24T11:36:51.895Z" hostname="localhost" time="0.191">
+  <properties/>
+  <testcase name="[1] ab" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.003"/>
+  <testcase name="[2] &quot;ab&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[3] &quot;12&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[4] &quot;123&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[5] &quot;1234&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[6] 12" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[7] 123" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[8] 1234" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="pathParamsCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyWith0DistanceWhenMultipartPatternsAllMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="matchesExactlyWith0DistanceWhenAllMultipartPatternsMatchAllParts()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="headersCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyWith0DistanceWhenBodyPatternsAllMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="headersMapIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="multipartPatternsCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyWith0DistanceWhenAllRequiredQueryParametersMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="multipartPatternsListIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="matchesExactlyWhenRequiredAbsentHeaderIsAbsent()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.003"/>
+  <testcase name="cookiesCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="correctlySerialisesBodyPatterns()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.005"/>
+  <testcase name="bindsToJsonCompatibleWithOriginalRequestPatternForUrlPathPattern()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="cookiesMapIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="doesNotMatchWhenHeaderDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyWhenAllCookiesMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="bindsToJsonCompatibleWithOriginalRequestPatternForUrlPattern()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="bindsToJsonCompatibleWithOriginalRequestPatternForUrl()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[1] path and query equalTo , url" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[2] path and query matches , urlPattern" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[3] path equalTo , urlPath" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[4] path matches , urlPathPattern" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[5] path matchesPathTemplate , urlPathTemplate" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="emptySchemeIsIncludedInJson()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="bodyPatternsCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="doesNotMatchWhenRequiredAbsentHeaderIsPresent()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="doesNotMatchWhenRequiredCookieValueIsWrong()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.0"/>
+  <testcase name="doesNotMatchWhenARequiredCookieIsMissing()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="queryParamsCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="bodyPatternsListIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="pathParamsMapIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="bindsToJsonCompatibleWithOriginalRequestPatternForUrlPathAndHeaders()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="returnsNon0DistanceWhenUrlDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.0"/>
+  <testcase name="matchesExactlyWith0DistanceWhenAllRequiredFormParametersMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.0"/>
+  <testcase name="correctlyDeserialisesBodyPatterns()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.003"/>
+  <testcase name="doesNotMatchExactlyWhenOneMultipartBodyPatternDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.058"/>
+  <testcase name="doesNotMatchWhenRequiredAbsentCookieIsPresent()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="bindsToJsonCompatibleWithOriginalRequestPatternWithQueryParams()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="formParamsCannotBeNull()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserializesFormParams()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="queryParamsMapIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="doesNotMatchExactlyWhenOneMultipartHeaderPatternDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.006"/>
+  <testcase name="returnsNon0DistanceWhenRequiredQueryParameterMatchDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="matchesExactlyWith0DistanceWhenAllRequiredHeadersMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyWithQueryMethod0DistanceWhenUrlAndMethodAreExactMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="doesNotMatchExactlyWhenOneBodyPatternDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="formParamsMapIsImmutable()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="returnsNon0DistanceWhenRequiredFormParameterMatchDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="bindsToJsonCompatibleWithOriginalRequestPatternWithFormParams()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyWith0DistanceWhenUrlAndMethodAreExactMatch()" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[1] " classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[2] &quot;&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[3] &quot;1&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.002"/>
+  <testcase name="[4] &quot;12345&quot;" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[5] 1" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <testcase name="[6] 12345" classname="com.github.tomakehurst.wiremock.matching.RequestPatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

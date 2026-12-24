@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:20.562Z" hostname="localhost" time="2.117">
+  <properties/>
+  <testcase name="snapshotRecordsAllLoggedRequestsWhenNoParametersPassed()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.132"/>
+  <testcase name="supportsRequestHeaderCriteria()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.119"/>
+  <testcase name="supportsDisablingRecordedStubPersistence()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.083"/>
+  <testcase name="supportsConfigurationOfAutoRequestBodyPatternFactory()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.188"/>
+  <testcase name="staticClientIsSupportedWithSpecProvided()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.087"/>
+  <testcase name="buildsAScenarioForRepeatedRequestsWhenTransformerChangesUrlPatternToUrlPathTemplate()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.167"/>
+  <testcase name="supportsConfigurationOfRequestBodyPatternFactoryWithEqualToXmlPattern()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.086"/>
+  <testcase name="supportsFilteringByServeEventId()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.091"/>
+  <testcase name="supportsBodyExtractCriteria()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.151"/>
+  <testcase name="staticClientIsSupportedWithDefaultSpec()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.089"/>
+  <testcase name="supportsConfigurationOfRequestBodyPatternFactoryWithEqualToPattern()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.092"/>
+  <testcase name="instanceClientIsSupportedWithSpecProvided()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.088"/>
+  <testcase name="supportsConfigurationOfRequestBodyPatternFactoryWithEqualToJsonPattern()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.087"/>
+  <testcase name="supportsFilteringByCriteria()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.166"/>
+  <testcase name="willAllowNonProxiedEventsIfSpecified()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.081"/>
+  <testcase name="instanceClientIsSupportedWithDefaultSpec()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.077"/>
+  <testcase name="appliesTransformerWithParameters()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.082"/>
+  <testcase name="defaultsToAutomaticRequestBodyPattern()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.077"/>
+  <testcase name="buildsAScenarioForRepeatedIdenticalRequests()" classname="com.github.tomakehurst.wiremock.SnapshotDslAcceptanceTest" time="0.117"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

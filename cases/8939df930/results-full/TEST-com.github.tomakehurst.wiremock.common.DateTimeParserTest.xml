@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.DateTimeParserTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.521Z" hostname="localhost" time="0.062">
+  <properties/>
+  <testcase name="parsesZonedFromFormatString()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <testcase name="parsesLocalDateTimeFromFormatString()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <testcase name="parsesUnix()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.001"/>
+  <testcase name="[1] 2021-06-23T11:12:13Z=2021-06-23T11:12:13Z" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <testcase name="[2] 2021-06-23T11:12:13+01:00=2021-06-23T11:12:13+01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.0"/>
+  <testcase name="[3] 2021-06-23T11:12:13-01:00=2021-06-23T11:12:13-01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.001"/>
+  <testcase name="[4] 2021-06-23T11:12:13 01:00=2021-06-23T11:12:13+01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.001"/>
+  <testcase name="[5] 2021-06-23T11:12:13.000+01:00=2021-06-23T11:12:13+01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.0"/>
+  <testcase name="[6] 2021-06-23T11:12:13.000 01:00=2021-06-23T11:12:13+01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.001"/>
+  <testcase name="[7] 2021-06-23T11:12:13.000000000+01:00=2021-06-23T11:12:13+01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.001"/>
+  <testcase name="[8] 2021-06-23T11:12:13.000000000 01:00=2021-06-23T11:12:13+01:00" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.001"/>
+  <testcase name="parsesFromDateTimeFormatter()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <testcase name="throwsDateTimeParseExceptionForFormatter()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.009"/>
+  <testcase name="parsesYearFromFormatString()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.004"/>
+  <testcase name="parsesYearMonthFromFormatString()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <testcase name="parsesLocalDateFromFormatString()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <testcase name="parsesEpoch()" classname="com.github.tomakehurst.wiremock.common.DateTimeParserTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

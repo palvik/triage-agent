@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.archunit.ClassInitialisationCycleTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:40.418Z" hostname="localhost" time="6.128">
+  <properties/>
+  <testcase name="ignoresACycleThatCanOnlyBeEnteredFromOneClass()" classname="com.github.tomakehurst.wiremock.archunit.ClassInitialisationCycleTest" time="1.004"/>
+  <testcase name="findsACycleThatCanBeEnteredFromTwoClasses()" classname="com.github.tomakehurst.wiremock.archunit.ClassInitialisationCycleTest" time="0.467"/>
+  <testcase name="noClassInitialisationCycleCanBeEnteredFromTwoClasses()" classname="com.github.tomakehurst.wiremock.archunit.ClassInitialisationCycleTest" time="4.654"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

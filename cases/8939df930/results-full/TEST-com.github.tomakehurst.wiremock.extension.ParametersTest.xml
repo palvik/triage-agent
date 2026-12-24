@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.ParametersTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:00.940Z" hostname="localhost" time="0.008">
+  <properties/>
+  <testcase name="convertsParametersToAnObject()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="0.004"/>
+  <testcase name="convertsToParametersFromAnObject()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="0.001"/>
+  <testcase name="deepMergesParameters()" classname="com.github.tomakehurst.wiremock.extension.ParametersTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

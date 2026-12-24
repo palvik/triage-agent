@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:30.007Z" hostname="localhost" time="0.013">
+  <properties/>
+  <testcase name="noMatchOnNullValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.002"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesEqualToNumberWithStringValueFromJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.001"/>
+  <testcase name="failsForNoMatchOnEqualsFloat()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.001"/>
+  <testcase name="correctlySerialisesToJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.002"/>
+  <testcase name="noMatchOnStringValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.001"/>
+  <testcase name="succeedsForExactMatchOnEqualsFloatWithExtraDecimals()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.0"/>
+  <testcase name="succeedsForExactMatchOnEqualsFloat()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.0"/>
+  <testcase name="succeedsForExactMatchOnEqualsInt()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesEqualToNumberWithNumberValueFromJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.0"/>
+  <testcase name="failsForNoMatchOnEqualsInt()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.0"/>
+  <testcase name="failsForNoMatchOnEqualsIntContains()" classname="com.github.tomakehurst.wiremock.matching.EqualToNumberPatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

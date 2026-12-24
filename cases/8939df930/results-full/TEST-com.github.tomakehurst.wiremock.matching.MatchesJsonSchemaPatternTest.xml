@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" tests="50" skipped="2" failures="0" errors="0" timestamp="2026-12-24T11:36:51.456Z" hostname="localhost" time="0.411">
+  <properties/>
+  <testcase name="deserialisesFromJsonValueCorrectlyWithDefaultSchemaVersion()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[1] null" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.005"/>
+  <testcase name="[2] " classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.026"/>
+  <testcase name="[3] not json" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[4] {" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[1] {&quot;id&quot;: 1, &quot;name&quot;: &quot;alice&quot;}" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[2] {&quot;type&quot;: &quot;array&quot;, &quot;items&quot;: {&quot;$ref&quot;: &quot;#/does/not/exist&quot;}}" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.008"/>
+  <testcase name="[1] V4" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[2] V6" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[3] V7" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[4] V201909" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.004"/>
+  <testcase name="[5] V202012" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[1] V4" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[2] V6" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[3] V7" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[4] V201909" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[5] V202012" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[1] {}" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.004"/>
+  <testcase name="[2] { &quot;not_things&quot;: null }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[3] { &quot;not_things&quot;: [] }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[4] { &quot;things&quot;: null }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[5] { &quot;things&quot;: {} }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[6] { &quot;things&quot;: 1 }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="[7] { &quot;things&quot;: [ &quot;1&quot; ] }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="recursiveRefExactMatchesCorrectlyMatched(String)" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.072">
+    <skipped/>
+  </testcase>
+  <testcase name="corercesNumericActualValueToJsonNumber()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.006"/>
+  <testcase name="deserialisesFromJsonValueCorrectlyWithProvidedSchemaVersion()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[1] &quot;12&quot;" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[2] &quot;123&quot;" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[3] &quot;1234&quot;" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[4] 12" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.0"/>
+  <testcase name="[5] 123" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.0"/>
+  <testcase name="[6] 1234" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.0"/>
+  <testcase name="recursiveRefNonMatchesCorrectlyMatched(String)" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.053">
+    <skipped/>
+  </testcase>
+  <testcase name="coercesNumericActualValueToJsonString()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <testcase name="distanceIsProportionateToNumberOfValidationErrors()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.004"/>
+  <testcase name="deserialisesFromJsonStringCorrectlyWithProvidedSchemaVersion()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="serialisesToJsonCorrectlyWithDefaultSchemaVersion()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.008"/>
+  <testcase name="deserialisesFromJsonStringCorrectlyWithDefaultSchemaVersion()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="invalidJsonSchemaMatchResultsContainExplanatorySubEvent()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.007"/>
+  <testcase name="[1] { &quot;things&quot;: [] }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[2] { &quot;things&quot;: [ 1 ] }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[3] { &quot;things&quot;: [ 1, 2 ] }" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[1] " classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.002"/>
+  <testcase name="[2] &quot;&quot;" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[3] &quot;1&quot;" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.001"/>
+  <testcase name="[4] &quot;12345&quot;" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.0"/>
+  <testcase name="[5] 1" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.0"/>
+  <testcase name="[6] 12345" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.0"/>
+  <testcase name="serialisesToJsonCorrectlyWithProvidedSchemaVersion()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonSchemaPatternTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

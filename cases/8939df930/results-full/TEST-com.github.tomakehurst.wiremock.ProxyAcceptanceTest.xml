@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" tests="50" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:05.826Z" hostname="localhost" time="11.604">
+  <properties/>
+  <testcase name="proxyRequestWillTimeoutIfProxyResponseIsTooSlow()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="1.653"/>
+  <testcase name="addsSpecifiedHeadersToResponse()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.1"/>
+  <testcase name="proxyRequestWillNotTimeoutIfProxyResponseIsFastEnough()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.631"/>
+  <testcase name="canProxyViaAForwardProxy()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.192"/>
+  <testcase name="clientLibrariesTendToAddTheTrailingSlashWhenTheContextPathIsEmpty()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.179"/>
+  <testcase name="doesNotDuplicateCookieHeaders()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.22"/>
+  <testcase name="successfullyGetsResponseBinaryResponses()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.214"/>
+  <testcase name="maintainsGZippedRequest()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.196"/>
+  <testcase name="returnsContentLengthHeaderFromTargetResponseIfPresentAndChunkedEncodingDisabled()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.153"/>
+  <testcase name="[1] GET" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.167"/>
+  <testcase name="[2] HEAD" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.133"/>
+  <testcase name="[3] POST" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.162"/>
+  <testcase name="[4] PUT" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.132"/>
+  <testcase name="[5] PATCH" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.13"/>
+  <testcase name="[6] DELETE" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.137"/>
+  <testcase name="[7] QUERY" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.142"/>
+  <testcase name="[8] BLAH" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.146"/>
+  <testcase name="usesWireMockUserAgentProxyHeaderWhenPreserveUserAgentProxyHeaderNotSpecified()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.152"/>
+  <testcase name="fixedDelaysAreAddedToProxiedResponses()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.533"/>
+  <testcase name="returnsContentLengthHeaderFromTargetResponseIfPresentAndChunkedEncodingEnabled()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.168"/>
+  <testcase name="passesMultipleValuesOfTheSameHeaderToTheTarget()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.174"/>
+  <testcase name="preventsProxyingToIpResolvedFromHostname()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.159"/>
+  <testcase name="proxiesPatchRequestsWithBody()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.17"/>
+  <testcase name="preventsProxyingToExcludedHostnames()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.443"/>
+  <testcase name="chunkedDribbleDelayIsAddedToProxiedResponse()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.614"/>
+  <testcase name="usesProxyUrlBasedHostHeaderWhenPreserveHostHeaderNotSpecified()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.187"/>
+  <testcase name="removesPrefixFromProxyRequestWhenResponseTransformersAreUsed()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.169"/>
+  <testcase name="successfullyGetsResponseFromOtherServiceViaProxyWhenInjectingAdditionalRequestHeaders()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.15"/>
+  <testcase name="contextPathsWithoutTrailingSlashesArePreserved()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.149"/>
+  <testcase name="sendsTransferEncodingChunkedWhenPostingIfPresentInOriginalRequest()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.155"/>
+  <testcase name="successfullyGetsResponseFromOtherServiceViaProxyWithEscapeCharsInUrl()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.142"/>
+  <testcase name="canProxyViaAForwardProxyWithCredentials()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.256"/>
+  <testcase name="preservesUserAgentProxyHeaderWhenSpecified()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.196"/>
+  <testcase name="removesPrefixFromProxyRequestWhenMatching()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.158"/>
+  <testcase name="doesNotAddAcceptEncodingHeaderToProxyRequest()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.141"/>
+  <testcase name="contextPathsWithTrailingSlashesArePreserved()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.149"/>
+  <testcase name="doesNotDuplicateConnectionHeader()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.153"/>
+  <testcase name="preventsProxyingToNonIncludedHostnames()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.253"/>
+  <testcase name="successfullyGetsResponseFromOtherServiceViaProxyInjectingHeadersOverridingSentHeaders()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.16"/>
+  <testcase name="requestLogFlagsProxiedResponses()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.196"/>
+  <testcase name="preservesHostHeaderWhenSpecified()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.154"/>
+  <testcase name="successfullyPostsResponseToOtherServiceViaProxy()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.162"/>
+  <testcase name="preventsProxyingToExcludedIpAddress()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.155"/>
+  <testcase name="acceptsSelfSignedSslCertFromProxyTarget()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.149"/>
+  <testcase name="templatedProxiedFrom()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.153"/>
+  <testcase name="templatedProxiedFromWithIllegalTemplatedSource()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.155"/>
+  <testcase name="successfullyGetsResponseFromOtherServiceViaProxy()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.151"/>
+  <testcase name="proxiedFromIllegalSource()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.159"/>
+  <testcase name="sendsContentLengthHeaderInRequestWhenPostingIfPresentInOriginalRequest()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.242"/>
+  <testcase name="multiValueResponseHeadersWithDifferentCasesAreHandledCorrectly()" classname="com.github.tomakehurst.wiremock.ProxyAcceptanceTest" time="0.31"/>
+  <system-out><![CDATA[executing request to http://localhost:60167(http://localhost:60167) via http://localhost:60167
+executing request to http://localhost:60167/(http://localhost:60167) via http://localhost:60167
+executing request to http://localhost:65009/delayed(http://localhost:65009) via http://localhost:65009
+executing request to http://localhost:65090/chunk-delayed(http://localhost:65090) via http://localhost:65090
+executing request to http://localhost:65167/example(http://localhost:65167) via http://localhost:65167
+executing request to http://localhost:65270/example/(http://localhost:65270) via http://localhost:65270
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

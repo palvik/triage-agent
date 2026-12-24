@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.QueuedThreadPoolAcceptanceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:12.796Z" hostname="localhost" time="0.135">
+  <properties/>
+  <testcase name="serverUseCustomInstrumentedQueuedThreadPool()" classname="com.github.tomakehurst.wiremock.QueuedThreadPoolAcceptanceTest" time="0.006"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: src\test\resources
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:36.835Z" hostname="localhost" time="0.574">
+  <properties/>
+  <testcase name="doesNotModifyScenarioStateWhenStubServedInNonMatchingState()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="addsANewScenarioWhenStubAddedWithNewScenarioName()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.0"/>
+  <testcase name="doesNotAddDuplicatePossibleStates()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.0"/>
+  <testcase name="replacesTheOldVersionOfAStubUpdatedWithinTheSameScenario()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="movesAStubToANewScenarioWhenItsOldScenarioIsMissing()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.002"/>
+  <testcase name="returnsOnlyStartedStateWhenNoNextStateSpecified()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="clearsScenarios()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="removesPossibleStateFromScenarioWhenStubThatIsNotTheLastInTheScenarioIsDeleted()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="checksMappingIsInScenarioState()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.0"/>
+  <testcase name="resetsScenariosInAStoreThatCannotBeModifiedWhileStreamingItsKeys()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.006"/>
+  <testcase name="modifiesScenarioStateWhenStubServed()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.0"/>
+  <testcase name="doesNotRemovePossibleStateWhenStubIsRemovedButOtherStubsHaveThatState()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="doesNotLoseAStateChangeWhenAStubIsAddedToTheScenarioConcurrently()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.54"/>
+  <testcase name="ignoresRemovalOfAStubWhoseScenarioIsMissing()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="failsWhenStubThatDoesNotChangeStateIsServedForAMissingScenario()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="returnsAllPossibleScenarioStates()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="supportsNewScenarioStateWhenRequiredStateIsNull()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.0"/>
+  <testcase name="resetsAllScenarios()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="updatesAnExistingScenarioWhenStubAddedWithExistingScenarioName()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <testcase name="removesScenarioCompletelyWhenNoMoreMappingsReferToItDueToNameChange()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.0"/>
+  <testcase name="keepsTheOrderOfTheRemainingStubsWhenAStubIsRemoved()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.003"/>
+  <testcase name="stubMappingCanStopBeingInScenario()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.003"/>
+  <testcase name="removesScenarioCompletelyWhenNoMoreMappingsReferToItDueToRemoval()" classname="com.github.tomakehurst.wiremock.stubbing.ScenariosTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

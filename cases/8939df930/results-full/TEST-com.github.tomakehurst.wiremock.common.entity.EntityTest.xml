@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.entity.EntityTest" tests="13" skipped="0" failures="2" errors="0" timestamp="2026-12-24T11:35:52.286Z" hostname="localhost" time="0.229">
+  <properties/>
+  <testcase name="isDecompressibleReturnsFalseForBrotliCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.068"/>
+  <testcase name="isCompressedReturnsTrueForDeflateCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.001"/>
+  <testcase name="transformsGzippedData()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.013"/>
+  <testcase name="isDecompressibleReturnsFalseForDeflateCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.001"/>
+  <testcase name="leavesDataUnchangedWhenLabelledGzipButNotGzipped()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.012">
+    <failure message="java.util.zip.ZipException: Not in GZIP format" type="java.util.zip.ZipException">java.util.zip.ZipException: Not in GZIP format
+	at java.base/java.util.zip.GZIPInputStream.readHeader(GZIPInputStream.java:197)
+	at java.base/java.util.zip.GZIPInputStream.&lt;init&gt;(GZIPInputStream.java:81)
+	at java.base/java.util.zip.GZIPInputStream.&lt;init&gt;(GZIPInputStream.java:112)
+	at com.github.tomakehurst.wiremock.common.StreamSources$GzipDecompressingInputStreamSource.getStream(StreamSources.java:112)
+	at com.github.tomakehurst.wiremock.common.Exceptions.uncheck(Exceptions.java:65)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.lambda$getBytesFromStream$3(Entity.java:130)
+	at com.github.tomakehurst.wiremock.common.Exceptions.uncheck(Exceptions.java:65)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.getBytesFromStream(Entity.java:128)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.lambda$getData$2(Entity.java:120)
+	at com.github.tomakehurst.wiremock.common.Exceptions.uncheck(Exceptions.java:65)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.getData(Entity.java:120)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.getData(Entity.java:116)
+	at com.github.tomakehurst.wiremock.common.entity.EntityTest.leavesDataUnchangedWhenLabelledGzipButNotGzipped(EntityTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="decompressesEmptyDataLabelledGzipToEmptyData()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.003">
+    <failure message="java.io.EOFException" type="java.io.EOFException">java.io.EOFException
+	at java.base/java.util.zip.GZIPInputStream.readUByte(GZIPInputStream.java:294)
+	at java.base/java.util.zip.GZIPInputStream.readUShort(GZIPInputStream.java:284)
+	at java.base/java.util.zip.GZIPInputStream.readHeader(GZIPInputStream.java:196)
+	at java.base/java.util.zip.GZIPInputStream.&lt;init&gt;(GZIPInputStream.java:81)
+	at java.base/java.util.zip.GZIPInputStream.&lt;init&gt;(GZIPInputStream.java:112)
+	at com.github.tomakehurst.wiremock.common.StreamSources$GzipDecompressingInputStreamSource.getStream(StreamSources.java:112)
+	at com.github.tomakehurst.wiremock.common.Exceptions.uncheck(Exceptions.java:65)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.lambda$getBytesFromStream$3(Entity.java:130)
+	at com.github.tomakehurst.wiremock.common.Exceptions.uncheck(Exceptions.java:65)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.getBytesFromStream(Entity.java:128)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.lambda$getData$2(Entity.java:120)
+	at com.github.tomakehurst.wiremock.common.Exceptions.uncheck(Exceptions.java:65)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.getData(Entity.java:120)
+	at com.github.tomakehurst.wiremock.common.entity.Entity.getData(Entity.java:116)
+	at com.github.tomakehurst.wiremock.common.entity.EntityTest.decompressesEmptyDataLabelledGzipToEmptyData(EntityTest.java:67)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="isCompressedReturnsTrueForGzipCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.001"/>
+  <testcase name="isCompressedReturnsTrueForBrotliCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.001"/>
+  <testcase name="isCompressedReturnsFalseForNoCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.007"/>
+  <testcase name="isDecompressibleReturnsTrueForNoCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.008"/>
+  <testcase name="throwsExceptionWhenAttemptingToDecompressBrotli()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.011"/>
+  <testcase name="isDecompressibleReturnsTrueForGzipCompression()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.001"/>
+  <testcase name="throwsExceptionWhenAttemptingToDecompressDeflate()" classname="com.github.tomakehurst.wiremock.common.entity.EntityTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.LogicalOrTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:33.954Z" hostname="localhost" time="0.012">
+  <properties/>
+  <testcase name="matchesWhenAnyContainedMatchersMatch()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.003"/>
+  <testcase name="returnsDistanceFromClosestMatchWhenNotAnExactMatch()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.001"/>
+  <testcase name="objectsWithSameFirstOperandButDifferentLaterOperandsShouldNotBeEqual()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.0"/>
+  <testcase name="throwsErrorOnConstructionIfOnlyOneMatcherSupplied()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.001"/>
+  <testcase name="serialisesCorrectlyToJson()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.002"/>
+  <testcase name="deserialisesCorrectlyFromJson()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.001"/>
+  <testcase name="correctlyEvaluatesAbsentOrDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.LogicalOrTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.AdminApiTest" tests="87" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:52.523Z" hostname="localhost" time="5.794">
+  <properties/>
+  <testcase name="returnsNotFoundWhenAttemptingToSetNonExistentScenarioState()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.613"/>
+  <testcase name="getVersionRequestDefaultsToJson()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.03"/>
+  <testcase name="findsNearMissesByRequest()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.274"/>
+  <testcase name="returnsBadRequestWhenAttemptingToRemoveByNonUuid()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="returnsBadEntityStatusWhenInvalidMatchOperator()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.087"/>
+  <testcase name="getLoggedRequestsWithLimitAndSinceDate()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.268"/>
+  <testcase name="deprecatedGetAllStubMappings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.022"/>
+  <testcase name="returnsBadEntityStatusWhenInvalidRegexUsedInUrl()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.026"/>
+  <testcase name="removeUnmatchedStubMappingsWithNoMappings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.015"/>
+  <testcase name="returnsSensibleErrorIfStubIdNotValid()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="resetRequestJournalViaDELETE()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.033"/>
+  <testcase name="removeStubMappingsByIdAndRequestMatch()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.071"/>
+  <testcase name="removeUnmatchedStubMappingsWithMultipleMappings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.025"/>
+  <testcase name="getStubFileContent()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.025"/>
+  <testcase name="returnsBadEntityStatusWhenInvalidRegexUsedInBodyPattern()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="returnsSensibleErrorIfStubIdIsNull()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="patchExtendedGlobalSettings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="returnsBadEntityStatusWhenEqualToOperandIsWrongType()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="getStubMappingById()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.015"/>
+  <testcase name="deleteStubFileInTree()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.025"/>
+  <testcase name="servesSwaggerSpec()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="editStubFileContent()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.044"/>
+  <testcase name="returnsBadEntityStatusWhenInvalidMatchOperatorManyBodyPatterns()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.016"/>
+  <testcase name="deleteStubMappingById()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.026"/>
+  <testcase name="findUnmatchedStubMappingsWithNoMappings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="returnsBadRequestWhenAttemptingToGetByNonUuid()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.02"/>
+  <testcase name="editStubMappingById()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.12"/>
+  <testcase name="returns404WhenAttemptingToEditNonExistentStubMapping()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.021"/>
+  <testcase name="findUnmatchedStubMappingsWithMatchingMapping()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.017"/>
+  <testcase name="getsAllServeEventsMatchingASpecificStub()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.049"/>
+  <testcase name="returnsBadEntityStatusWhenInvalidEqualToXmlSpecified()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.047"/>
+  <testcase name="getLoggedRequestsWithLimit()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.076"/>
+  <testcase name="servesDocIndex()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="resetScenariosViaPOST()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.043"/>
+  <testcase name="returnsNotFoundWhenAttemptingToRemoveNonExistentStub()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="getLoggedRequests()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.088"/>
+  <testcase name="removeUnmatchedStubMappingsWithMatchingMapping()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.027"/>
+  <testcase name="returnsNotFoundWhenAttemptingToResetNonExistentScenario()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.037"/>
+  <testcase name="returns404WhenAttemptingToDeleteNonExistentStubMapping()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="updateGlobalSettingsViaPutWithWrapper()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.031"/>
+  <testcase name="returnsBadRequestWhenAttemptingToGetServeEventByNonUuid()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="getVersionRequestReturnsTextBodyWhenAcceptHeaderIsTextPlain()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.033"/>
+  <testcase name="getLoggedRequestById()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.036"/>
+  <testcase name="deleteStubFile()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.028"/>
+  <testcase name="returnsBadEntityStatusWhenContainsOperandIsWrongType()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.02"/>
+  <testcase name="getAllStubMappingsWithLimitedResults()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.028"/>
+  <testcase name="stubMetadataIsAbsentWhenNoneSpecified()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.024"/>
+  <testcase name="updateGlobalSettingsViaPut()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.012"/>
+  <testcase name="returnsBadRequestWhenAttemptingToEditByNonUuid()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.015"/>
+  <testcase name="returnsNotFoundWhenAttemptingToEditNonExistentStub()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="getsAllUnmatchedServeEvents()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.047"/>
+  <testcase name="getLoggedRequestsWithInvalidSinceDateReturnsBadRequest()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.012"/>
+  <testcase name="returnsBadEntityWhenAttemptingToSetNonExistentScenarioState()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.016"/>
+  <testcase name="returnsBadEntityStatusOnEqualToJsonOperand()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.035"/>
+  <testcase name="returnsBadEntityStatusWhenContainsOperandIsNull()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="importMultipleStubsWithDefaultParameters()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.033"/>
+  <testcase name="findUnmatchedStubMappingsWithMultipleMappings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.02"/>
+  <testcase name="servesSwaggerUiHtml()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.042"/>
+  <testcase name="returnsBadEntityStatusWhenMatchesOperandIsWrongType()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.012"/>
+  <testcase name="createStubFileContentInTree()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.017"/>
+  <testcase name="resetStubMappingsViaDELETE()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.022"/>
+  <testcase name="getAllStubMappings()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.013"/>
+  <testcase name="fetchStubWithMetadata()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.019"/>
+  <testcase name="getLoggedRequestsWithLimitLargerThanResults()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.028"/>
+  <testcase name="importStubs()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.016"/>
+  <testcase name="getChannelByIdReturnsCorrectPayload()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.042"/>
+  <testcase name="listStubFiles()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.018"/>
+  <testcase name="returnsBadEntityStatusWhenInvalidRegexUsedInHeader()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="returnsBadRequestWhenAttemptingToRemoveServeEventByNonUuid()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.009"/>
+  <testcase name="getScenarios()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.03"/>
+  <testcase name="returnsNotFoundWhenAttemptingToGetNonExistentStub()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.01"/>
+  <testcase name="defaultsUnspecifiedStubMappingAttributes()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.016"/>
+  <testcase name="treatsEmptyOrNullUuidFieldsAsNotPresent()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="returnsNotFoundWhenAttemptingToGetServeEventByNonExistentId()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.007"/>
+  <testcase name="treatsEmptyOrNullIdFieldsAsNotPresent()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.009"/>
+  <testcase name="returnsDefaultStubMappingInServeEventWhenRequestNotMatched()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <testcase name="[1] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;GET&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.021"/>
+  <testcase name="[2] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;POST&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.01"/>
+  <testcase name="[3] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;PUT&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.012"/>
+  <testcase name="[4] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;DELETE&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.011"/>
+  <testcase name="[5] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;PATCH&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.01"/>
+  <testcase name="[6] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;HEAD&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.011"/>
+  <testcase name="[7] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;OPTIONS&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.011"/>
+  <testcase name="[8] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;TRACE&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.009"/>
+  <testcase name="[9] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;ANY&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.009"/>
+  <testcase name="[10] {&#10;&#9;&quot;name&quot;: &quot;Basic Resource&quot;,&#10;&#9;&quot;request&quot;: {&#10;&#9;&#9;&quot;method&quot;: &quot;QUERY&quot;,&#10;&#9;&#9;&quot;url&quot;: &quot;/basic/mapping/resource&quot;&#10;&#9;},&#10;&#9;&quot;response&quot;: {&#10;&#9;&#9;&quot;status&quot;: 304,&#10;&#9;&#9;&quot;body&quot;: &quot;Body from mapping file&quot;&#10;&#9;}&#10;}" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.012"/>
+  <testcase name="getAllStubMappingsWithLimitedAndOffsetResults()" classname="com.github.tomakehurst.wiremock.AdminApiTest" time="0.014"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+{
+  "mappings" : [ {
+    "id" : "276f81b0-f10f-41dd-a58b-9862da286361",
+    "request" : {
+      "url" : "/my-test-url",
+      "method" : "GET"
+    },
+    "response" : {
+      "status" : 418
+    }
+  } ],
+  "meta" : {
+    "total" : 1
+  }
+}
+{
+  "requests" : [ {
+    "id" : "f9e8e1d4-89c3-4815-b93a-dff461755ee9",
+    "request" : {
+      "url" : "/received-request/5",
+      "absoluteUrl" : "http://localhost:59214/received-request/5",
+      "method" : "GET",
+      "clientIp" : "127.0.0.1",
+      "headers" : {
+        "Host" : "localhost:59214",
+        "Connection" : "keep-alive",
+        "User-Agent" : "WireMock Test Client"
+      },
+      "cookies" : { },
+      "browserProxyRequest" : false,
+      "loggedDate" : 1798112157191,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "protocol" : "HTTP/1.1",
+      "scheme" : "http",
+      "host" : "localhost",
+      "port" : 59214,
+      "loggedDateString" : "2026-12-24T11:35:57.191Z",
+      "queryParams" : { },
+      "formParams" : { }
+    },
+    "responseDefinition" : {
+      "status" : 404,
+      "fromConfiguredStub" : false
+    },
+    "response" : {
+      "status" : 404,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "fromProxy" : false
+    },
+    "wasMatched" : false,
+    "timing" : {
+      "addedDelay" : 0,
+      "processTime" : 0,
+      "responseSendTime" : 0,
+      "serveTime" : 0,
+      "totalTime" : 0
+    },
+    "subEvents" : [ {
+      "type" : "REQUEST_NOT_MATCHED",
+      "timeOffsetNanos" : 1154300,
+      "data" : {
+        "status" : 404,
+        "contentType" : "text/plain",
+        "report" : "\r\n                                               Request was not matched\r\n                                               =======================\r\n\r\n-----------------------------------------------------------------------------------------------------------------------\r\n| Closest stub                                             | Request                                                  |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n                                                           |\r\nGET                                                        | GET\r\n[path] /received-request/4                                 | /received-request/5                                 <<<<< URL does not match\r\n                                                           |\r\n                                                           |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n"
+      }
+    } ],
+    "stubMapping" : {
+      "id" : "89a3d06a-aa92-459c-9bfa-d22205239893",
+      "request" : {
+        "method" : "ANY"
+      },
+      "response" : {
+        "status" : 404,
+        "fromConfiguredStub" : false
+      }
+    }
+  }, {
+    "id" : "99006e1c-0a06-48e7-b038-fae59b9629dc",
+    "request" : {
+      "url" : "/received-request/4",
+      "absoluteUrl" : "http://localhost:59214/received-request/4",
+      "method" : "GET",
+      "clientIp" : "127.0.0.1",
+      "headers" : {
+        "Host" : "localhost:59214",
+        "Connection" : "keep-alive",
+        "User-Agent" : "WireMock Test Client"
+      },
+      "cookies" : { },
+      "browserProxyRequest" : false,
+      "loggedDate" : 1798112157187,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "protocol" : "HTTP/1.1",
+      "scheme" : "http",
+      "host" : "localhost",
+      "port" : 59214,
+      "loggedDateString" : "2026-12-24T11:35:57.187Z",
+      "queryParams" : { },
+      "formParams" : { }
+    },
+    "responseDefinition" : {
+      "status" : 200
+    },
+    "response" : {
+      "status" : 200,
+      "headers" : {
+        "Matched-Stub-Id" : "3c19b46f-8743-468a-8b89-8e20998f776a"
+      },
+      "bodyAsBase64" : "",
+      "body" : "",
+      "fromProxy" : false
+    },
+    "wasMatched" : true,
+    "timing" : {
+      "addedDelay" : 0,
+      "processTime" : 0,
+      "responseSendTime" : 0,
+      "serveTime" : 0,
+      "totalTime" : 0
+    },
+    "subEvents" : [ ],
+    "stubMapping" : {
+      "id" : "3c19b46f-8743-468a-8b89-8e20998f776a",
+      "request" : {
+        "urlPath" : "/received-request/4",
+        "method" : "GET"
+      },
+      "response" : {
+        "status" : 200
+      }
+    }
+  }, {
+    "id" : "6aeb06a7-f5d2-4b8a-b2f5-49833fd845a5",
+    "request" : {
+      "url" : "/received-request/3",
+      "absoluteUrl" : "http://localhost:59214/received-request/3",
+      "method" : "GET",
+      "clientIp" : "127.0.0.1",
+      "headers" : {
+        "Host" : "localhost:59214",
+        "Connection" : "keep-alive",
+        "User-Agent" : "WireMock Test Client"
+      },
+      "cookies" : { },
+      "browserProxyRequest" : false,
+      "loggedDate" : 1798112157177,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "protocol" : "HTTP/1.1",
+      "scheme" : "http",
+      "host" : "localhost",
+      "port" : 59214,
+      "loggedDateString" : "2026-12-24T11:35:57.177Z",
+      "queryParams" : { },
+      "formParams" : { }
+    },
+    "responseDefinition" : {
+      "status" : 404,
+      "fromConfiguredStub" : false
+    },
+    "response" : {
+      "status" : 404,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "fromProxy" : false
+    },
+    "wasMatched" : false,
+    "timing" : {
+      "addedDelay" : 0,
+      "processTime" : 0,
+      "responseSendTime" : 0,
+      "serveTime" : 0,
+      "totalTime" : 0
+    },
+    "subEvents" : [ {
+      "type" : "REQUEST_NOT_MATCHED",
+      "timeOffsetNanos" : 720500,
+      "data" : {
+        "status" : 404,
+        "contentType" : "text/plain",
+        "report" : "\r\n                                               Request was not matched\r\n                                               =======================\r\n\r\n-----------------------------------------------------------------------------------------------------------------------\r\n| Closest stub                                             | Request                                                  |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n                                                           |\r\nGET                                                        | GET\r\n[path] /received-request/4                                 | /received-request/3                                 <<<<< URL does not match\r\n                                                           |\r\n                                                           |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n"
+      }
+    } ],
+    "stubMapping" : {
+      "id" : "89a3d06a-aa92-459c-9bfa-d22205239893",
+      "request" : {
+        "method" : "ANY"
+      },
+      "response" : {
+        "status" : 404,
+        "fromConfiguredStub" : false
+      }
+    }
+  }, {
+    "id" : "0683cf30-c878-4a50-93ff-f191f889727d",
+    "request" : {
+      "url" : "/received-request/2",
+      "absoluteUrl" : "http://localhost:59214/received-request/2",
+      "method" : "GET",
+      "clientIp" : "127.0.0.1",
+      "headers" : {
+        "Host" : "localhost:59214",
+        "Connection" : "keep-alive",
+        "User-Agent" : "WireMock Test Client"
+      },
+      "cookies" : { },
+      "browserProxyRequest" : false,
+      "loggedDate" : 1798112157170,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "protocol" : "HTTP/1.1",
+      "scheme" : "http",
+      "host" : "localhost",
+      "port" : 59214,
+      "loggedDateString" : "2026-12-24T11:35:57.17Z",
+      "queryParams" : { },
+      "formParams" : { }
+    },
+    "responseDefinition" : {
+      "status" : 404,
+      "fromConfiguredStub" : false
+    },
+    "response" : {
+      "status" : 404,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "fromProxy" : false
+    },
+    "wasMatched" : false,
+    "timing" : {
+      "addedDelay" : 0,
+      "processTime" : 0,
+      "responseSendTime" : 0,
+      "serveTime" : 0,
+      "totalTime" : 0
+    },
+    "subEvents" : [ {
+      "type" : "REQUEST_NOT_MATCHED",
+      "timeOffsetNanos" : 788200,
+      "data" : {
+        "status" : 404,
+        "contentType" : "text/plain",
+        "report" : "\r\n                                               Request was not matched\r\n                                               =======================\r\n\r\n-----------------------------------------------------------------------------------------------------------------------\r\n| Closest stub                                             | Request                                                  |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n                                                           |\r\nGET                                                        | GET\r\n[path] /received-request/4                                 | /received-request/2                                 <<<<< URL does not match\r\n                                                           |\r\n                                                           |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n"
+      }
+    } ],
+    "stubMapping" : {
+      "id" : "89a3d06a-aa92-459c-9bfa-d22205239893",
+      "request" : {
+        "method" : "ANY"
+      },
+      "response" : {
+        "status" : 404,
+        "fromConfiguredStub" : false
+      }
+    }
+  }, {
+    "id" : "97618ad1-af02-4aff-abc4-fe4a2e8d7958",
+    "request" : {
+      "url" : "/received-request/1",
+      "absoluteUrl" : "http://localhost:59214/received-request/1",
+      "method" : "GET",
+      "clientIp" : "127.0.0.1",
+      "headers" : {
+        "Host" : "localhost:59214",
+        "Connection" : "keep-alive",
+        "User-Agent" : "WireMock Test Client"
+      },
+      "cookies" : { },
+      "browserProxyRequest" : false,
+      "loggedDate" : 1798112157146,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "protocol" : "HTTP/1.1",
+      "scheme" : "http",
+      "host" : "localhost",
+      "port" : 59214,
+      "loggedDateString" : "2026-12-24T11:35:57.146Z",
+      "queryParams" : { },
+      "formParams" : { }
+    },
+    "responseDefinition" : {
+      "status" : 404,
+      "fromConfiguredStub" : false
+    },
+    "response" : {
+      "status" : 404,
+      "bodyAsBase64" : "",
+      "body" : "",
+      "fromProxy" : false
+    },
+    "wasMatched" : false,
+    "timing" : {
+      "addedDelay" : 0,
+      "processTime" : 0,
+      "responseSendTime" : 0,
+      "serveTime" : 0,
+      "totalTime" : 0
+    },
+    "subEvents" : [ {
+      "type" : "REQUEST_NOT_MATCHED",
+      "timeOffsetNanos" : 760200,
+      "data" : {
+        "status" : 404,
+        "contentType" : "text/plain",
+        "report" : "\r\n                                               Request was not matched\r\n                                               =======================\r\n\r\n-----------------------------------------------------------------------------------------------------------------------\r\n| Closest stub                                             | Request                                                  |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n                                                           |\r\nGET                                                        | GET\r\n[path] /received-request/4                                 | /received-request/1                                 <<<<< URL does not match\r\n                                                           |\r\n                                                           |\r\n-----------------------------------------------------------------------------------------------------------------------\r\n"
+      }
+    } ],
+    "stubMapping" : {
+      "id" : "89a3d06a-aa92-459c-9bfa-d22205239893",
+      "request" : {
+        "method" : "ANY"
+      },
+      "response" : {
+        "status" : 404,
+        "fromConfiguredStub" : false
+      }
+    }
+  } ],
+  "meta" : {
+    "total" : 5
+  },
+  "requestJournalDisabled" : false
+}
+BODY:{
+  "id" : "6250c298-06ad-4a05-a959-2a23cc15e5ee",
+  "request" : {
+    "url" : "/received-request/2",
+    "absoluteUrl" : "http://localhost:59214/received-request/2",
+    "method" : "GET",
+    "clientIp" : "127.0.0.1",
+    "headers" : {
+      "Host" : "localhost:59214",
+      "Connection" : "keep-alive",
+      "User-Agent" : "WireMock Test Client"
+    },
+    "cookies" : { },
+    "browserProxyRequest" : false,
+    "loggedDate" : 1798112157393,
+    "bodyAsBase64" : "",
+    "body" : "",
+    "protocol" : "HTTP/1.1",
+    "scheme" : "http",
+    "host" : "localhost",
+    "port" : 59214,
+    "loggedDateString" : "2026-12-24T11:35:57.393Z",
+    "queryParams" : { },
+    "formParams" : { }
+  },
+  "responseDefinition" : {
+    "status" : 404,
+    "fromConfiguredStub" : false
+  },
+  "response" : {
+    "status" : 404,
+    "bodyAsBase64" : "",
+    "body" : "",
+    "fromProxy" : false
+  },
+  "wasMatched" : false,
+  "timing" : {
+    "addedDelay" : 0,
+    "processTime" : 0,
+    "responseSendTime" : 0,
+    "serveTime" : 0,
+    "totalTime" : 0
+  },
+  "subEvents" : [ {
+    "type" : "REQUEST_NOT_MATCHED",
+    "timeOffsetNanos" : 836000,
+    "data" : {
+      "status" : 404,
+      "contentType" : "text/plain",
+      "report" : "No response could be served as there are no stub mappings in this WireMock instance."
+    }
+  } ],
+  "stubMapping" : {
+    "id" : "89a3d06a-aa92-459c-9bfa-d22205239893",
+    "request" : {
+      "method" : "ANY"
+    },
+    "response" : {
+      "status" : 404,
+      "fromConfiguredStub" : false
+    }
+  }
+}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

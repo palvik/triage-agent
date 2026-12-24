@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:03.453Z" hostname="localhost" time="0.206">
+  <properties/>
+  <testcase name="doesNotMatchWhenExpectedCookieIsMalformed()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.029"/>
+  <testcase name="revealsCookiesInLoggedRequests()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.029"/>
+  <testcase name="doesNotMatchWhenExpectedCookieIsAbsent()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesWhenRequiredAbsentCookieIsAbsent()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesWhenMultipleCookiesAreSentAndRequired()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.014"/>
+  <testcase name="doesNotMatchWhenRequiredAbsentCookieIsPresent()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.014"/>
+  <testcase name="matchesWhenRequiredCookieSentAsDuplicate()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.013"/>
+  <testcase name="doesNotMatchWhenExpectedCookieHasTheWrongValue()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesOnWellFormedCookie()" classname="com.github.tomakehurst.wiremock.CookieMatchingAcceptanceTest" time="0.012"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

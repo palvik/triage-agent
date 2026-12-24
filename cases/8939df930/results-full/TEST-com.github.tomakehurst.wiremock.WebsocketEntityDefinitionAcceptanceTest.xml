@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:32.851Z" hostname="localhost" time="1.641">
+  <properties/>
+  <testcase name="textEntityDefinitionWithDataStoreResolvesFromStore()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.156"/>
+  <testcase name="textEntityDefinitionWithStringDataResolvesToString()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.125"/>
+  <testcase name="binaryEntityDefinitionWithFilePathResolvesFromFilesStore()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.189"/>
+  <testcase name="binaryMessageCanBeSentAsResponse()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.252"/>
+  <testcase name="binaryEqualToCanBeUsedToMatchMessageBody()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.25"/>
+  <testcase name="textEntityDefinitionWithFilePathResolvesFromFilesStore()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.195"/>
+  <testcase name="textEntityDefinitionWithDataStoreResolvesObjectFromStoreAsJson()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.142"/>
+  <testcase name="binaryMessageFromDataStoreCanBeSentAsResponse()" classname="com.github.tomakehurst.wiremock.WebsocketEntityDefinitionAcceptanceTest" time="0.252"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock584693647016680607
+Configuring WireMockServer with root directory: C:\Users\user\AppData\Local\Temp\wiremock896924602381945909
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.ssl.CertificateGeneratingX509ExtendedKeyManagerChooseEngineServerAliasTest" tests="2" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:37:02.418Z" hostname="localhost" time="0.953">
+  <properties/>
+  <testcase name="generatesAndReturnsNewAliasForWorkingPrivateKey()" classname="com.github.tomakehurst.wiremock.http.ssl.CertificateGeneratingX509ExtendedKeyManagerChooseEngineServerAliasTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="returnsSameGeneratedPrivateKeyOnSubsequentCalls()" classname="com.github.tomakehurst.wiremock.http.ssl.CertificateGeneratingX509ExtendedKeyManagerChooseEngineServerAliasTest" time="0.952"/>
+  <system-out><![CDATA[2026-12-24 22:37:02.423 Verbose logging enabled
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

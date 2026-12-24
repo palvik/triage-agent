@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:01.206Z" hostname="localhost" time="0.335">
+  <properties/>
+  <testcase name="basicMappingWithTrailingZerosMatchingOnDecimalsWithNoTrailingZeros()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.026"/>
+  <testcase name="readsMapppingForByteBody()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.015"/>
+  <testcase name="basicMappingWithExactUrlAndMethodMatchIsCreatedAndReturned()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.016"/>
+  <testcase name="resetToDefaultRestoresOldMeaningOfDefault()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.019"/>
+  <testcase name="loadsDefaultMappingsOnStart()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.009"/>
+  <testcase name="basicMappingWithTrailingZerosMatchingOnDecimalsWithTrailingZeros()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.011"/>
+  <testcase name="multipleMappingsSupported()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.019"/>
+  <testcase name="multipleInvocationsSupported()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.017"/>
+  <testcase name="readsMapppingForByteBodyReturnsByteArray()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.01"/>
+  <testcase name="responseContainsContentLengthAndChunkedEncodingHeadersIfItIsDefinedInTheMapping()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.011"/>
+  <testcase name="basicMappingWithNoTrailingZerosMatchingOnDecimalsWithTrailingZeros()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.011"/>
+  <testcase name="notFoundResponseIsReturnedForUnregisteredUrl()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.01"/>
+  <testcase name="basicMappingWithNoTrailingZerosMatchingOnDecimalsWithNoTrailingZeros()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.009"/>
+  <testcase name="resetToDefaultRemovesAllButDefault()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.015"/>
+  <testcase name="basicMappingCheckCharsetMismatch()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.017"/>
+  <testcase name="mappingWithStatusOnlyResponseIsCreatedAndReturned()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.009"/>
+  <testcase name="readsJsonMapping()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.009"/>
+  <testcase name="basicMappingCheckNonUtf8()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.017"/>
+  <testcase name="appendsTransferEncodingHeaderIfNoContentLengthHeaderIsPresentInMapping()" classname="com.github.tomakehurst.wiremock.MappingsAcceptanceTest" time="0.01"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\test-file-root
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

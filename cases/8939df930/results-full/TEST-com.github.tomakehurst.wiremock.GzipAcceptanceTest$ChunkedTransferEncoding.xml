@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-12-24T11:35:55.562Z" hostname="localhost" time="0.176">
+  <properties/>
+  <testcase name="acceptsGzippedRequest()" classname="com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding" time="0.048"/>
+  <testcase name="servesGzippedResponseForGet()" classname="com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding" time="0.012"/>
+  <testcase name="servesGzippedResponseForPost()" classname="com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding" time="0.013"/>
+  <testcase name="acceptsAndLogsRequestLabelledGzipWhoseBodyIsNotGzipped()" classname="com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding" time="0.028">
+    <failure message="java.lang.AssertionError: &#13;&#10;Expected: is &quot;response body&quot;&#13;&#10;     but: was &quot;&lt;html&gt;\n&lt;head&gt;\n&lt;meta http-equiv=\&quot;Content-Type\&quot; content=\&quot;text/html;charset=ISO-8859-1\&quot;/&gt;\n&lt;title&gt;Error 500 java.util.zip.ZipException: Not in GZIP format&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n&lt;h2&gt;HTTP ERROR 500 java.util.zip.ZipException: Not in GZIP format&lt;/h2&gt;\n&lt;table&gt;\n&lt;tr&gt;&lt;th&gt;URI:&lt;/th&gt;&lt;td&gt;http://localhost:59222/mislabelled-gzip-request&lt;/td&gt;&lt;/tr&gt;\n&lt;tr&gt;&lt;th&gt;STATUS:&lt;/th&gt;&lt;td&gt;500&lt;/td&gt;&lt;/tr&gt;\n&lt;tr&gt;&lt;th&gt;MESSAGE:&lt;/th&gt;&lt;td&gt;java.util.zip.ZipException: Not in GZIP format&lt;/td&gt;&lt;/tr&gt;\n&lt;/table&gt;\n\n&lt;/body&gt;\n&lt;/html&gt;\n&quot;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Expected: is &quot;response body&quot;
+     but: was &quot;&lt;html&gt;\n&lt;head&gt;\n&lt;meta http-equiv=\&quot;Content-Type\&quot; content=\&quot;text/html;charset=ISO-8859-1\&quot;/&gt;\n&lt;title&gt;Error 500 java.util.zip.ZipException: Not in GZIP format&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n&lt;h2&gt;HTTP ERROR 500 java.util.zip.ZipException: Not in GZIP format&lt;/h2&gt;\n&lt;table&gt;\n&lt;tr&gt;&lt;th&gt;URI:&lt;/th&gt;&lt;td&gt;http://localhost:59222/mislabelled-gzip-request&lt;/td&gt;&lt;/tr&gt;\n&lt;tr&gt;&lt;th&gt;STATUS:&lt;/th&gt;&lt;td&gt;500&lt;/td&gt;&lt;/tr&gt;\n&lt;tr&gt;&lt;th&gt;MESSAGE:&lt;/th&gt;&lt;td&gt;java.util.zip.ZipException: Not in GZIP format&lt;/td&gt;&lt;/tr&gt;\n&lt;/table&gt;\n\n&lt;/body&gt;\n&lt;/html&gt;\n&quot;
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:6)
+	at com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding.acceptsAndLogsRequestLabelledGzipWhoseBodyIsNotGzipped(GzipAcceptanceTest.java:106)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

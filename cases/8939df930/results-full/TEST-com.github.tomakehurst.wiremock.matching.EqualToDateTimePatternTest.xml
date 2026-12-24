@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.001Z" hostname="localhost" time="0.357">
+  <properties/>
+  <testcase name="matchesLiteralDateTimesWithDifferentZones()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.004"/>
+  <testcase name="matchesNowToYear()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.003"/>
+  <testcase name="acceptsJavaZonedDateTimeAsExpected()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesNowToYearMonthInCustomFormat()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesNowToYearInCustomFormat()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.004"/>
+  <testcase name="matchesMultipleZonedToMultipleLocalUsingHavingExactly()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.017"/>
+  <testcase name="acceptsJavaLocalDateTimeAsExpected()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="deserialisesFromJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesZonedToLocal()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesZonedToZoned()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesLocalToLocal()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesActualInEpochTimeFormat()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesLocalToZoned()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="serialisesToJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.006"/>
+  <testcase name="returnsAReasonableDistanceWhenNoMatchForLocalExpectedZonedActual()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.004"/>
+  <testcase name="doesNotMatchWhenActualValueIsNull()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.002"/>
+  <testcase name="deserialisesFromJsonWithApplyTruncationLast()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.274"/>
+  <testcase name="matchesActualInUnixTimeFormat()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesNowToYearMonth()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesMultipleZonedToMultipleLocalUsingIncluding()" classname="com.github.tomakehurst.wiremock.matching.EqualToDateTimePatternTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

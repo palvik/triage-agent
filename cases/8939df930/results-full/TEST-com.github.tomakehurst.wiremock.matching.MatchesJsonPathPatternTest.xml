@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" tests="49" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:33.966Z" hostname="localhost" time="0.086">
+  <properties/>
+  <testcase name="providesEventMessageWhenJsonMatchFailsDueToInvalidJson()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.006"/>
+  <testcase name="correctlySerialisesWithValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.004"/>
+  <testcase name="returnsTheDistanceFromTheValueMatcherWhenNotAMatch()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="treatsAnEmptyArrayExpressionResultAsAbsent()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.004"/>
+  <testcase name="matchesObjectExpressionResultAgainstValuePatternWhenSpecified()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="shouldHandleNullAndNumberMixedAndResultInNoMatch()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="matchesOnJsonPathsWithRegexFilter()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.003"/>
+  <testcase name="matchesBooleanExpressionResultAgainstValuePatternWhenSpecified()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="noMatchOnNullValue()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="notifiesWhenMatchingBeingSkippedDueToContentProbablyBeingXml()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.002"/>
+  <testcase name="equalsIncludesValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesDefinitePathToEmptyArrayVsIndefinitePathReturningEmpty()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesOnJsonPathsWithFilters()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesWithAbsentValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="throwsSensibleErrorOnDeserialisationWhenPatternIsBadlyFormedWithBadValuePatternName()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.003"/>
+  <testcase name="matchesStringExpressionResultAgainstValuePatternWhenSpecified()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="subEventsReturnedBySubMatchersAreAddedToServeEvent()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.003"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesNestedEmptyObject()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesNumericExpressionResultAgainstValuePatternWhenSpecified()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialises()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="providesEventMessageWhenJsonMatchFailsDueToMissingAttributeJson()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesABasicJsonPathWhenTheExpectedElementIsAnEmptyObject()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="correctlySerialises()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="matchesArrayExpressionResultAgainstValuePatternWhenSpecified()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.003"/>
+  <testcase name="shouldMatchSuccessfullyWhenExtractedValueIsNull()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="doesNotMatchWhenJsonPathWouldResolveToEmptyArray()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.003"/>
+  <testcase name="correctlyDeserialisesWithValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="doesNotMatchWhenWildcardReturnsNoResults()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="doesNotMatchEmptyObjectWhenSubMatcherExpectsDifferentValue()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.002"/>
+  <testcase name="matchesEmptyObjectWithEqualToJsonSubmatcher()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesABasicJsonPathWhenTheExpectedElementIsPresent()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="matchesOnJsonPathsWithSizeFilter()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.009"/>
+  <testcase name="matchesNullExpressionResultAgainstAbsentValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="matchesNotPresentExpressionResultAgainstAbsentValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesOnJsonPathsWithDecimalFilters()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="shouldSafelyHandleNullAndResultInNoMatch()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="shouldMatchSuccessfullyWhenAllExtractedValuesAreNull()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.0"/>
+  <testcase name="doesNotMatchABasicJsonPathWhenTheExpectedElementIsNotPresent()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesCorrectlyWhenSubMatcherIsUsedAndExpressionReturnsASingleItemArray()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesABasicJsonPathWhenTheExpectedElementIsAnEmptyArray()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="throwsSensibleErrorOnDeserialisationWhenPatternIsBadlyFormedWithMissingExpression()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesEmptyArrayWithEqualToJsonSubmatcher()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="distinguishesBetweenEmptyObjectValueAndFilterResultingInEmptyArray()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesOnJsonPathsWithFiltersOnNestedObjects()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.002"/>
+  <testcase name="doesNotMatchWhenDeepScanReturnsNoResults()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesWhenSubMatcherHasExtraParameters()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="matchesOnJsonPathsWithDecimalFiltersWithTrailingZeros()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.001"/>
+  <testcase name="correctlySerialisesWhenSubMatcherHasExtraParameters()" classname="com.github.tomakehurst.wiremock.matching.MatchesJsonPathPatternTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

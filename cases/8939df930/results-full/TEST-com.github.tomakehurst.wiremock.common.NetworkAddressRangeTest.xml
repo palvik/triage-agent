@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.640Z" hostname="localhost" time="0.01">
+  <properties/>
+  <testcase name="singleIpAddress()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.001"/>
+  <testcase name="ipAddressResolvedFromDomainName()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.001"/>
+  <testcase name="domainNameWithWholeNameWildcard()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.001"/>
+  <testcase name="domainNameWithPartialNameWildcard()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.001"/>
+  <testcase name="ipAddressRange()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.0"/>
+  <testcase name="ipRangeResolvedFromDomainName()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.001"/>
+  <testcase name="exactDomainName()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRangeTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

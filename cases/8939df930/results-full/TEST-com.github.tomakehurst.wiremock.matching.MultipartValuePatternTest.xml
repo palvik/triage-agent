@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:51.867Z" hostname="localhost" time="0.019">
+  <properties/>
+  <testcase name="serialisesCorrectlyWithMultipleHeaderAndBodyMatchers()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.007"/>
+  <testcase name="deserialisesCorrectlyWithHeadersAndBinaryBody()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.003"/>
+  <testcase name="equalsShouldReturnTrueOnIdenticalButNotSameObjects()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.002"/>
+  <testcase name="deserialisesCorrectlyWithSingleJsonBodyMatcer()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.0"/>
+  <testcase name="deserialisesCorrectlyWhenNoBodyOrHeaderMatchersPresent()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.001"/>
+  <testcase name="equalsShouldReturnFalseOnDifferentObjects()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.0"/>
+  <testcase name="deserialisesCorrectlyWithANYMatchTypeWithMultipleHeaderAndBodyMatchers()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.001"/>
+  <testcase name="deserialisesCorrectlyWithTypeAllAndSingleHeaderMatcher()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.0"/>
+  <testcase name="equalsShouldReturnTrueOnSameObject()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

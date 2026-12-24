@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.292Z" hostname="localhost" time="0.022">
+  <properties/>
+  <testcase name="getAllowedPropertyShouldSuccess()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.003"/>
+  <testcase name="getExistingEnvironmentVariableWithDefault()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.001"/>
+  <testcase name="getForbiddenPropertyShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.002"/>
+  <testcase name="getDefaultType()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.0"/>
+  <testcase name="getNonExistingEnvironmentVariableWithDefault()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.0"/>
+  <testcase name="getNonExistingEnvironmentVariableShouldNull()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.001"/>
+  <testcase name="getNonExistingSystemPropertyWithDefault()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.001"/>
+  <testcase name="getEmptyKeyShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.001"/>
+  <testcase name="getExistingEnvironmentVariableShouldNotNull()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.001"/>
+  <testcase name="getForbiddenEnvironmentVariableShouldReturnError()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.002"/>
+  <testcase name="getNonExistingSystemPropertyShouldNull()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.001"/>
+  <testcase name="getAllowedPropertyWithDefault()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.SystemValueHelperTest" time="0.002"/>
+  <system-out><![CDATA[2026-12-24 22:37:02.296 Verbose logging enabled
+2026-12-24 22:37:02.298 Verbose logging enabled
+2026-12-24 22:37:02.301 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.302 Verbose logging enabled
+2026-12-24 22:37:02.311 Verbose logging enabled
+2026-12-24 22:37:02.311 Verbose logging enabled
+]]></system-out>
+  <system-err><![CDATA[2026-12-24 22:37:02.301 [ERROR: Access to test.key is denied]
+2026-12-24 22:37:02.302 [ERROR: The key cannot be empty]
+2026-12-24 22:37:02.311 [ERROR: Access to TEST_VAR is denied]
+]]></system-err>
+</testsuite>

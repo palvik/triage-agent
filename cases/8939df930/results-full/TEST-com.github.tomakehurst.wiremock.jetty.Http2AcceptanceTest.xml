@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:50.406Z" hostname="localhost" time="0.61">
+  <properties/>
+  <testcase name="malformedResponseChunkFault()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.293"/>
+  <testcase name="supportsHttp1_1Connections()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.037"/>
+  <testcase name="emptyResponseFault()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.047"/>
+  <testcase name="connectionResetByPeerFault()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.044"/>
+  <testcase name="supportsHttp2Connections()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.049"/>
+  <testcase name="supportsHttp2PlaintextConnections()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.018"/>
+  <testcase name="randomDataOnSocketFault()" classname="com.github.tomakehurst.wiremock.jetty.Http2AcceptanceTest" time="0.04"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

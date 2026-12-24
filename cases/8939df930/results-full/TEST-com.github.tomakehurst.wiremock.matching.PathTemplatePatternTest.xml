@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.PathTemplatePatternTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:51.886Z" hostname="localhost" time="0.008">
+  <properties/>
+  <testcase name="returns_no_match_and_high_distance_when_path_is_very_different_from_template()" classname="com.github.tomakehurst.wiremock.matching.PathTemplatePatternTest" time="0.001"/>
+  <testcase name="returns_no_match_and_low_distance_when_path_almost_matches_template()" classname="com.github.tomakehurst.wiremock.matching.PathTemplatePatternTest" time="0.001"/>
+  <testcase name="serialises_correctly()" classname="com.github.tomakehurst.wiremock.matching.PathTemplatePatternTest" time="0.003"/>
+  <testcase name="returns_exact_match_when_path_matches_template()" classname="com.github.tomakehurst.wiremock.matching.PathTemplatePatternTest" time="0.0"/>
+  <testcase name="deserialises_correcltly()" classname="com.github.tomakehurst.wiremock.matching.PathTemplatePatternTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

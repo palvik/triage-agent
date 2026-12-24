@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.FilenameMakerTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.584Z" hostname="localhost" time="0.052">
+  <properties/>
+  <testcase name="generatesNameFromStubNameWhenPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.01"/>
+  <testcase name="generatesSanitizedFilename()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.006"/>
+  <testcase name="generatesNameFromStubUrlPathTemplateWhenNameNotPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.004"/>
+  <testcase name="generatesNameFromStubUrlPatternWhenNameNotPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.004"/>
+  <testcase name="generatesNameFromStubUrlPathWhenNameNotPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.002"/>
+  <testcase name="generatesNameFromStubUrlWhenNameNotPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.003"/>
+  <testcase name="includesStubNameWhenPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.007"/>
+  <testcase name="truncatesWhenResultingNameOver200Chars()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.003"/>
+  <testcase name="sanitizesUrlWithCharactersSafeForFilenames()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.001"/>
+  <testcase name="generatesNameWhenStubUrlIsAnyAndNameNotPresent()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.002"/>
+  <testcase name="handlesAnAllDefaultsStub()" classname="com.github.tomakehurst.wiremock.common.FilenameMakerTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

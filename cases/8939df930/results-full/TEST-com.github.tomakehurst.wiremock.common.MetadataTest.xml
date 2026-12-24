@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.MetadataTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:00.086Z" hostname="localhost" time="0.027">
+  <properties/>
+  <testcase name="initialisesMetadataRecursivelyFromMap()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.003"/>
+  <testcase name="transformBasedMetadataAttributeMethodPreservesExistingData()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.003"/>
+  <testcase name="deserialisesStubWithMetadata()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.002"/>
+  <testcase name="supportsInitialisationFromANullMap()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.005"/>
+  <testcase name="deepMergesMetadata()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.005"/>
+  <testcase name="initialisesParametersRecursivelyFromMap()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.001"/>
+  <testcase name="initialisesParametersRecursivelyFromJson()" classname="com.github.tomakehurst.wiremock.common.MetadataTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

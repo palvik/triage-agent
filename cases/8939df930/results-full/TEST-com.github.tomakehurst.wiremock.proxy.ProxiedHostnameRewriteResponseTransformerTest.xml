@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:34.171Z" hostname="localhost" time="0.884">
+  <properties/>
+  <testcase name="rewritesTheHostnameInHeader()" classname="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" time="0.154"/>
+  <testcase name="rewritesTheHostnameInUngzippedBody()" classname="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" time="0.149"/>
+  <testcase name="rewritesThePortInHeader()" classname="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" time="0.149"/>
+  <testcase name="rewritesThePortInGzippedBody()" classname="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" time="0.146"/>
+  <testcase name="rewritesThePortInUngzippedBody()" classname="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" time="0.142"/>
+  <testcase name="rewritesTheHostnameInGzippedBody()" classname="com.github.tomakehurst.wiremock.proxy.ProxiedHostnameRewriteResponseTransformerTest" time="0.144"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

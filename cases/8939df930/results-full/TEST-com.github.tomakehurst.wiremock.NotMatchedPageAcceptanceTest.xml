@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:07.645Z" hostname="localhost" time="0.527">
+  <properties/>
+  <testcase name="requestValuesTransformedByRequestFilterAreShownInDiff()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.07"/>
+  <testcase name="showsADefaultMessageWhenNoStubsWerePresent()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.045"/>
+  <testcase name="showsNotFoundDiffMessageForNonStandardHttpMethods()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.039"/>
+  <testcase name="supportsCustomNoMatchRenderer()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.038"/>
+  <testcase name="indicatesWhenWrongScenarioStateIsTheReasonForNonMatch()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.047"/>
+  <testcase name="showsNotFoundDiffMessageWhenRequestBodyIsGZipped()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.046"/>
+  <testcase name="adjustsWidthWhenConsoleWidthHeaderSpecified()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.056"/>
+  <testcase name="rendersAPlainTextDiffWhenStubNotMatchedAndANearMissIsAvailable()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.045"/>
+  <testcase name="showsDescriptiveDiffLineForLogicalOrWithAbsent()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.043"/>
+  <testcase name="returns404AndDiffReportWhenPlusSymbolInQuery()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.046"/>
+  <testcase name="rendersAPlainTextDiffWhenRequestIsOnlyUrlAndMethod()" classname="com.github.tomakehurst.wiremock.NotMatchedPageAcceptanceTest" time="0.044"/>
+  <system-out><![CDATA[
+                      Request was not matched
+                      =======================
+
+---------------------------------------------------------------------
+| Closest stub                    | Request                         |
+---------------------------------------------------------------------
+                                  |
+The post stub with a really long  |
+name that ought to wrap and let   |
+us see exactly how that looks     |
+when it is done                   |
+                                  |
+POST                              | POST
+/thing                            | /thin                      <<<<< URL does not match
+                                  |
+X-My-Header [contains] : correct  | X-My-Header: wrong value   <<<<< Header does not match
+value                             |
+Accept [matches] : text/plain.*   | Accept: text/plain
+                                  |
+[equalToJson]                     |                            <<<<< Body does not match
+{                                 | {
+  "thing" : {                     |   "thing" : {
+    "stuff" : [ 1, 2, 3 ]         |     "nothing" : { }
+  }                               |   }
+}                                 | }
+                                  |
+---------------------------------------------------------------------
+
+]]></system-out>
+  <system-err><![CDATA[No response could be served as there are no stub mappings in this WireMock instance.
+]]></system-err>
+</testsuite>

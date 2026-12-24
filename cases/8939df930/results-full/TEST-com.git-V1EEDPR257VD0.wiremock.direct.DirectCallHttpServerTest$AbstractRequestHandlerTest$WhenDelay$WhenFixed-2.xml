@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.direct.DirectCallHttpServerTest$AbstractRequestHandlerTest$WhenDelay$WhenFixed" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:25.877Z" hostname="localhost" time="0.019">
+  <properties/>
+  <testcase name="returnsResponse()" classname="com.github.tomakehurst.wiremock.direct.DirectCallHttpServerTest$AbstractRequestHandlerTest$WhenDelay$WhenFixed" time="0.005"/>
+  <testcase name="delegatesDelays()" classname="com.github.tomakehurst.wiremock.direct.DirectCallHttpServerTest$AbstractRequestHandlerTest$WhenDelay$WhenFixed" time="0.008"/>
+  <testcase name="delegatesRequest()" classname="com.github.tomakehurst.wiremock.direct.DirectCallHttpServerTest$AbstractRequestHandlerTest$WhenDelay$WhenFixed" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

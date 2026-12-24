@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:08.364Z" hostname="localhost" time="0.022">
+  <properties/>
+  <testcase name="deserialisesInsertionIndex()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.0"/>
+  <testcase name="excludesInsertionIndexFromPublicView()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <testcase name="ignoresUuidProperty()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.002"/>
+  <testcase name="canBeDeeplyTransformed()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.005"/>
+  <testcase name="metadataCannotBeNull()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <testcase name="includedInsertionIndexInPrivateView()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <testcase name="serveEventListenersListIsImmutable()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <testcase name="stringFormIsJson()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.002"/>
+  <testcase name="postServeActionsCannotBeNull()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <testcase name="serveEventListenersCannotBeNull()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <testcase name="builderAndDeserialisedAreEquivalent()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.002"/>
+  <testcase name="postServeActionsListIsImmutable()" classname="com.github.tomakehurst.wiremock.stubbing.StubMappingTest" time="0.001"/>
+  <system-out><![CDATA[{
+  "id" : "f53835a7-f9e2-427c-8f74-b3e336029460",
+  "request" : {
+    "url" : "/saveable",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200
+  }
+}
+{
+  "id" : "bfad8818-f862-4a5f-8406-c076f692e15e",
+  "request" : {
+    "url" : "/saveable",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200
+  },
+  "insertionIndex" : 0
+}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

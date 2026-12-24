@@ -80,6 +80,8 @@ PRODUCT, confidence above 0.95. Result: **one bug** in project PROD, listing all
 - **Golden cases from real commits.** `tools/make_product_case.py` works in a git worktree and stores the reports, the
   diff and the known answer. PRODUCT: the buggy main code from before a real fix + the fix's new tests. TEST: the new
   main code of a commit that changed behaviour on purpose + the old tests it had to update.
+  `--full` also runs the whole suite (5,000+ tests, about 2 minutes) into `results-full/`; `run`, `evaluate` and `cli`
+  read it with `--results results-full`.
 
 ## Evaluation
 
@@ -130,7 +132,7 @@ diff shows the changed value the test asserts), and SYSTEM and UNKNOWN have no c
 ## Tech stack
 
 Python 3.12+, LangGraph, LangChain OpenAI (gpt-6-luna, structured output), Pydantic, httpx (Jira Cloud REST API),
-pytest (148 tests, no network: fake LLM and fake Jira transport), Allure 2, WireMock + Gradle + JaCoCo on the Java
+pytest (153 tests, no network: fake LLM and fake Jira transport), Allure 2, WireMock + Gradle + JaCoCo on the Java
 side.
 
 ## Project layout
@@ -145,7 +147,7 @@ triage/            the agent
   bugs.py            bug drafts, one per cause          jira.py         fenced Jira client
   run.py             CLI: one case                      evaluate.py     CLI: all golden cases
   allure.py          Allure results                     cli.py          CLI: show the grouping
-cases/<sha>/       golden cases: change.diff, metadata.json, results/*.xml
+cases/<sha>/       golden cases: change.diff, metadata.json, results/*.xml (+ results-full/ = the whole suite)
 tools/             make_product_case.py (golden cases), jira_cleanup.py, exec_reader.py (JaCoCo)
 playground/        fixed vs. buggy WireMock jars and repro scripts
 tests/             pytest

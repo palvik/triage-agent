@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:07.304Z" hostname="localhost" time="0.26">
+  <properties/>
+  <testcase name="returnsMostRecentlyInsertedResponseIfTwoOrMoreMatch()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.191"/>
+  <testcase name="returnsMappingInScenarioWithNoRequiredState()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.01"/>
+  <testcase name="returnsNotFoundWhenUrlIncorrect()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.007"/>
+  <testcase name="returnsMappingInScenarioOnlyWhenStateIsCorrect()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.019"/>
+  <testcase name="returnsNotFoundWhenMethodIncorrect()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.005"/>
+  <testcase name="correctlyAcceptsMappingAndReturnsCorrespondingResponse()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.004"/>
+  <testcase name="returnsNotConfiguredResponseForUnmappedRequest()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.004"/>
+  <testcase name="supportsResetOfAllScenariosState()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.009"/>
+  <testcase name="scenariosShouldBeResetWhenMappingsAreReset()" classname="com.github.tomakehurst.wiremock.stubbing.InMemoryMappingsTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

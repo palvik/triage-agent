@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.RequestMethodTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.387Z" hostname="localhost" time="0.029">
+  <properties/>
+  <testcase name="singleMethodDeserializesFromString()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.001"/>
+  <testcase name="noneOfDeserializesFromObject()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.005"/>
+  <testcase name="oneOfRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.006"/>
+  <testcase name="singleMethodRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.001"/>
+  <testcase name="oneOfSerializesToObject()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.001"/>
+  <testcase name="noneOfRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.004"/>
+  <testcase name="oneOfDeserializesFromObject()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.001"/>
+  <testcase name="noneOfSerializesToObject()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.002"/>
+  <testcase name="singleMethodSerializesToString()" classname="com.github.tomakehurst.wiremock.http.RequestMethodTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

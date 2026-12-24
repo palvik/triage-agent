@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:06.408Z" hostname="localhost" time="0.115">
+  <properties/>
+  <testcase name="[1] {&quot;id&quot;: 1, &quot;name&quot;: &quot;alice&quot;}" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.017"/>
+  <testcase name="[2] {&quot;type&quot;: &quot;array&quot;, &quot;items&quot;: {&quot;$ref&quot;: &quot;#/does/not/exist&quot;}}" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesStubWhenRequestBodyJsonValidatesAgainstSchema()" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.011"/>
+  <testcase name="doesNotMatchStubWhenRequestBodyIsNotValidJson()" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.011"/>
+  <testcase name="[1] " classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.005"/>
+  <testcase name="[2] not json" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.005"/>
+  <testcase name="[3] {&quot;type&quot;: &quot;string&quot;" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.005"/>
+  <testcase name="doesNotMatchStubWhenRequestBodyJsonDoesNotValidateAgainstSchema()" classname="com.github.tomakehurst.wiremock.JsonSchemaMatchingAcceptanceTest" time="0.013"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

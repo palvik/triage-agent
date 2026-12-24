@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" tests="35" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:36:30.684Z" hostname="localhost" time="4.27">
+  <properties/>
+  <testcase name="doesNotServeFileFromFilesDirWhenNotGET()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.149"/>
+  <testcase name="proxiesToHostSpecifiedOnCommandLine()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.16"/>
+  <testcase name="doesNotRecordRequestWhenNotProxied()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.095"/>
+  <testcase name="readsBodyFileFromFilesDir()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.102"/>
+  <testcase name="doesNotLogVerboselyWhenVerboseNotSetInCommandLine()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.094"/>
+  <testcase name="readsMappingFromMappingsDir()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.122"/>
+  <testcase name="savesMappingFileOnCreationOfPersistentStub()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.104"/>
+  <testcase name="isRunningReturnsFalseBeforeRunMethodIsExecuted()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.017"/>
+  <testcase name="servesTheSwaggerUi()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.124"/>
+  <testcase name="shouldNotSend302WhenPathIsDirAndTrailingSlashNotPresent()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.001">
+    <skipped/>
+  </testcase>
+  <testcase name="readsMappingFromSpecifiedRecordingsPath()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.095"/>
+  <testcase name="startsOnPortSpecifiedOnCommandLine()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.088"/>
+  <testcase name="servesXmlIndexFileWhenTrailingSlashPresent()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.111"/>
+  <testcase name="respondsWithPreExistingRecordingInProxyMode()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.158"/>
+  <testcase name="canBeShutDownRemotelyWhenAsyncResponsesEnabled()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.388"/>
+  <testcase name="servesFileAsJsonWhenNoFileExtension()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.094"/>
+  <testcase name="servesTheRecordingUi()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.106"/>
+  <testcase name="readsBinaryBodyFileFromFilesDir()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.103"/>
+  <testcase name="recordsGzippedResponseBodiesDecompressedViaNewRecorder(Path)" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.207"/>
+  <testcase name="servesFileFromSpecifiedRecordingsPath()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.105"/>
+  <testcase name="acceptsMappingRequestOnDefaultPort()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.091"/>
+  <testcase name="performsBrowserProxyingWhenEnabled()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.16"/>
+  <testcase name="failsWithUsefulErrorMessageWhenMappingFileIsInvalid()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.027"/>
+  <testcase name="canBeShutDownRemotely()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.192"/>
+  <testcase name="servesTheAdminApi()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.088"/>
+  <testcase name="shouldSend302WhenPathIsDirAndTrailingSlashNotPresent()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.108"/>
+  <testcase name="recordsProxiedRequestsWhenSpecifiedOnCommandLine()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.171"/>
+  <testcase name="servesFileFromFilesDir()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.094"/>
+  <testcase name="recordsRequestHeadersWhenSpecifiedOnCommandLineViaLegacyRecorder()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.166"/>
+  <testcase name="servesJsonIndexFileWhenTrailingSlashPresent()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.104"/>
+  <testcase name="logsVerboselyWhenVerboseSetInCommandLine()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.079"/>
+  <testcase name="readsQueryMappingFromMappingsDir()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.083"/>
+  <testcase name="recordsGzippedResponseBodiesDecompressedViaCLI()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.17"/>
+  <testcase name="matchesVeryLongHeader()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.085"/>
+  <testcase name="doesNotRecordRequestWhenAlreadySeen()" classname="com.github.tomakehurst.wiremock.StandaloneAcceptanceTest" time="0.171"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49262
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49269
+proxy-all:                    http://localhost:49266
+preserve-host-header:         false
+preserve-user-agent-proxy-header:false
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49275
+enable-browser-proxying:      false
+disable-banner:               false
+record-mappings:              true
+match-headers:                []
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49283
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49295
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49302
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49311
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49320
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49323
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49329
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49338
+proxy-all:                    http://localhost:49335
+preserve-host-header:         false
+preserve-user-agent-proxy-header:false
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49341
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49349
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49353
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49356
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49365
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49373
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49376
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49386
+enable-browser-proxying:      true
+trust-all-proxy-targets:      false
+ca-keystore:                  C:\Users\user\.wiremock\ca-keystore.jks
+ca-keystore-type:             jks
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+executing request to http://localhost:49384/from/browser/proxy(http://localhost:49384) via http://localhost:49386
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49394
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49400
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49403
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49678
+enable-browser-proxying:      false
+disable-banner:               false
+record-mappings:              true
+match-headers:                []
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49686
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49690
+enable-browser-proxying:      false
+disable-banner:               false
+record-mappings:              true
+match-headers:                [Accept]
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49705
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49715
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49728
+enable-browser-proxying:      false
+disable-banner:               false
+record-mappings:              true
+match-headers:                []
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49738
+enable-browser-proxying:      false
+disable-banner:               false
+no-request-journal:           false
+verbose:                      false
+jetty-header-buffer-size:     32678
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+
+?[34m██     ██ ██ ██████  ███████ ?[33m███    ███  ██████   ██████ ██   ██ 
+?[34m██     ██ ██ ██   ██ ██      ?[33m████  ████ ██    ██ ██      ██  ██  
+?[34m██  █  ██ ██ ██████  █████   ?[33m██ ████ ██ ██    ██ ██      █████   
+?[34m██ ███ ██ ██ ██   ██ ██      ?[33m██  ██  ██ ██    ██ ██      ██  ██  
+?[34m ███ ███  ██ ██   ██ ███████ ?[33m██      ██  ██████   ██████ ██   ██ 
+
+?[0m----------------------------------------------------------------
+|               Cloud: https://wiremock.io/cloud               |
+|                                                              |
+|               Slack: https://slack.wiremock.org              |
+----------------------------------------------------------------
+
+version:                      X.X.X
+port:                         49748
+enable-browser-proxying:      false
+disable-banner:               false
+record-mappings:              true
+match-headers:                []
+no-request-journal:           false
+verbose:                      false
+
+extensions:                   instance-loader-test,http-server-factory-JettyHttpServerFactory,http-client-factory,loader-test,response-template,message-template,webhook,proxied-hostname-rewrite
+]]></system-out>
+  <system-err><![CDATA[2026-12-24 22:36:30.837 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:31.100 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:31.959 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:32.604 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:33.128 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:33.796 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:34.069 No response could be served as there are no stub mappings in this WireMock instance.
+2026-12-24 22:36:34.331 No response could be served as there are no stub mappings in this WireMock instance.
+]]></system-err>
+</testsuite>

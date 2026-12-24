@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:38.803Z" hostname="localhost" time="1.084">
+  <properties/>
+  <testcase name="savesSingleStubOnEditIfFlaggedPersistent()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.109"/>
+  <testcase name="doesNotSaveSingleStubOnCreationIfNotFlaggedPersistent()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.077"/>
+  <testcase name="doesNotDeleteStubMappingFromDiskIfNotFlaggedPersistent()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.09"/>
+  <testcase name="deletesStubRemovedByRequestMatch()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.107"/>
+  <testcase name="savesSingleStubOnCreationIfFlaggedPersistent()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.089"/>
+  <testcase name="savesEditedStubToTheFileItOriginatedFrom()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.081"/>
+  <testcase name="deletesPersistentStubMappingIfFlaggedPersistent()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.106"/>
+  <testcase name="deletesNestedPersistentStubMapping()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.077"/>
+  <testcase name="savesAllInMemoryStubMappings()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.088"/>
+  <testcase name="preservesPersistentFlagFalseValue()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.051"/>
+  <testcase name="doesNotSaveSingleStubOnEditIfNotFlaggedPersistent()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.071"/>
+  <testcase name="deletesAllPersistentStubMappingsOnReset()" classname="com.github.tomakehurst.wiremock.StubMappingPersistenceAcceptanceTest" time="0.128"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

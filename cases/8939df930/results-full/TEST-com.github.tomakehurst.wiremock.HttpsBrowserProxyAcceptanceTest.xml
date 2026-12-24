@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" tests="12" skipped="3" failures="0" errors="0" timestamp="2026-12-24T11:35:59.116Z" hostname="localhost" time="1.83">
+  <properties/>
+  <testcase name="canRecordHttpsInBrowserProxyMode()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.556"/>
+  <testcase name="trustsTargetIfTrustStoreContainsItsCertificate()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.24"/>
+  <testcase name="certificatesSignedWithGeneratedRootCertificate()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="canTrustSpecificTargetHosts()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.085"/>
+  <testcase name="canStubHttpsInBrowserProxyMode()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.05"/>
+  <testcase name="canProxyHttpsInBrowserProxyMode()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.031"/>
+  <testcase name="canProxyHttpsInBrowserHttpsProxyMode()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.039"/>
+  <testcase name="certificateAuthorityCertCanBeDownloaded()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="failsIfCaKeystoreDoesNotContainACaCertificate()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.053"/>
+  <testcase name="rejectsUntrustedTarget()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.102"/>
+  <testcase name="failsIfCaKeystorePathIsNotAKeystore()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.013"/>
+  <testcase name="certificatesSignedWithUsersRootCertificate()" classname="com.github.tomakehurst.wiremock.HttpsBrowserProxyAcceptanceTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[executing request to https://localhost:59810/record_me(https://localhost:59810) via http://localhost:59818
+executing request to https://localhost:59810/record_me(https://localhost:59810) via http://localhost:59818
+executing request to https://localhost:59810/whatever(https://localhost:59810) via http://localhost:59829
+executing request to https://localhost:59810/whatever(https://localhost:59810) via http://localhost:59834
+executing request to https://localhost:59810/stubbed(https://localhost:59810) via http://localhost:59818
+executing request to https://localhost:59810/not_stubbed(https://localhost:59810) via http://localhost:59818
+executing request to https://localhost:59810/whatever(https://localhost:59810) via http://localhost:59818
+executing request to https://localhost:59810/whatever(https://localhost:59810) via https://localhost:59819
+executing request to https://localhost:59810/whatever(https://localhost:59810) via http://localhost:59855
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

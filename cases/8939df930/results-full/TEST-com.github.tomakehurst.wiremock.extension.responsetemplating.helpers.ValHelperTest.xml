@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ValHelperTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.314Z" hostname="localhost" time="0.008">
+  <properties/>
+  <testcase name="returnsTheDefaultValueWhenValueIsNull()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ValHelperTest" time="0.002"/>
+  <testcase name="assignsToTheNamedVariable()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ValHelperTest" time="0.001"/>
+  <testcase name="returnsTheValuePassedInWhenNoOtherParameters()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ValHelperTest" time="0.001"/>
+  <testcase name="returnsTheValueWhenNotNullAndDefaultIsSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ValHelperTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

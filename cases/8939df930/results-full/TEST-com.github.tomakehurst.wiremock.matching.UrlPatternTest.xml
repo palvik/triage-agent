@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.UrlPatternTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.435Z" hostname="localhost" time="0.009">
+  <properties/>
+  <testcase name="noMatchOnNullValueForUrlPathEquality()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.001"/>
+  <testcase name="noMatchOnNullValueForUrlRegex()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.001"/>
+  <testcase name="matchesExactlyOnPathOnly()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.001"/>
+  <testcase name="matchesOnRegexWithQuery()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.001"/>
+  <testcase name="matchesOnPathWithRegex()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.0"/>
+  <testcase name="matchesExactUrlWithQuery()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.0"/>
+  <testcase name="noMatchOnNullValueForUrlEquality()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.0"/>
+  <testcase name="noMatchOnNullValueForUrlPathRegex()" classname="com.github.tomakehurst.wiremock.matching.UrlPatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

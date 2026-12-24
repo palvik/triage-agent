@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:00.234Z" hostname="localhost" time="0.025">
+  <properties/>
+  <testcase name="testReplaceNotExists()" classname="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" time="0.003"/>
+  <testcase name="returnsMappingsInPriorityThenInsertionOrder()" classname="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" time="0.008"/>
+  <testcase name="testReplace()" classname="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" time="0.004"/>
+  <testcase name="clearsCorrectly()" classname="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" time="0.003"/>
+  <testcase name="testRemove()" classname="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" time="0.0"/>
+  <testcase name="supportsNullPriority()" classname="com.github.tomakehurst.wiremock.common.SortedConcurrentPrioritisableSetTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

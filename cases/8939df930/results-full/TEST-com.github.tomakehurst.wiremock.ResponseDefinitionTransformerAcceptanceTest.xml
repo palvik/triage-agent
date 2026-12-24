@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:09.349Z" hostname="localhost" time="0.499">
+  <properties/>
+  <testcase name="appliesNonGlobalExtensionsWhenSpecifiedByStub()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.046"/>
+  <testcase name="supportsSpecifiyingExtensionsByClass()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.069"/>
+  <testcase name="supportsMultipleTransformers()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.089"/>
+  <testcase name="transformerSpecifiedByClassTransformsHeadersStatusAndBody()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.052"/>
+  <testcase name="doesNotApplyNonGlobalExtensionsWhenNotExplicitlySpecfiedByStub()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.047"/>
+  <testcase name="supportsAccessingTheFilesFileSource()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.068"/>
+  <testcase name="preventsMoreThanOneExtensionWithTheSameNameFromBeingAdded()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.003"/>
+  <testcase name="supportsSpecifiyingExtensionsByInstance()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.055"/>
+  <testcase name="supportsParameters()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerAcceptanceTest" time="0.066"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

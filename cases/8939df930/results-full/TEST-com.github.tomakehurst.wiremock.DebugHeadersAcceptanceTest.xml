@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.DebugHeadersAcceptanceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:04.380Z" hostname="localhost" time="0.091">
+  <properties/>
+  <testcase name="returnsMatchedStubIdHeaderWhenStubMatched()" classname="com.github.tomakehurst.wiremock.DebugHeadersAcceptanceTest" time="0.014"/>
+  <testcase name="nonAsciiCharactersAreReplacedByQuestionMarksInStubNameHeader()" classname="com.github.tomakehurst.wiremock.DebugHeadersAcceptanceTest" time="0.008"/>
+  <testcase name="returnsMatchedStubNameHeaderWhenNamedStubMatched()" classname="com.github.tomakehurst.wiremock.DebugHeadersAcceptanceTest" time="0.008"/>
+  <testcase name="doesNotReturnEitherHeaderIfNoStubMatched()" classname="com.github.tomakehurst.wiremock.DebugHeadersAcceptanceTest" time="0.008"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

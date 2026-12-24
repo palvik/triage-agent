@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 cases/_worktrees/
-cases/*/gradle.log
+cases/*/gradle*.log
 .pytest_cache/
 .idea/
 .vscode/

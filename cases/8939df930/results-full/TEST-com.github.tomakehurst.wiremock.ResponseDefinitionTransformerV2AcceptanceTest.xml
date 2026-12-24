@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:09.848Z" hostname="localhost" time="0.504">
+  <properties/>
+  <testcase name="appliesNonGlobalExtensionsWhenSpecifiedByStub()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.061"/>
+  <testcase name="supportsSpecifiyingExtensionsByClass()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.045"/>
+  <testcase name="supportsMultipleTransformers()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.055"/>
+  <testcase name="transformerSpecifiedByClassTransformsHeadersStatusAndBody()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.058"/>
+  <testcase name="doesNotApplyNonGlobalExtensionsWhenNotExplicitlySpecfiedByStub()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.053"/>
+  <testcase name="supportsAccessingTheFilesFileSource()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.046"/>
+  <testcase name="preventsMoreThanOneExtensionWithTheSameNameFromBeingAdded()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.002"/>
+  <testcase name="supportsSpecifiyingExtensionsByInstance()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.061"/>
+  <testcase name="supportsParameters()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.051"/>
+  <testcase name="pathParametersCanBeUsed()" classname="com.github.tomakehurst.wiremock.ResponseDefinitionTransformerV2AcceptanceTest" time="0.068"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

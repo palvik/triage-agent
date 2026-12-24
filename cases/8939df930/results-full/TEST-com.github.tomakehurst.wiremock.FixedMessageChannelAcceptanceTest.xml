@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:02.038Z" hostname="localhost" time="1.056">
+  <properties/>
+  <testcase name="deletedChannelCanBeRecreatedWithTheSameName()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.039"/>
+  <testcase name="unmatchedInboundFixedChannelMessageIsRecordedAsUnmatched()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.038"/>
+  <testcase name="templatesMessageBodyWhenInboundFixedChannelMessageTriggersFixedChannelSend()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.049"/>
+  <testcase name="creatingChannelWithUnregisteredProviderReturnsAnError()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.031"/>
+  <testcase name="registeringProviderWithUnknownDriverTypeReturnsAnError()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.029"/>
+  <testcase name="matchedInboundFixedChannelMessageHasStubMappingAttached()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.046"/>
+  <testcase name="channelNameStringValuePatternMatchesIncomingFixedChannelMessage()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.032"/>
+  <testcase name="stubActionTargetingNonExistentFixedChannelReturnsAnError()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.031"/>
+  <testcase name="creatingTheSameFixedChannelTwiceReturnsAnError()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.024"/>
+  <testcase name="reRegisteringProviderWithSameNameIsIdempotent()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.026"/>
+  <testcase name="httpRequestTriggerSendsMessageToInMemoryFixedChannel()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.045"/>
+  <testcase name="removedChannelProviderCanBeReRegistered()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.027"/>
+  <testcase name="inboundFixedChannelMessageIsForwardedToMatchingRequestInitiatedChannels()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.467"/>
+  <testcase name="deletedChannelIsNoLongerRetrievable()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.033"/>
+  <testcase name="higherPriorityFixedChannelStubIsMatchedAndLowerPriorityIsSkipped()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.047"/>
+  <testcase name="incomingMessageOnFixedChannelTriggersSendToFixedChannel()" classname="com.github.tomakehurst.wiremock.FixedMessageChannelAcceptanceTest" time="0.035"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:34.101Z" hostname="localhost" time="0.012">
+  <properties/>
+  <testcase name="equalsChecksIncludesMatchPattern()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="returnsTheBestMatchWhenSeveralHeaderValuesAreAvailableAndOneIsExact()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <testcase name="returnsTheBestMatchWhenSeveralQueryParamValuesAreAvailableAndOneIsExact()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="returnsNonMatchForPresentHeaderWhenRequiredAbsent()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="correctlyRendersEqualToAsJson()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="returnsTheBestMatchWhenSeveralHeaderDateTimeValuesAreAvailableAndNoneAreExact()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.002"/>
+  <testcase name="returnsExactMatchForAbsentHeaderWhenRequiredAbsent()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <testcase name="returnsNonZeroDistanceWhenHeaderValuesAreSimilar()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <testcase name="equalsChecksSingleValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="returnsNonMatchForAbsentHeaderWhenRequiredBeforeNow()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <testcase name="returnsTheBestMatchWhenSeveralHeaderDateTimeValuesAreAvailableAndOneIsExact()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <testcase name="returnsTheBestMatchWhenSeveralHeaderValuesAreAvailableAndNoneAreExact()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="returnsNonMatchForAbsentHeaderWhenRequiredPresent()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="correctlyRendersAbsentAsJson()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <testcase name="returnsExactMatchForPresentHeaderWhenRequiredPresent()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.0"/>
+  <testcase name="equalsChecksExactMatchPattern()" classname="com.github.tomakehurst.wiremock.matching.MultiValuePatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

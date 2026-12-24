@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:35.758Z" hostname="localhost" time="0.29">
+  <properties/>
+  <testcase name="removingNonExistentStubsByIdDoesNotTriggerStubListeners()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsTest" time="0.054"/>
+  <testcase name="removingNonExistentStubByIdDoesNotCallMappingSaver()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsTest" time="0.052"/>
+  <testcase name="removingNonExistentStubByRequestMatchDoesNotTriggerStubListeners()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsTest" time="0.06"/>
+  <testcase name="removingNonExistentStubByRequestMatchDoesNotCallMappingSaver()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsTest" time="0.061"/>
+  <testcase name="stubsAreNotDeletedIfListenersPreventRemoval()" classname="com.github.tomakehurst.wiremock.stubbing.RemoveStubMappingsTest" time="0.061"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

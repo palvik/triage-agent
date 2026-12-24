@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketHttpTriggerAcceptanceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:22.152Z" hostname="localhost" time="1.569">
+  <properties/>
+  <testcase name="messageStubTriggeredByHttpRequestPatternSendsMessageToWebsocketChannel()" classname="com.github.tomakehurst.wiremock.WebsocketHttpTriggerAcceptanceTest" time="0.253"/>
+  <testcase name="multipleWebsocketClientsReceiveMessageWhenHttpStubIsTriggered()" classname="com.github.tomakehurst.wiremock.WebsocketHttpTriggerAcceptanceTest" time="0.49"/>
+  <testcase name="messageJournalRecordsSentEventWhenHttpRequestTriggersMessageStub()" classname="com.github.tomakehurst.wiremock.WebsocketHttpTriggerAcceptanceTest" time="0.26"/>
+  <testcase name="messageStubTriggeredByHttpStubSendsMessageToWebsocketChannel()" classname="com.github.tomakehurst.wiremock.WebsocketHttpTriggerAcceptanceTest" time="0.25"/>
+  <testcase name="messageStubTriggeredByHttpRequestPatternWorksWithoutMatchingHttpStub()" classname="com.github.tomakehurst.wiremock.WebsocketHttpTriggerAcceptanceTest" time="0.249"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.358Z" hostname="localhost" time="0.011">
+  <properties/>
+  <testcase name="noMatchOnNullValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesEqualToFromJsonWithIgnoreCase()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.0"/>
+  <testcase name="returns0ForExactMatchOnEquals()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.0"/>
+  <testcase name="correctlySerialisesToJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.001"/>
+  <testcase name="failsWithMeaningfulErrorWhenOperatorNotRecognised()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.002"/>
+  <testcase name="correctlyDeserialisesEqualToFromJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.001"/>
+  <testcase name="matchesCaseInsensitive()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.0"/>
+  <testcase name="returnsANonZeroScoreForPartialMatchOnEquals()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.001"/>
+  <testcase name="returns1ForNoMatchOnEquals()" classname="com.github.tomakehurst.wiremock.matching.EqualToPatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

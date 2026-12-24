@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.xml.XmlTest" tests="8" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:36:24.906Z" hostname="localhost" time="0.156">
+  <properties/>
+  <testcase name="prettyPrintsNodeXml()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.002"/>
+  <testcase name="canReadConcurrently()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.138"/>
+  <testcase name="findsSimpleXmlNodesByXPath()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.002"/>
+  <testcase name="findsNamespacedXmlNodeByXPath()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.001"/>
+  <testcase name="printsNamespacedXmlWhenPrefixDeclarationNotInScope()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="prettyPrintsDocument()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.001"/>
+  <testcase name="prettyPrintsNodeTextValue()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.001"/>
+  <testcase name="prettyPrintsNodeAttributeValue()" classname="com.github.tomakehurst.wiremock.common.xml.XmlTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.StubRequestLoggingAcceptanceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:39.888Z" hostname="localhost" time="0.185">
+  <properties/>
+  <testcase name="logsEventsToNotifierWhenNotDisabled()" classname="com.github.tomakehurst.wiremock.StubRequestLoggingAcceptanceTest" time="0.066"/>
+  <testcase name="doesNotLogEventsToNotifierWhenDisabled()" classname="com.github.tomakehurst.wiremock.StubRequestLoggingAcceptanceTest" time="0.066"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

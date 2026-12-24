@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ConcurrentProxyingTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:53.700Z" hostname="localhost" time="4.126">
+  <properties/>
+  <testcase name="concurrent()" classname="com.github.tomakehurst.wiremock.ConcurrentProxyingTest" time="4.078"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
