@@ -94,3 +94,11 @@ LLM: OpenAI `gpt-6-luna` (решено 23.12; до этого `gpt-4.1-mini`, е
 ## Открытые вопросы
 - Что такое show stopper для WireMock? Нужно конкретное правило для промпта (например: сломаны основные сценарии — сервер не стартует, стабы не матчатся, ответы не отдаются — в отличие от редкого пути). Для метрики precision/recall нужны кейсы `show-stopper-yes` (сейчас все три — `no`).
 - OAuth для Gmail API (в курсе есть `google_refresh_token.py` и demo-11).
+
+## Final presentation (24.12)
+
+- **Final deck and demo script (24.12):** `docs/Test Failure Triage Agent - final.pptx` (slides 1-9 main, 10-17 backup, speaker notes
+  with timing) and `docs/demo-script.md` (Russian: preparation, commands, fallbacks, likely questions). Demo: `268453e46` ->
+  Approve -> bug in AUT -> same run again -> comment; `8939df930` -> comment in PROD-2; Allure. Before each rehearsal close the
+  AUT issue: `python tools/jira_cleanup.py --close --label triage-group-d7e2842f`. Saved outputs and Allure reports:
+  `triage-agent/out/demo-backup/` (not in git).
