@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingBodyExtractorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:55.514Z" hostname="localhost" time="0.17">
+  <properties/>
+  <testcase name="determinesFileNameProperlyWithNamedStubMapping()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingBodyExtractorTest" time="0.143"/>
+  <testcase name="determinesFileNameProperlyFromUrlWithJson()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingBodyExtractorTest" time="0.009"/>
+  <testcase name="determinesFileNameProperlyFromUrlWithText()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingBodyExtractorTest" time="0.004"/>
+  <testcase name="determinesFileNameProperlyFromMimeTypeWithJson()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingBodyExtractorTest" time="0.006"/>
+  <testcase name="updatesStubMapping()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingBodyExtractorTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.recording.RecordSpecTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:55.466Z" hostname="localhost" time="0.033">
+  <properties/>
+  <testcase name="serialisesCaptureAllHeadersAndExcludeHeaders()" classname="com.github.tomakehurst.wiremock.recording.RecordSpecTest" time="0.004"/>
+  <testcase name="doesNotIncludeEmptyCollectionsWhenSerialising()" classname="com.github.tomakehurst.wiremock.recording.RecordSpecTest" time="0.005"/>
+  <testcase name="roundTripsAllPropertiesWhenSet()" classname="com.github.tomakehurst.wiremock.recording.RecordSpecTest" time="0.016"/>
+  <testcase name="serialisesAllPropertiesWhenSet()" classname="com.github.tomakehurst.wiremock.recording.RecordSpecTest" time="0.003"/>
+  <testcase name="roundTripsCaptureAllHeadersAndExcludeHeaders()" classname="com.github.tomakehurst.wiremock.recording.RecordSpecTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

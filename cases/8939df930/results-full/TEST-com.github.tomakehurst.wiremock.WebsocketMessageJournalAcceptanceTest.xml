@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:49.843Z" hostname="localhost" time="6.785">
+  <properties/>
+  <testcase name="canWaitForSingleMessageEventViaHttpClient()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.227"/>
+  <testcase name="verifyMessageEventThrowsWhenNoMatchingEvents()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.025"/>
+  <testcase name="canVerifyExactCountOfMessageEvents()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.291"/>
+  <testcase name="waitForMultipleMessageEventsReturnsPartialResultsOnTimeout()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.485"/>
+  <testcase name="canWaitForMultipleMessageEventsViaHttpClient()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.265"/>
+  <testcase name="canGetSingleMessageServeEventById()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.281"/>
+  <testcase name="canListAllMessageChannelsViaHttpClient()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.303"/>
+  <testcase name="canListAllMessageStubMappingsViaHttpClient()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.036"/>
+  <testcase name="canRemoveMessageServeEventsForStubsMatchingMetadata()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.31"/>
+  <testcase name="verifyMessageEventThrowsWhenCountDoesNotMatch()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.271"/>
+  <testcase name="canFindMessageEventsMatchingPredicate()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.265"/>
+  <testcase name="resetAllClearsMessageJournal()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.249"/>
+  <testcase name="waitForSingleMessageEventReturnsEmptyWhenNoMatch()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.229"/>
+  <testcase name="canCountMessageEventsMatchingPredicate()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.276"/>
+  <testcase name="messageJournalRecordsSentEventWhenMessageSentViaApiWithNoStubsPresent()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.256"/>
+  <testcase name="canRemoveMessageServeEventsMatchingPattern()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.308"/>
+  <testcase name="canVerifyAtLeastOneMessageEventMatchesPredicate()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.293"/>
+  <testcase name="messageJournalRecordsSentEventsWhenMessageSentByStub()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.527"/>
+  <testcase name="stubsAreNotRemovedViaMetadataWhenNoneMatch()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.303"/>
+  <testcase name="messageJournalRecordsUnmatchedMessages()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.265"/>
+  <testcase name="canRemoveSingleMessageServeEventById()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.302"/>
+  <testcase name="canVerifyMessageEventsWithCountMatchingStrategy()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.278"/>
+  <testcase name="messageJournalRecordsSentEventWhenMessageSentViaApi()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.273"/>
+  <testcase name="canResetMessageJournal()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.256"/>
+  <testcase name="messageJournalRecordsReceivedMessages()" classname="com.github.tomakehurst.wiremock.WebsocketMessageJournalAcceptanceTest" time="0.158"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

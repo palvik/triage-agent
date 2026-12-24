@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.HttpHeaderTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.352Z" hostname="localhost" time="0.015">
+  <properties/>
+  <testcase name="shouldNotEqualWhenContentsAreDifferent()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.0"/>
+  <testcase name="returnsIsPresentTrueWhenOneValuePresent()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.0"/>
+  <testcase name="shouldMatchMultiValueToValuePattern()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.001"/>
+  <testcase name="correctlyIndicatesWhenHeaderContainsValue()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.001"/>
+  <testcase name="returnsIsPresentFalseWhenNoValuesPresent()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.0"/>
+  <testcase name="shouldEqualWhenIdentical()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.001"/>
+  <testcase name="returnsAllValuesWhenManySpecified()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.001"/>
+  <testcase name="throwsExceptionWhenAttemptingToAccessFirstValueWhenAbsent()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.002"/>
+  <testcase name="shouldMatchSingleValueToValuePattern()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.001"/>
+  <testcase name="throwsExceptionWhenAttemptingToAccessValuesWhenAbsent()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.001"/>
+  <testcase name="returnsFirstValueWhenOneSpecified()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.0"/>
+  <testcase name="shouldEqualWhenKeysHaveDifferentCases()" classname="com.github.tomakehurst.wiremock.http.HttpHeaderTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:12.942Z" hostname="localhost" time="3.508">
+  <properties/>
+  <testcase name="recordsIntoPlainTextWhenResponseIsGZipped()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.247"/>
+  <testcase name="canCreateScenarioStubsFromRequestsWithQueryParameters()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.197"/>
+  <testcase name="recordsRequestWithInvalidJsonBodyUsingEqualTo()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.14"/>
+  <testcase name="recordsNothingWhenNoServeEventsAreReceivedAtAll()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.089"/>
+  <testcase name="generatesStubNameFromUrlPath()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.135"/>
+  <testcase name="returnsTheRecordingStatus()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.096"/>
+  <testcase name="recordsQueryParametersToQueryParameterMatchers()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.139"/>
+  <testcase name="supportsDirectDslCallsWithSpec()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.127"/>
+  <testcase name="defaultsToWritingTextResponseFilesOver1Kb()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.157"/>
+  <testcase name="doesNotWriteTextResponseFilesUnder1KbByDefault()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.134"/>
+  <testcase name="recordsIntoPlainBinaryWhenResponseIsGZipped()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.109"/>
+  <testcase name="returnsTheRecordingStatusViaDirectDsl()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.079"/>
+  <testcase name="throwsAnErrorIfAttemptingToStopViaDirectDslWhenNotRecording()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.089"/>
+  <testcase name="startsRecordingWithDefaultSpecFromTheSpecifiedProxyBaseUrlWhenNoServeEventsAlreadyExist()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.117"/>
+  <testcase name="honoursRecordSpecWhenPresent()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.119"/>
+  <testcase name="startsRecordingWithDefaultSpecFromTheSpecifiedProxyBaseUrlWhenServeEventsAlreadyExist()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.166"/>
+  <testcase name="recordsIntoPlainTextWhenRequestIsGZipped()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.115"/>
+  <testcase name="supportsInstanceClientWithDefaultSpec()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.122"/>
+  <testcase name="canDetermineFileExtensionWhenRequestContainsQueryParameters()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.118"/>
+  <testcase name="supportsInstanceClientWithSpec()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.13"/>
+  <testcase name="returnsTheRecordingStatusViaInstanceClient()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.086"/>
+  <testcase name="defaultsToWritingBinaryResponseFilesOfAnySize()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.122"/>
+  <testcase name="recordsViaBrowserProxyingWhenNoTargetUrlSpecified()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.148"/>
+  <testcase name="throwsAnErrorIfAttemptingToStopViaInstanceRemoteDslWhenNotRecording()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.09"/>
+  <testcase name="throwsAnErrorIfAttemptingToStopViaStaticRemoteDslWhenNotRecording()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.086"/>
+  <testcase name="recordsNothingWhenNoServeEventsAreReceivedDuringRecording()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.113"/>
+  <testcase name="whenRepeatsAsScenariosIsEnabledResponsesAreReturnedInRecordedOrder()" classname="com.github.tomakehurst.wiremock.RecordingDslAcceptanceTest" time="0.16"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+executing request to http://localhost:65104/record-this/123(http://localhost:65104) via http://localhost:57596
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

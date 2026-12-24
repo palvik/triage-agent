@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:17.480Z" hostname="localhost" time="8.347">
+  <properties/>
+  <testcase name="responseWithTruncatedLogNormalDistributedDelay()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.187"/>
+  <testcase name="responseWithLogNormalDistributedDelay()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.226"/>
+  <testcase name="requestTimesOutWhenDelayIsLongerThanSocketTimeout()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="1.625"/>
+  <testcase name="responseWithFixedDelay()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.583"/>
+  <testcase name="inFlightDelayedRequestsAreNotRecordedInJournalAfterReset()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.878"/>
+  <testcase name="requestIsSuccessfulWhenDelayIsShorterThanSocketTimeout()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.609"/>
+  <testcase name="responseWithUniformDistributedDelay()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.127"/>
+  <testcase name="requestIsRecordedInJournalBeforePerformingDelay()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="0.889"/>
+  <testcase name="responseWithByteDribble()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="1.096"/>
+  <testcase name="responseWithByteDribbleAndFixedDelay()" classname="com.github.tomakehurst.wiremock.ResponseDelayAcceptanceTest" time="2.111"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

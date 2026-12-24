@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:57.215Z" hostname="localhost" time="1.761">
+  <properties/>
+  <testcase name="returnsOptionsWhenCallingGetOptions()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.005"/>
+  <testcase name="shouldInjectCorrectHeaders()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.183"/>
+  <testcase name="shouldReturnEmptyListWhenNoMessageStubMappings()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.093"/>
+  <testcase name="shouldThrowExceptionWithUrlForStubMappingFromNonWireMockServerPort()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.097"/>
+  <testcase name="shouldSendEmptyRequestForResetAll()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.117"/>
+  <testcase name="shouldListAllMessageStubMappings()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.109"/>
+  <testcase name="reuseConnections()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.518"/>
+  <testcase name="shouldSendEmptyRequestForResetToDefaultMappings()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.099"/>
+  <testcase name="shouldParseErrorsLeniently()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.012"/>
+  <testcase name="shouldBeAbleToContactWiremockIfPortIsNotSpecified()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.124"/>
+  <testcase name="shouldNotSendEntityForGetAllScenarios()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.186"/>
+  <testcase name="shouldWaitForMessageEventAndReturnEmptyWhenTimeout()" classname="com.github.tomakehurst.wiremock.client.HttpAdminClientTest" time="0.211"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:24.703Z" hostname="localhost" time="0.009">
+  <properties/>
+  <testcase name="firstHourOfDay()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.0"/>
+  <testcase name="firstDayOfNextMonth()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <testcase name="parsesFromFriendlyString()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.0"/>
+  <testcase name="toStringReturnsFriendlyString()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.0"/>
+  <testcase name="firstDayOfMonth()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <testcase name="lastDayOfMonth()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <testcase name="firstMinuteOfHour()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.0"/>
+  <testcase name="firstSecondOfMinute()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <testcase name="firstDayOfNextYear()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <testcase name="firstDayOfYear()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <testcase name="lastDayOfYear()" classname="com.github.tomakehurst.wiremock.common.DateTimeTruncationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

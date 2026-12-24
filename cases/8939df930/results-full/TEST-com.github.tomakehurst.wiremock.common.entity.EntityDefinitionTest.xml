@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" tests="40" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.713Z" hostname="localhost" time="0.084">
+  <properties/>
+  <testcase name="serialisesSimpleStringEntityDefinitionAsString()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="rejectsEntityWithBothFilePathAndStoreRef()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="normalTextEntityRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.003"/>
+  <testcase name="guessesGzipCompressionWhenNotExplicit()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="serialisesDataStoreAndRefTextEntityCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="binaryEntitySerializesAsObject()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="binaryEntityWithCompressionRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="binaryEntityRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="rejectsEntityWithBothDataAndFilePath()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="textEntityWithFormatAndCompressionDeserializesCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="decompressesTextGzip()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.004"/>
+  <testcase name="textEntityWithFormatAndCompressionSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.003"/>
+  <testcase name="serialisesJsonDataObject()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.007"/>
+  <testcase name="simpleStringStyleTextEntitySerializesAsString()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="simpleStringStyleTextEntityRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="deserialisesStringToSimpleStringEntityDefinition()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="builderClearsDataAndStoreRefWhenSettingFilePath()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="serialisesDataStoreAndRefBinaryEntityCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="decompressesBinaryGzip()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="compressedEntitySerialisesAsBase64()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="decompressingUncompressedBinaryDoesNothing()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="decompressingUncompressedTextDoesNothing()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="normalTextEntityDeserializesFromObject()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="rejectsEntityWithBothBase64DataAndStoreRef()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="binaryEntityWithCompressionDeserializesCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.0"/>
+  <testcase name="correctlyReportsWhetherDecompressionIsPossible()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.0"/>
+  <testcase name="binaryEntityDeserializesFromObject()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="base64EncodedCompressedDeserialisesCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="deserialisedAndBuiltInstancesAreEquivalent()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="throwsExceptionWhenAttemptingToDecompressesBinaryBrotli()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="binaryEntityWithCompressionSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="textEntityWithFormatAndCompressionRoundTripSerialization()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="rejectsEntityWithBothDataAndStoreRef()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.002"/>
+  <testcase name="acceptsJsonObjectAsData()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="throwsExceptionWhenAttemptingToDecompressesTextDeflate()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="simpleStringStyleTextEntityDeserializesFromString()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="builderClearsFilePathAndStoreRefWhenSettingData()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.0"/>
+  <testcase name="normalTextEntitySerializesAsObject()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <testcase name="builderClearsDataAndFilePathWhenSettingStoreRef()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.016"/>
+  <testcase name="rejectsEntityWithBothBase64DataAndFilePath()" classname="com.github.tomakehurst.wiremock.common.entity.EntityDefinitionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

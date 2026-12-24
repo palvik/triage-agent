@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:06.700Z" hostname="localhost" time="0.127">
+  <properties/>
+  <testcase name="updatingChannelProviderWithNoNameInBodyReturns422()" classname="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" time="0.02"/>
+  <testcase name="registeringChannelProviderWithNoNameReturns422()" classname="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" time="0.014"/>
+  <testcase name="creatingFixedChannelWithNoFieldsReturns422()" classname="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" time="0.014"/>
+  <testcase name="creatingFixedChannelWithNoProviderNameReturns422()" classname="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" time="0.013"/>
+  <testcase name="sendingMessageToWebsocketChannelsWithNoMessageBodyReturns422()" classname="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" time="0.012"/>
+  <testcase name="sendingMessageToFixedChannelWithNoMessageBodyReturns422()" classname="com.github.tomakehurst.wiremock.MessageChannelApiValidationAcceptanceTest" time="0.011"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

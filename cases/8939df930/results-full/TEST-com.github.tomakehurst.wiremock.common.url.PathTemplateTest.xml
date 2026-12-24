@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" tests="32" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.798Z" hostname="localhost" time="0.119">
+  <properties/>
+  <testcase name="nonMatchWhenUrlIsShorterThanTemplate()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="renderWithWildcardAndTwoDepth()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="correctlyStripsFormatCharactersFromKeysWhenParsing()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="checkEquality()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="renderWithWildcardAndOneDepth()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="throwsErrorWhenNotAllParametersAreBound()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.002"/>
+  <testcase name="rendersWithoutParameters()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="matchesWhenUrlIsEquivalentToTemplate()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="rendersWithParameters()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="nonMatchWhenUrlPartIsMismatch()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="indicatesWhetherAStringCouldBeAPathTemplate()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="checkHashAndEquality()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="parseWithWildcardAndTwoDepthPath()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="throwsErrorWhenNotWildcardParameterIsNotBound()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="returnsPathTemplateWithVariablesStrippedOut()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="parseWithWildcardAndOneDepthPath()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="ignoresQueryParameterWhenParsing()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[1] /things, 0" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.024"/>
+  <testcase name="[2] /things/{id}, 1" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[3] /things/{id}/otherthings/{subId}, 2" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[4] /things/stuff, 0" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[5] /things/**, 1" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="[6] /things/**/, 1" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[7] /things/{id}/**, 2" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[8] /things/**/{id}, 2" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="[9] /one/{.first}/two/{;second*}, 2" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.002"/>
+  <testcase name="ignoresQueryParameterWhenMatching()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="extractsSinglePathParameter()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="parseWithVariableAndWildcardAndTwoDepthPath()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.0"/>
+  <testcase name="correctlyStripsFormatCharactersFromKeysWhenRendering()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="throwsIllegalArgumentExceptionIfAttemptingParsingOnNonMatchingUrl()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <testcase name="renderWithVariableAndWildcardAndTwoDepthPath()" classname="com.github.tomakehurst.wiremock.common.url.PathTemplateTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

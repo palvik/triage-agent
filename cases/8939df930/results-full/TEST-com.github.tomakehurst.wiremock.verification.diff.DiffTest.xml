@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.diff.DiffTest" tests="29" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:08.509Z" hostname="localhost" time="0.402">
+  <properties/>
+  <testcase name="includesSpecificDiffForJsonPathSubMatchWhenElementNotFound()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.002"/>
+  <testcase name="showsDiffForNonMatchingRequestMethod()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="showsDiffForDodgyUrls()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="includeHostnameIfSpecifiedWithEqualTo()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.002"/>
+  <testcase name="showsRequestBody()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.022"/>
+  <testcase name="includeSchemeIfSpecified()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.002"/>
+  <testcase name="includePortIfSpecified()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.002"/>
+  <testcase name="includesSpecificDiffForJsonPathSubMatchWhenElementFound()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="correctlyRendersJUnitStyleDiffMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="pathParametersWithNoMatcherAreNotRendered()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="indicatesThatScenarioStateDiffersWhenStubAndRequestOtherwiseMatch()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.0"/>
+  <testcase name="handleExceptionGettingExpressionResultDueToNonJson()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="handleExceptionGettingExpressionResultDueToEmptyBody()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.003"/>
+  <testcase name="showsHeaders()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="prettyPrintsJsonRequestBody()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.004"/>
+  <testcase name="includeHostnameIfSpecifiedWithNonEqualTo()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="showsQueryParametersInDiffWhenNotMatching()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.002"/>
+  <testcase name="indicatesThatAnInlineCustomMatcherDidNotMatch()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="includeClientIpIfSpecified()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.0"/>
+  <testcase name="showsJsonPathExpectations()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="showsDiffsForSingleNonMatchingHeaderAndMatchingHeader()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="showsDiffWhenRequestHeaderIsAbsent()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="handlesAbsentRequestBody()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="showsCookiesInDiffAbsentFromRequest()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.0"/>
+  <testcase name="showsCookiesInDiffWhenNotMatching()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="prettyPrintsXml()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.336"/>
+  <testcase name="indicatesThatANamedCustomMatcherDidNotMatch()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.003"/>
+  <testcase name="showsDiffForUrlPathMatching()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.001"/>
+  <testcase name="showsDiffForUrlEqualTo()" classname="com.github.tomakehurst.wiremock.verification.diff.DiffTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

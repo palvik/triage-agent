@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:52.754Z" hostname="localhost" time="0.938">
+  <properties/>
+  <testcase name="nestedMatchingJsonPathSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.863"/>
+  <testcase name="nestedMatchingJsonPathWithPatternSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.005"/>
+  <testcase name="matchesXpathWithOnlyAValueSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.001"/>
+  <testcase name="matchingXpathWithNameSpacesSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.002"/>
+  <testcase name="nestedMatchingXpathWithPatternSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.003"/>
+  <testcase name="matchingXpathWithPatternSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.003"/>
+  <testcase name="nestedMatchingXpathWithNameSpacesSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.004"/>
+  <testcase name="matchingJsonPathSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.003"/>
+  <testcase name="nestedMatchingJsonPathWithOnlyValueSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.005"/>
+  <testcase name="matchesJsonPathWithOnlyAValueSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.AdvancedPathPatternSerializationTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

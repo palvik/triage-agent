@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.ProxySettingsTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.650Z" hostname="localhost" time="0.054">
+  <properties/>
+  <testcase name="shouldNotAllowHttpsProtocol()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <testcase name="shouldParseSchemelessUriWithUserInfoAndPort()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.008"/>
+  <testcase name="shouldAllowProtocol()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.0"/>
+  <testcase name="shouldRetrieveProxyCredsAndPortFromUrl()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.004"/>
+  <testcase name="[1] http" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <testcase name="[2] https" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.011"/>
+  <testcase name="shouldRecognizeUrlWithTrailingSlashIsPresent()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.001"/>
+  <testcase name="shouldRetrieveProxyCredsWithOnlyUserFromUrl()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.006"/>
+  <testcase name="shouldThrowExceptionIfUrlIsInvalid()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <testcase name="shouldThrowExceptionIfPortIsNotRecognized()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <testcase name="shouldRetrieveProxySettingsFromString()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <testcase name="shouldUse80AsDefaultPort()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <testcase name="shouldRetrieveProxyCredsFromUrl()" classname="com.github.tomakehurst.wiremock.common.ProxySettingsTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

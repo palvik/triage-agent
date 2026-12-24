@@ -41,5 +41,37 @@
       "message": "java.lang.AssertionError: \r\nExpected: is \"response body\"\r\n     but: was \"<html>\\n<head>\\n<meta http-equiv=\\\"Content-Type\\\" content=\\\"text/html;charset=ISO-8859-1\\\"/>\\n<title>Error 500 java.util.zip.ZipException: Not in GZIP format</title>\\n</head>\\n<body>\\n<h2>HTTP ERROR 500 java.util.zip.ZipExcepti"
     }
   ],
-  "usable": true
+  "usable": true,
+  "full_run": {
+    "totals": {
+      "tests": 5366,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 50
+    },
+    "failures": [
+      {
+        "class": "com.github.tomakehurst.wiremock.common.entity.EntityTest",
+        "test": "leavesDataUnchangedWhenLabelledGzipButNotGzipped()",
+        "kind": "failure",
+        "type": "java.util.zip.ZipException",
+        "message": "java.util.zip.ZipException: Not in GZIP format"
+      },
+      {
+        "class": "com.github.tomakehurst.wiremock.common.entity.EntityTest",
+        "test": "decompressesEmptyDataLabelledGzipToEmptyData()",
+        "kind": "failure",
+        "type": "java.io.EOFException",
+        "message": "java.io.EOFException"
+      },
+      {
+        "class": "com.github.tomakehurst.wiremock.GzipAcceptanceTest$ChunkedTransferEncoding",
+        "test": "acceptsAndLogsRequestLabelledGzipWhoseBodyIsNotGzipped()",
+        "kind": "failure",
+        "type": "java.lang.AssertionError",
+        "message": "java.lang.AssertionError: \r\nExpected: is \"response body\"\r\n     but: was \"<html>\\n<head>\\n<meta http-equiv=\\\"Content-Type\\\" content=\\\"text/html;charset=ISO-8859-1\\\"/>\\n<title>Error 500 java.util.zip.ZipException: Not in GZIP format</title>\\n</head>\\n<body>\\n<h2>HTTP ERROR 500 java.util.zip.ZipExcepti"
+      }
+    ],
+    "extra_failures": []
+  }
 }

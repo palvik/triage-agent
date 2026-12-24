@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.BindAddressTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:58.353Z" hostname="localhost" time="4.546">
+  <properties/>
+  <testcase name="shouldRespondInTheBindAddressOnlyOnHttps()" classname="com.github.tomakehurst.wiremock.BindAddressTest" time="2.45"/>
+  <testcase name="shouldRespondInTheBindAddressOnlyOnHttp()" classname="com.github.tomakehurst.wiremock.BindAddressTest" time="2.093"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

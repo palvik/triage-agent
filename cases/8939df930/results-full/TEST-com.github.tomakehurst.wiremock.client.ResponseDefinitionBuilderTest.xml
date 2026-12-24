@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.328Z" hostname="localhost" time="0.024">
+  <properties/>
+  <testcase name="responseDefinitionBuilderWithGzipDisabled()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.004"/>
+  <testcase name="proxyResponseDefinitionWithoutProxyInformationIsNotInResponseDefinition()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.001"/>
+  <testcase name="likeShouldCreateCompleteResponseDefinitionCopy()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.001"/>
+  <testcase name="proxyResponseDefinitionWithExtraInformationIsInResponseDefinitionWithJsonBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.008"/>
+  <testcase name="proxyResponseDefinitionWithExtraInformationIsInResponseDefinition()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.001"/>
+  <testcase name="proxyResponseDefinitionWithExtraInformationIsInResponseDefinitionWithBinaryBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.001"/>
+  <testcase name="proxyResponseDefinitionWithoutProxyInformationIsNotInResponseDefinitionWithJsonBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.001"/>
+  <testcase name="proxyResponseDefinitionWithoutProxyInformationIsNotInResponseDefinitionWithBinaryBody()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.0"/>
+  <testcase name="withTransformerParameterShouldNotChangeOriginalTransformerParametersValue()" classname="com.github.tomakehurst.wiremock.client.ResponseDefinitionBuilderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

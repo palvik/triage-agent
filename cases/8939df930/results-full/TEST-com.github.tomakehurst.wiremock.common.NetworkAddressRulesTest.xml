@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:24.715Z" hostname="localhost" time="0.004">
+  <properties/>
+  <testcase name="allowsAddressIncludedAndNotExcluded()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" time="0.002"/>
+  <testcase name="allowRangeAndDenySingleIp()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" time="0.001"/>
+  <testcase name="allowAndDenySingleIps()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" time="0.0"/>
+  <testcase name="onlyAllowSingleIp()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" time="0.001"/>
+  <testcase name="denyRangeAndAllowSingleIp()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" time="0.0"/>
+  <testcase name="onlyDenySingleIp()" classname="com.github.tomakehurst.wiremock.common.NetworkAddressRulesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:20.303Z" hostname="localhost" time="0.251">
+  <properties/>
+  <testcase name="returnsNoResultsAfterReset()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.02"/>
+  <testcase name="getsAllServeEvents()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.02"/>
+  <testcase name="resultsAreInOrderRequestsWereReceived()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.029"/>
+  <testcase name="returnsRecordedRequestsMatchingOnMethodAndExactUrl()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.022"/>
+  <testcase name="returnsNoResultsAfterRequestsReset()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.014"/>
+  <testcase name="getAllServeEventsPreservesBinaryBody()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.016"/>
+  <testcase name="getsAllServeEventsThatWereUnmatched()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.021"/>
+  <testcase name="getsAllServeEventsThatMatchedStubId()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.015"/>
+  <testcase name="returnsRecordedRequestsMatchingOnMethodAndUrlRegex()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.016"/>
+  <testcase name="returnsRecordedRequestsMatchingOnQueryMethodAndExactUrl()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.012"/>
+  <testcase name="requestBodyEncodingRemainsUtf8()" classname="com.github.tomakehurst.wiremock.ServeEventLogAcceptanceTest" time="0.01"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

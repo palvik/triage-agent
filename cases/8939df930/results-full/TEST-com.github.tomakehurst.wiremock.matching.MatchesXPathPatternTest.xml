@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:34.052Z" hostname="localhost" time="0.048">
+  <properties/>
+  <testcase name="reportsErrorWhenActualIsNotXml()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="returnsTheMatchFromTheClosestElementWhenNoneMatchExactly()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="noMatchOnNullValue()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.0"/>
+  <testcase name="matchesAttributeAgainstValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="reportsErrorWhenXPathExpressionIsInvalid()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.005"/>
+  <testcase name="matchesNamespacedXmlFromLocalNames()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.003"/>
+  <testcase name="returnsExactMatchWhenXPathMatches()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.002"/>
+  <testcase name="serialisesCorrectlyWithNamspaces()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.0"/>
+  <testcase name="reportsErrorFromSubMatcher()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.0"/>
+  <testcase name="returnsNoExactMatchWhenXPathExpressionIsInvalid()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="matchesCorrectlyWhenSubMatcherIsDateEquality()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.002"/>
+  <testcase name="deserialisesCorrectlyWithValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="matchesNamespacedXmlWhenNamespacesSpecified()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.004"/>
+  <testcase name="matchesComplexElementAgainstValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.003"/>
+  <testcase name="deserialisesCorrectlyWithNamespaces()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.002"/>
+  <testcase name="returnsAMaxDistanceNoMatchWhenNoNodesReturnedAndValuePatternIsPresent()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.002"/>
+  <testcase name="returnsNoExactMatchWhenXmlIsBadlyFormed()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.0"/>
+  <testcase name="matchesAgainstValuePatternWhenSingleElementReturnedFromXPath()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="reportsErrorWhenActualXmlIsInvalid()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.002"/>
+  <testcase name="serialisesCorrectlyWithoutNamspaces()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="returnsNoExactMatchWhenXPathDoesNotMatch()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="serialisesCorrectlyWithValuePattern()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="deserialisesCorrectlyWithoutNamespaces()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <testcase name="matchesAgainstValuePatternWhenMultipleElementsReturnedFromXPath()" classname="com.github.tomakehurst.wiremock.matching.MatchesXPathPatternTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

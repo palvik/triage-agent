@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:23.734Z" hostname="localhost" time="0.175">
+  <properties/>
+  <testcase name="openWebsocketChannelRejectsBody()" classname="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" time="0.012"/>
+  <testcase name="noStubDoesNotUpgradeWebSocket()" classname="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" time="0.028"/>
+  <testcase name="stubWithoutOpenWebsocketChannelWinsOverDefaultWebSocketHandling()" classname="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" time="0.016"/>
+  <testcase name="stubWithOpenWebsocketChannelPerformsUpgrade()" classname="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" time="0.025"/>
+  <testcase name="openWebsocketChannelRejectsFault()" classname="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" time="0.009"/>
+  <testcase name="openWebsocketChannelRejectsProxy()" classname="com.github.tomakehurst.wiremock.WebsocketStubMatchingAcceptanceTest" time="0.01"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

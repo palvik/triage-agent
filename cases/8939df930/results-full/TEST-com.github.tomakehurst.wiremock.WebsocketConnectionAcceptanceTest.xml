@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:43.785Z" hostname="localhost" time="1.813">
+  <properties/>
+  <testcase name="canSendMessageToMultipleWebsocketConnections()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" time="0.79"/>
+  <testcase name="urlPatternMatchingWorksForWebsocketChannels()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" time="0.267"/>
+  <testcase name="channelIsRemovedWhenWebsocketCloses()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" time="0.142"/>
+  <testcase name="websocketConnectionCanBeEstablished()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" time="0.035"/>
+  <testcase name="canSendMessageToWebsocketViaAdminApi()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" time="0.361"/>
+  <testcase name="requestPatternMatchingFiltersWebsocketChannels()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest" time="0.156"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

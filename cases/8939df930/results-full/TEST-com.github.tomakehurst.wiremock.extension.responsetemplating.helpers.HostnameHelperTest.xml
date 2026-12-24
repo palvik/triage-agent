@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HostnameHelperTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:27.212Z" hostname="localhost" time="0.004">
+  <properties/>
+  <testcase name="generatesHostname()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.HostnameHelperTest" time="0.003"/>
+  <system-out><![CDATA[2026-12-24 22:36:27.218 Verbose logging enabled
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

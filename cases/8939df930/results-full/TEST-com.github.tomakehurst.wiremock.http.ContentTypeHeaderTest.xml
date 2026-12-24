@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:49.049Z" hostname="localhost" time="0.201">
+  <properties/>
+  <testcase name="throwsExceptionOnAttemptToSetNullHeaderValue()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.003"/>
+  <testcase name="returnsAbsentOptionalEncodingPartWhenNotPresent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.001"/>
+  <testcase name="returnsNullFromMimeTypePartWhenContentTypeIsAbsent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.0"/>
+  <testcase name="returnsDefaultCharsetWhenAbsent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.002"/>
+  <testcase name="returnsMimeTypeWhenNoCharsetPresent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.0"/>
+  <testcase name="returnsCharsetWhenPresent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.001"/>
+  <testcase name="returnsDefaultCharsetWhenEncodingNotPresent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.001"/>
+  <testcase name="returnsNoCharsetWhenNameContainsInvalidCharacter()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.002"/>
+  <testcase name="fetchesFromRequest()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.185"/>
+  <testcase name="stripsDoubleQuotesFromEncodingPart()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.001"/>
+  <testcase name="returnsMimeTypeAndCharsetWhenBothPresent()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.0"/>
+  <testcase name="returnsCharsetWhenNotFirstParameter()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.001"/>
+  <testcase name="trimsCharset()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.0"/>
+  <testcase name="returnsDefaultCharsetWhenIllegalEncoding()" classname="com.github.tomakehurst.wiremock.http.ContentTypeHeaderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

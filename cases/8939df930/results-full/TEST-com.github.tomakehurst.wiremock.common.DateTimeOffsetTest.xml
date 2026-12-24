@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:59.992Z" hostname="localhost" time="0.034">
+  <properties/>
+  <testcase name="parsesNegativeLongForm()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.008"/>
+  <testcase name="offsetsProvidedDateByConfiguredAmount()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.002"/>
+  <testcase name="parsesMinutesOffset()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <testcase name="shiftsZonedDateTimes()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.002"/>
+  <testcase name="parsesYearsOffset()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <testcase name="parsesDaysOffset()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.0"/>
+  <testcase name="parsesPositiveLongForm()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <testcase name="parsesHoursOffset()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <testcase name="parsesSecondsOffset()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.002"/>
+  <testcase name="throwsExceptionWhenUnparseableUnitProvided()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.002"/>
+  <testcase name="parsesMonthsOffset()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <testcase name="throwsExceptionWhenUnparseableStringProvided()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.002"/>
+  <testcase name="returnsCorrectToString()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <testcase name="canBeConstructedFromParts()" classname="com.github.tomakehurst.wiremock.common.DateTimeOffsetTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

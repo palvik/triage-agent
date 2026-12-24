@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:02.243Z" hostname="localhost" time="0.048">
+  <properties/>
+  <testcase name="parsesJsonWithTopLevelArray()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.008"/>
+  <testcase name="parsesEmptyJsonWithBracesIfNotSection()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.003"/>
+  <testcase name="parsesEmptyJsonIfSection()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.004"/>
+  <testcase name="parseANestedJsonObject()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.004"/>
+  <testcase name="parsesEmptyJsonIfNotSectionIfVariableNameAbsent()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.003"/>
+  <testcase name="parsesNullJsonIfSection()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.001"/>
+  <testcase name="parsesNullJsonIfNotSection()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.001"/>
+  <testcase name="parsesEmptyJsonIfNotSection()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.002"/>
+  <testcase name="parsesASimpleJsonObject()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.003"/>
+  <testcase name="parsesEmptyJsonWithBracesIfSection()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.004"/>
+  <testcase name="parsesEmptyJsonIfSectionIfVariableNameNull()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.003"/>
+  <testcase name="parsesAJsonObjectContainingArray()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseJsonHelperTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

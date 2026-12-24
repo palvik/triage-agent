@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.recording.ResponseDefinitionBodyMatcherTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:35.082Z" hostname="localhost" time="0.003">
+  <properties/>
+  <testcase name="textBodyMatchingWithThreshold()" classname="com.github.tomakehurst.wiremock.recording.ResponseDefinitionBodyMatcherTest" time="0.001"/>
+  <testcase name="binaryBodyMatchingWithThreshold()" classname="com.github.tomakehurst.wiremock.recording.ResponseDefinitionBodyMatcherTest" time="0.0"/>
+  <testcase name="noThresholds()" classname="com.github.tomakehurst.wiremock.recording.ResponseDefinitionBodyMatcherTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

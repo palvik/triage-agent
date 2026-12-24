@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:07.227Z" hostname="localhost" time="0.897">
+  <properties/>
+  <testcase name="settingGlobalRandomDistributionDelayCausesADelay()" classname="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" time="0.092"/>
+  <testcase name="fetchSettings()" classname="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" time="0.007"/>
+  <testcase name="settingGlobalFixedResponseDelay()" classname="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" time="0.6"/>
+  <testcase name="canCombineFixedAndRandomDelays()" classname="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" time="0.155"/>
+  <testcase name="setAndRetrieveProxyPassThroughSettings()" classname="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" time="0.008"/>
+  <testcase name="setAndRetrieveExtendedSettings()" classname="com.github.tomakehurst.wiremock.GlobalSettingsAcceptanceTest" time="0.008"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

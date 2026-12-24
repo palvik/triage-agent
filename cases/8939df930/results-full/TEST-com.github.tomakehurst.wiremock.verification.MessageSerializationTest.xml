@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" tests="30" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:08.411Z" hostname="localhost" time="0.098">
+  <properties/>
+  <testcase name="messageServeEventRoundTrips()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="textEntityDefinitionWithStringDataSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="messageServeEventSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="sentMessageServeEventSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="sentMessageServeEventDeserializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="binaryEntityDefinitionSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="messageStubMappingWithHttpRequestTriggerRoundTrips()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="messageStubMappingDeserializesFromJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="messageStubMappingWithHttpStubTriggerRoundTrips()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.004"/>
+  <testcase name="messageStubMappingSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.006"/>
+  <testcase name="messageStubMappingWithBroadcastActionDeserializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="minimalMessageStubDoesNotContainEmptyElementsWhenSerialized()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="multiValuedHeadersSerialiseAsArrayAndRoundTrip()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.01"/>
+  <testcase name="binaryEntityDefinitionRoundTripsViaMessageStubMapping()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="messageStubMappingWithBroadcastActionSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="requestInitiatedChannelTargetWithChannelTypeSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.005"/>
+  <testcase name="requestInitiatedChannelTargetWithoutChannelTypeDeserializesFromJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="messageStubMappingWithHttpStubTriggerSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="messageStubMappingWithHttpStubTriggerDeserializesFromJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="requestInitiatedChannelTargetWithChannelTypeDeserializesFromJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="messageStubMappingWithTextEntityDefinitionDeserializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.005"/>
+  <testcase name="messageStubMappingWithHttpRequestTriggerSerializesToJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="messageServeEventDeserializesFromJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="messageWithHeadersSerialisesInObjectForm()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="messageStubMappingWithBinaryMatchingAndBinaryResponseSerializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="messageDeserialisesFromLegacyBareString()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="requestInitiatedChannelTargetRoundTrips()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <testcase name="messageStubMappingRoundTrips()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.003"/>
+  <testcase name="messageStubMappingWithBinaryMatchingAndBinaryResponseDeserializesCorrectly()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.001"/>
+  <testcase name="messageStubMappingWithHttpRequestTriggerDeserializesFromJson()" classname="com.github.tomakehurst.wiremock.verification.MessageSerializationTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

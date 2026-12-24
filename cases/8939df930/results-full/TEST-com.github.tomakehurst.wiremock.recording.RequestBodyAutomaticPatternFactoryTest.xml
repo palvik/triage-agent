@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.451Z" hostname="localhost" time="0.009">
+  <properties/>
+  <testcase name="forRequestWithInvalidJsonBodyFallsBackToEqualTo()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithInvalidXmlBodyFallsBackToEqualTo()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithTextBodyIsCaseSensitiveByDefault()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.0"/>
+  <testcase name="forRequestWithMultipartBody()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithInvalidJsonBodyRespectsCaseInsensitiveOption()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithTextBodyRespectsCaseInsensitiveOption()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithJsonBodyRespectsOptions()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithBinaryBody()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.0"/>
+  <testcase name="forRequestWithXmlBody()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <testcase name="forRequestWithJsonBodyIgnoresExtraElementsAndArrayOrderByDefault()" classname="com.github.tomakehurst.wiremock.recording.RequestBodyAutomaticPatternFactoryTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

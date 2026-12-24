@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.406Z" hostname="localhost" time="0.011">
+  <properties/>
+  <testcase name="testBuilderAllType()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" time="0.001"/>
+  <testcase name="testBuilderAnyType()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" time="0.0"/>
+  <testcase name="testBuilderWithNameNoHeadersAndNoBody()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" time="0.001"/>
+  <testcase name="testBuilderWithNameHeadersAndBody()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" time="0.006"/>
+  <testcase name="testBuilderWithoutNameWithHeadersAndBody()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" time="0.001"/>
+  <testcase name="testBuilderDefaultType()" classname="com.github.tomakehurst.wiremock.matching.MultipartValuePatternBuilderTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

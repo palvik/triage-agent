@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" tests="35" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:49.305Z" hostname="localhost" time="0.044">
+  <properties/>
+  <testcase name="openChannelOfTypeBuilderCopy()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="headersCannotBeNull()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="transformersCannotBeNull()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="removeProxyRequestHeadersListIsImmutable()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="deserialisesOpenChannelOfTypeWebsocket()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="entityFormatNotSetWhenContentTypeHeaderIsNotValidMimeType()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.002"/>
+  <testcase name="openChannelOfTypeIsNullAndOmittedFromJsonWhenNotSet()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="parsesCorrectlyWithBodyFileNameForJson()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="serialisesOpenSseChannel()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="correctlyMarshalsToJsonWhenBodyIsAString()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="serialisesOpenWebsocketChannel()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="removeProxyRequestHeadersCannotBeNull()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="copyProducesEqualObject()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="correctlyMarshalsToJsonWhenBodyIsBinary()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="parsesNewStyleBodyWithJsonData()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="bodyMetadataIsOmittedWhenAllDefaults()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="bodyFileNameIsSerializedWhenSetAfterInlineBody()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="absentBodyFieldResultInEmptyBody()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="builderCopiesExistingValues()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.002"/>
+  <testcase name="copyPreservesConfiguredFlag()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="rejectsOpeningChannelOfNonRequestInitiatedType()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.002"/>
+  <testcase name="transformersListIsImmutable()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="correctlyUnmarshalsFromJsonWhenBodyIsJson()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="correctlySerialisesCompressedText()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.002"/>
+  <testcase name="correctlyUnmarshalsFromJsonWhenBodyIsBinary()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="transformerParametersCannotBeNull()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="parsesMaxmimalNewStyleBodyWithStringData()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.004"/>
+  <testcase name="correctlyMarshalsJsonBodyInPublicView()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.002"/>
+  <testcase name="omitsResponseTransformerAttributesFromJsonWhenEmpty()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="deserialisesOpenChannelOfTypeSse()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="serialisesOpenChannelOfTypeInPrivateView()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="templatedBodyWithBinaryHeaderIsPreserved()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="additionalProxyRequestHeadersCannotBeNull()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <testcase name="parsesMinimalNewStyleBody()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.0"/>
+  <testcase name="correctlyUnmarshalsFromJsonWhenBodyIsAString()" classname="com.github.tomakehurst.wiremock.http.ResponseDefinitionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

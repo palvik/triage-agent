@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.recording.SnapshotRecordResultSerialiserTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.490Z" hostname="localhost" time="0.029">
+  <properties/>
+  <testcase name="supportsFullResponseWithErrors()" classname="com.github.tomakehurst.wiremock.recording.SnapshotRecordResultSerialiserTest" time="0.022"/>
+  <testcase name="supportsIdsOnlyResponseWithErrors()" classname="com.github.tomakehurst.wiremock.recording.SnapshotRecordResultSerialiserTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

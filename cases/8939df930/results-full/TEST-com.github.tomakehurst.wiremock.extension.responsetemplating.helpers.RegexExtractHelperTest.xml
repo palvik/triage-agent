@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.RegexExtractHelperTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:48.726Z" hostname="localhost" time="0.017">
+  <properties/>
+  <testcase name="noMatchErrorWhenNoRegexMatch()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.RegexExtractHelperTest" time="0.002"/>
+  <testcase name="canExtractSingleRegexMatch()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.RegexExtractHelperTest" time="0.006"/>
+  <testcase name="canExtractMultipleRegexMatches()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.RegexExtractHelperTest" time="0.005"/>
+  <testcase name="invalidRegExErrorWhenRegexStringIsInvalid()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.RegexExtractHelperTest" time="0.002"/>
+  <system-out><![CDATA[2026-12-24 22:36:48.721 Verbose logging enabled
+2026-12-24 22:36:48.721 Verbose logging enabled
+2026-12-24 22:36:48.736 Verbose logging enabled
+2026-12-24 22:36:48.736 Verbose logging enabled
+]]></system-out>
+  <system-err><![CDATA[2026-12-24 22:36:48.721 [ERROR: Nothing matched ([A-Za-z]+)]
+2026-12-24 22:36:48.736 [ERROR: Invalid regex string (([A-Za-z]+)]
+]]></system-err>
+</testsuite>

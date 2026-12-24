@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.949Z" hostname="localhost" time="0.023">
+  <properties/>
+  <testcase name="appendsValueWhenNoPositionSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" time="0.009"/>
+  <testcase name="prependsValueWhenStartPositionSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" time="0.002"/>
+  <testcase name="insertsValueAtPositionSpecifiedAsInteger()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" time="0.002"/>
+  <testcase name="returnsAnErrorWhenPostionNotValidType()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" time="0.002"/>
+  <testcase name="insertsValueAtPositionSpecifiedAsString()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" time="0.002"/>
+  <testcase name="appendsValueWhenEndPositionSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ArrayAddHelperTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

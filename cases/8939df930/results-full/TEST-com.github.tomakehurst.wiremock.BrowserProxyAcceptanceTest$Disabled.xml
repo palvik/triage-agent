@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest$Disabled" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:58.571Z" hostname="localhost" time="0.171">
+  <properties/>
+  <testcase name="browserProxyIsReportedAsFalseInRequestLogWhenDisabled()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest$Disabled" time="0.168"/>
+  <system-out><![CDATA[executing request to http://whereever/whatever(http://whereever) via http://localhost:59793
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

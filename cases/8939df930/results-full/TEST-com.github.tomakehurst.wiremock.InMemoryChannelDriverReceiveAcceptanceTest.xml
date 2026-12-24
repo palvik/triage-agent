@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.InMemoryChannelDriverReceiveAcceptanceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:00.965Z" hostname="localhost" time="0.233">
+  <properties/>
+  <testcase name="matchedInboundViaDriverReceiveHasStubMappingAttached()" classname="com.github.tomakehurst.wiremock.InMemoryChannelDriverReceiveAcceptanceTest" time="0.128"/>
+  <testcase name="unmatchedInboundViaDriverReceiveIsRecordedAsUnmatched()" classname="com.github.tomakehurst.wiremock.InMemoryChannelDriverReceiveAcceptanceTest" time="0.011"/>
+  <testcase name="inboundMessageViaDriverReceiveTriggersSend()" classname="com.github.tomakehurst.wiremock.InMemoryChannelDriverReceiveAcceptanceTest" time="0.016"/>
+  <testcase name="deletedChannelSinkIsRemovedFromDriver()" classname="com.github.tomakehurst.wiremock.InMemoryChannelDriverReceiveAcceptanceTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

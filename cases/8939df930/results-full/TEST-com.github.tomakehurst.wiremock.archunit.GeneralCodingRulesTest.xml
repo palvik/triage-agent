@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.archunit.GeneralCodingRulesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:41.265Z" hostname="localhost" time="10.752">
+  <properties/>
+  <testcase name="RULE_NO_CLASSES_SHOULD_ACCESS_STANDARD_STREAMS" classname="com.github.tomakehurst.wiremock.archunit.GeneralCodingRulesTest" time="9.884"/>
+  <testcase name="RULE_NO_CLASSES_SHOULD_THROW_GENERIC_EXCEPTIONS" classname="com.github.tomakehurst.wiremock.archunit.GeneralCodingRulesTest" time="0.39"/>
+  <testcase name="RULE_NO_CLASSES_SHOULD_USE_JAVA_UTIL_LOGGING" classname="com.github.tomakehurst.wiremock.archunit.GeneralCodingRulesTest" time="0.043"/>
+  <testcase name="RULE_NO_CLASSES_SHOULD_USE_JODATIME" classname="com.github.tomakehurst.wiremock.archunit.GeneralCodingRulesTest" time="0.429"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

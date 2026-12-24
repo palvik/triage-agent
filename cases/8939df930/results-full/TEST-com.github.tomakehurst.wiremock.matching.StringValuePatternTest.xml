@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.StringValuePatternTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:34.119Z" hostname="localhost" time="0.051">
+  <properties/>
+  <testcase name="allSubclassesHaveWorkingToString()" classname="com.github.tomakehurst.wiremock.matching.StringValuePatternTest" time="0.051"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

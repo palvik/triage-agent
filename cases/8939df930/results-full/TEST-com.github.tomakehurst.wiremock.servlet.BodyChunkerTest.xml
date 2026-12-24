@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.servlet.BodyChunkerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:55.700Z" hostname="localhost" time="0.009">
+  <properties/>
+  <testcase name="returnsBodyAsSingleChunkWhenChunkSizeIsOne()" classname="com.github.tomakehurst.wiremock.servlet.BodyChunkerTest" time="0.003"/>
+  <testcase name="defaultsChunkSizeToOneIfNumberOfChunksLessThanOne()" classname="com.github.tomakehurst.wiremock.servlet.BodyChunkerTest" time="0.001"/>
+  <testcase name="addsExcessBytesToLastChunk()" classname="com.github.tomakehurst.wiremock.servlet.BodyChunkerTest" time="0.0"/>
+  <testcase name="defaultsChunkSizeToOneIfNumberOfChunksGreaterThenBodyLength()" classname="com.github.tomakehurst.wiremock.servlet.BodyChunkerTest" time="0.003"/>
+  <testcase name="returnsEvenlyChunkedBody()" classname="com.github.tomakehurst.wiremock.servlet.BodyChunkerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[2026-12-24 22:36:55.701 Number of chunks set to value less than 1: -1
+2026-12-24 22:36:55.709 Number of chunks set to value greater then body length. Number of chunks: 5. Body length: 4. Overriding number of chunks to body length.
+]]></system-err>
+</testsuite>

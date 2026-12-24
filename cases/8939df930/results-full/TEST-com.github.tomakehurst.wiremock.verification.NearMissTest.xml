@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.NearMissTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:37.465Z" hostname="localhost" time="0.034">
+  <properties/>
+  <testcase name="correctlySerialisesToJsonWithRequestPattern()" classname="com.github.tomakehurst.wiremock.verification.NearMissTest" time="0.013"/>
+  <testcase name="correctlyDeserialisesFromJsonWithStubMapping()" classname="com.github.tomakehurst.wiremock.verification.NearMissTest" time="0.015"/>
+  <testcase name="correctlyDeserialisesFromJsonWithRequestPattern()" classname="com.github.tomakehurst.wiremock.verification.NearMissTest" time="0.001"/>
+  <testcase name="correctlySerialisesToJsonWithStubMapping()" classname="com.github.tomakehurst.wiremock.verification.NearMissTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

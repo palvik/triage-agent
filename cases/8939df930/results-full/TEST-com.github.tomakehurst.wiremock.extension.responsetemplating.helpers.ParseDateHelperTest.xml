@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseDateHelperTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:27.466Z" hostname="localhost" time="0.23">
+  <properties/>
+  <testcase name="parsesAnISO8601DateWhenNoFormatSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseDateHelperTest" time="0.224"/>
+  <testcase name="parsesDateWithSuppliedFormat()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseDateHelperTest" time="0.001"/>
+  <testcase name="parsesAnRFC1123DateWhenNoFormatSpecified()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseDateHelperTest" time="0.001"/>
+  <testcase name="parsesDateTimeWithEpochFormat()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseDateHelperTest" time="0.001"/>
+  <testcase name="parsesLocalDateTimeWithSuppliedFormat()" classname="com.github.tomakehurst.wiremock.extension.responsetemplating.helpers.ParseDateHelperTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

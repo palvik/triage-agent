@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.InMemoryRequestJournalTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:37.418Z" hostname="localhost" time="0.043">
+  <properties/>
+  <testcase name="matchesRequestWithCustomMatcherDefinition()" classname="com.github.tomakehurst.wiremock.verification.InMemoryRequestJournalTest" time="0.018"/>
+  <testcase name="resettingTheJournalClearsAllEntries()" classname="com.github.tomakehurst.wiremock.verification.InMemoryRequestJournalTest" time="0.011"/>
+  <testcase name="discardsOldRequestsWhenJournalSizeIsLimited()" classname="com.github.tomakehurst.wiremock.verification.InMemoryRequestJournalTest" time="0.007"/>
+  <testcase name="returnsAllLoggedRequestsWhenNoJournalSizeLimit()" classname="com.github.tomakehurst.wiremock.verification.InMemoryRequestJournalTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:28.814Z" hostname="localhost" time="0.286">
+  <properties/>
+  <testcase name="setsASingleScenarioStateByName()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.029"/>
+  <testcase name="settingScenarioNameToNullCausesException()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.004"/>
+  <testcase name="throwsClientErrorWhenAttemptingToResetNonExistentScenario()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.007"/>
+  <testcase name="scenarioIsRemovedWhenLastMappingReferringToItIsRemoved()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.039"/>
+  <testcase name="mappingInScenarioIndependentOfCurrentState()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.019"/>
+  <testcase name="resetAllScenariosState()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.017"/>
+  <testcase name="returnsEmptyMapOnGetAllScenariosWhenThereAreNone()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.006"/>
+  <testcase name="scenarioBuilderMethodsDoNotNeedToBeContiguous()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.004"/>
+  <testcase name="createMappingsInScenarioAndChangeResponseWithStateChange()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.02"/>
+  <testcase name="throwsClientErrorWhenAttemptingToSetToNonExistentState()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.015"/>
+  <testcase name="canGetAllScenarios()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.017"/>
+  <testcase name="resetsASingleScenarioByName()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.019"/>
+  <testcase name="scenarioIsRemovedWhenLastMappingReferringToHasItsScenarioNameChanged()" classname="com.github.tomakehurst.wiremock.ScenarioAcceptanceTest" time="0.033"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

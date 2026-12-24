@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.UrlsTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:24.801Z" hostname="localhost" time="0.011">
+  <properties/>
+  <testcase name="supportsMultiValuedParameters()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.002"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlMatchingWithQuery()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlEqualToWithQueryString()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="doesNotAttemptToDoubleDecodeSplitQueryString()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlPathEqualTo()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.001"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlPathMatching()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="splitQueryFromUrlReturnsEmptyWhenNoQuery()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="splitQueryFromUrlReturnsEmptyWhenTrailingSlashAndNoQuery()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="splitsQueryFromUrlWithTrailingSlash()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.001"/>
+  <testcase name="copesWithEqualsInParamValues()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.001"/>
+  <testcase name="splitQueryFromUrlHandlesUrlThatEndsWithQuestionMark()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="urlPatternToPathPartsHandlesAnyUrl()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.001"/>
+  <testcase name="splitsQueryFromUrl()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlMatching()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.001"/>
+  <testcase name="returnsEmptyStringsAsValuesWhenOnlyKeysArePresent()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlPathTemplate()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.001"/>
+  <testcase name="urlPatternToPathPartsHandlesUrlEqualTo()" classname="com.github.tomakehurst.wiremock.common.UrlsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

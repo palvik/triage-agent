@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.885Z" hostname="localhost" time="0.291">
+  <properties/>
+  <testcase name="refusesToRemoveAllWhenMultiMappingFilesArePresent()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.034"/>
+  <testcase name="ignoresUuidFieldOnSingleStubJsonFiles()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.015"/>
+  <testcase name="refusesToRemoveStubMappingContainedInMultiFile()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.022"/>
+  <testcase name="loadsMappingsViaClasspathFileSource()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.02"/>
+  <testcase name="stubMappingFilesAreWrittenWithInsertionIndex()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.034"/>
+  <testcase name="removesStubMappingOriginallyLoadedFromSingleMappingFile()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.03"/>
+  <testcase name="savesStubMappingOriginallyLoadedFromSingleMappingFile()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.028"/>
+  <testcase name="refusesToSaveStubMappingOriginallyLoadedFromMultiMappingFile()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.023"/>
+  <testcase name="stubMappingFilesWithOwnFileTemplateFormat()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.031"/>
+  <testcase name="canSetAllStubFilesInSource()" classname="com.github.tomakehurst.wiremock.standalone.JsonFileMappingsSourceTest" time="0.048"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -12,14 +12,18 @@ Usage (PowerShell, from C:\\dev\\my\\naya-final-project\\triage-agent):
     python tools\\make_product_case.py ca32b117f
     python tools\\make_product_case.py 8939df930 fec249424
     python tools\\make_product_case.py --category TEST 268453e46
+    python tools\\make_product_case.py --full 8939df930
 Options:
     --category  PRODUCT | TEST              (default PRODUCT)
     --repo   path to the wiremock clone     (default ..\\wiremock)
     --cases  where to put the cases         (default cases)
     --no-run prepare the worktree only, do not run Gradle
+    --full   run the whole suite of the case's module(s) too (about 2 minutes) and save it in
+             results-full/. A case that is already built keeps its results/, only the full run is added.
 
 Each case gets its own git worktree (the main clone is never touched) and a
 folder cases/<sha>/ with: change.diff, metadata.json, results/*.xml, gradle.log
+(with --full also results-full/*.xml and gradle-full.log)
 """
 import argparse
 import json
@@ -87,6 +91,71 @@ def parse_results(xml_dir):
     return totals, failures
 
 
+def run_gradle(wt, args, log_path):
+    """Run the worktree's Gradle wrapper with `args`; the output goes to `log_path`. Failing tests are expected."""
+    gradlew = str(wt / ("gradlew.bat" if IS_WIN else "gradlew"))
+    with open(log_path, "w", encoding="utf-8", errors="replace") as log:
+        subprocess.run([gradlew, *args], cwd=wt, stdout=log, stderr=subprocess.STDOUT, shell=IS_WIN)
+
+
+def module_reports(wt, module):
+    """JUnit reports that Gradle left in the worktree for one module ('' = root project)."""
+    return sorted((wt / (module or ".") / "build" / "test-results" / "test").glob("TEST-*.xml"))
+
+
+def copy_reports(reports, dest):
+    """Copy JUnit reports into a case folder without the machine name."""
+    dest.mkdir(exist_ok=True)
+    for report in reports:
+        shutil.copy2(report, dest / report.name)
+        hide_hostname(dest / report.name)
+
+
+def add_full_run(cases_dir, short):
+    """Run the whole suite on the worktree of a built case: results-full/ and the "full_run" part of metadata.json.
+
+    `extra_failures` = failed tests that results/ does not have: the same cause seen by other tests, or flaky ones.
+    """
+    case = Path(cases_dir).resolve() / short
+    wt = Path(cases_dir).resolve() / "_worktrees" / short
+    if not wt.is_dir():
+        sys.exit(f"[{short}] no worktree {wt}: move the case folder away and build the case again")
+    meta_path = case / "metadata.json"
+    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    modules = list(meta["tests_run"])
+
+    # Reports of an earlier run must not pass for new ones when the build breaks before the tests.
+    for mod in modules:
+        for old in module_reports(wt, mod):
+            old.unlink()
+    args = ["--continue", "-x", "jacocoTestReport"]
+    for mod in modules:
+        args += [gradle_project(mod) + "test", "--rerun"]
+    print(f"[{short}] running the whole suite: {' '.join(args)}")
+    run_gradle(wt, args, case / "gradle-full.log")
+
+    reports = []
+    for mod in modules:
+        found = module_reports(wt, mod)
+        if not found:
+            sys.exit(f"[{short}] no reports for {gradle_project(mod)}test, see {case / 'gradle-full.log'}")
+        reports += found
+    res = case / "results-full"
+    if res.is_dir():
+        for old in res.glob("TEST-*.xml"):
+            old.unlink()
+    copy_reports(reports, res)
+
+    totals, failures = parse_results(res)
+    known = {(f["class"], f["test"]) for f in meta.get("failures", [])}
+    extra = [f"{f['class']}#{f['test']}" for f in failures if (f["class"], f["test"]) not in known]
+    meta["full_run"] = {"totals": totals, "failures": failures, "extra_failures": extra}
+    meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"[{short}] {totals} -> {len(failures)} failing tests, {len(extra)} not in results/")
+    for test in extra:
+        print(f"        extra: {test}")
+
+
 def make_case(repo, cases_dir, sha, run, category="PRODUCT"):
     """Build cases/<sha>/ from one commit: prepare the worktree, run the commit's test classes, save.
 
@@ -139,22 +208,16 @@ def make_case(repo, cases_dir, sha, run, category="PRODUCT"):
     if category == "TEST":
         meta["outdated_test_files"] = test_files
     if run:
-        gradlew = str(wt / ("gradlew.bat" if IS_WIN else "gradlew"))
-        cmd = [gradlew, "--continue", "-x", "jacocoTestReport"]
+        args = ["--continue", "-x", "jacocoTestReport"]
         for mod, classes in by_module.items():
-            cmd.append(gradle_project(mod) + "test")
+            args.append(gradle_project(mod) + "test")
             for c in classes:
-                cmd += ["--tests", c]
-        print(f"[{short}] running: {' '.join(cmd[1:])}")
-        with open(case / "gradle.log", "w", encoding="utf-8", errors="replace") as log:
-            subprocess.run(cmd, cwd=wt, stdout=log, stderr=subprocess.STDOUT, shell=IS_WIN)
+                args += ["--tests", c]
+        print(f"[{short}] running: {' '.join(args)}")
+        run_gradle(wt, args, case / "gradle.log")
         res = case / "results"
-        res.mkdir(exist_ok=True)
         for mod in by_module:
-            src = wt / (mod or ".") / "build" / "test-results" / "test"
-            for x in src.glob("TEST-*.xml"):
-                shutil.copy2(x, res / x.name)
-                hide_hostname(res / x.name)
+            copy_reports(module_reports(wt, mod), res)
         totals, failures = parse_results(res)
         meta.update({"totals": totals, "failures": failures, "usable": bool(failures)})
         status = f"{len(failures)} failing tests" if failures else "NO failures -> not usable"
@@ -170,10 +233,20 @@ def main():
     ap.add_argument("--repo", default=str(Path(__file__).resolve().parents[2] / "wiremock"))
     ap.add_argument("--cases", default="cases")
     ap.add_argument("--category", choices=("PRODUCT", "TEST"), default="PRODUCT")
-    ap.add_argument("--no-run", action="store_true")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--no-run", action="store_true")
+    mode.add_argument("--full", action="store_true", help="also run the whole suite into results-full/")
     a = ap.parse_args()
     for sha in a.commits:
-        make_case(a.repo, a.cases, sha, run=not a.no_run, category=a.category)
+        if not a.full:
+            make_case(a.repo, a.cases, sha, run=not a.no_run, category=a.category)
+            continue
+        short = git(a.repo, "rev-parse", sha).strip()[:9]
+        meta_path = Path(a.cases) / short / "metadata.json"
+        if not meta_path.exists():
+            make_case(a.repo, a.cases, sha, run=True, category=a.category)
+        if meta_path.exists():  # make_case skips a commit without main and test changes
+            add_full_run(a.cases, short)
 
 
 if __name__ == "__main__":

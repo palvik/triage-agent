@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:28.329Z" hostname="localhost" time="0.395">
+  <properties/>
+  <testcase name="canReadPathSegmentsByIndexWhenStubUsesPathTemplate()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.011"/>
+  <testcase name="supportsDisablingTemplatingOfBodyFilesPerStub()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.031"/>
+  <testcase name="supportsSelectionResponseBodyTemplateViaTemplate()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.021"/>
+  <testcase name="supportsJsonBodiesWithTemplating()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.034"/>
+  <testcase name="copesWithBase64BodiesWithoutTemplateElements()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.012"/>
+  <testcase name="bodyAsBase64IsAvailableOnTheRequestModel()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.011"/>
+  <testcase name="canLookupSquareBracketedQueryParameters()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.026"/>
+  <testcase name="exceptionThrownWhileRenderingIsReportedViaSubEvent()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.041"/>
+  <testcase name="canLoopOverPathSegmentsWhenUsingPathTemplate()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.012"/>
+  <testcase name="uncheckedExceptionThrownWhileRenderingIsSurfacedAndReportedViaSubEvent()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.019"/>
+  <testcase name="jsonBodyTemplatesCanSpecifyRequestAttributes()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.017"/>
+  <testcase name="appliesResponseTemplate()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.012"/>
+  <testcase name="appliesToResponseBodyFromFile()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.017"/>
+  <testcase name="cacheIsClearedWhenStubEdited()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.017"/>
+  <testcase name="templatedContentEncodingAndContentTypeHeadersResolveAsExpected()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.027"/>
+  <testcase name="canReadNumericPathVariableValuesWhenUsingPathTemplate()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.012"/>
+  <testcase name="canReadPathParametersFromModelWhenStubUsesPathTemplate()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$Global" time="0.012"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

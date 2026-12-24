@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MessageActionTransformerAcceptanceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:01.548Z" hostname="localhost" time="1.032">
+  <properties/>
+  <testcase name="transformerHasAccessToIncomingMessageContext()" classname="com.github.tomakehurst.wiremock.MessageActionTransformerAcceptanceTest" time="0.354"/>
+  <testcase name="multipleTransformersAreAppliedInOrder()" classname="com.github.tomakehurst.wiremock.MessageActionTransformerAcceptanceTest" time="0.162"/>
+  <testcase name="globalTransformerModifiesMessageAction()" classname="com.github.tomakehurst.wiremock.MessageActionTransformerAcceptanceTest" time="0.17"/>
+  <testcase name="nonGlobalTransformerIsNotApplied()" classname="com.github.tomakehurst.wiremock.MessageActionTransformerAcceptanceTest" time="0.17"/>
+  <testcase name="nonGlobalTransformerIsAppliedWhenSpecifiedOnAction()" classname="com.github.tomakehurst.wiremock.MessageActionTransformerAcceptanceTest" time="0.175"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

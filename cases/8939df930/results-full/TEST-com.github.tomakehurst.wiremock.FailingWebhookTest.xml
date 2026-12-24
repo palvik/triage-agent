@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.FailingWebhookTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:04.558Z" hostname="localhost" time="2.668">
+  <properties/>
+  <testcase name="genericExceptionWhileMakingWebhookRequestAddsSubEvent()" classname="com.github.tomakehurst.wiremock.FailingWebhookTest" time="1.346"/>
+  <testcase name="failWhenCreatingWebhookRequestAddsSubEvent()" classname="com.github.tomakehurst.wiremock.FailingWebhookTest" time="1.313"/>
+  <system-out><![CDATA[2026-12-24 22:36:04.561 Verbose logging enabled
+2026-12-24 22:36:04.602 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:04.705 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:04.726 Request received:
+127.0.0.1 - POST /error
+
+Host: [localhost:59966]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [d431ed8e-f83b-4dec-9954-1217323f5b63]
+
+All error notifications:
+Failed to fire webhook POST http://localhost:59970/callback-errors
+2026-12-24 22:36:05.911 Verbose logging enabled
+2026-12-24 22:36:05.951 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:06.068 Using HTTP server impl: Jetty12HttpServer
+2026-12-24 22:36:06.094 Request received:
+127.0.0.1 - POST /something-async
+
+Host: [localhost:60051]
+Content-Length: [0]
+Connection: [keep-alive]
+User-Agent: [WireMock Test Client]
+
+
+
+Matched response definition:
+{
+  "status" : 200
+}
+
+Response:
+HTTP/1.1 200
+Matched-Stub-Id: [f518065e-280a-4194-8d3b-c6d98bd61eae]
+
+All error notifications:
+Exception thrown while configuring webhook
+]]></system-out>
+  <system-err><![CDATA[2026-12-24 22:36:04.879 Failed to fire webhook POST http://localhost:59970/callback-errors
+java.io.IOException: Connection refused
+	at com.github.tomakehurst.wiremock.FailingWebhookTest$FakeHttpClientFactory$1.execute(FailingWebhookTest.java:184)
+	at com.github.tomakehurst.wiremock.http.client.LazyHttpClient.execute(LazyHttpClient.java:34)
+	at org.wiremock.webhooks.Webhooks.lambda$triggerWebhook$0(Webhooks.java:104)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-24 22:36:06.094 Exception thrown while configuring webhook
+java.lang.RuntimeException: oh no
+	at com.github.tomakehurst.wiremock.testsupport.ThrowingWebhookTransformer.transform(ThrowingWebhookTransformer.java:26)
+	at org.wiremock.webhooks.Webhooks.triggerWebhook(Webhooks.java:87)
+	at org.wiremock.webhooks.Webhooks.doAction(Webhooks.java:75)
+	at com.github.tomakehurst.wiremock.http.StubRequestHandler.triggerPostServeActions(StubRequestHandler.java:128)
+	at com.github.tomakehurst.wiremock.http.StubRequestHandler.afterResponseSent(StubRequestHandler.java:113)
+	at com.github.tomakehurst.wiremock.http.AbstractRequestHandler.handle(AbstractRequestHandler.java:104)
+	at com.github.tomakehurst.wiremock.jetty.WireMockHandlerDispatchingServlet.service(WireMockHandlerDispatchingServlet.java:172)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.eclipse.jetty.ee11.servlet.ServletHolder.handle(ServletHolder.java:754)
+	at org.eclipse.jetty.ee11.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1688)
+	at org.eclipse.jetty.ee11.servlet.ServletHandler$MappedServlet.handle(ServletHandler.java:1602)
+	at org.eclipse.jetty.ee11.servlet.ServletChannel.dispatch(ServletChannel.java:871)
+	at org.eclipse.jetty.ee11.servlet.ServletChannel.handle(ServletChannel.java:449)
+	at org.eclipse.jetty.ee11.servlet.ServletHandler.handle(ServletHandler.java:469)
+	at org.eclipse.jetty.server.handler.ContextHandler.handle(ContextHandler.java:1253)
+	at org.eclipse.jetty.server.handler.gzip.GzipHandler.handle(GzipHandler.java:621)
+	at org.eclipse.jetty.server.Handler$Sequence.handle(Handler.java:859)
+	at org.eclipse.jetty.server.Server.handle(Server.java:197)
+	at org.eclipse.jetty.server.internal.HttpChannelState$HandlerInvoker.run(HttpChannelState.java:804)
+	at org.eclipse.jetty.server.internal.HttpConnection.onFillable(HttpConnection.java:420)
+	at org.eclipse.jetty.server.internal.HttpConnection$FillableCallback.succeeded(HttpConnection.java:1789)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105)
+	at org.eclipse.jetty.io.SelectableChannelEndPoint$1.run(SelectableChannelEndPoint.java:54)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:1009)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1240)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1194)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+]]></system-err>
+</testsuite>

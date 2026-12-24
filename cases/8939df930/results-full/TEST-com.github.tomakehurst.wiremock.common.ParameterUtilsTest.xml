@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:00.114Z" hostname="localhost" time="0.119">
+  <properties/>
+  <testcase name="ensuresCollectionImmutabilityWhenMutableArrayList()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.002"/>
+  <testcase name="ensuresCollectionImmutabilityWhenAlreadyGoogleImmutableSet()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.014"/>
+  <testcase name="ensuresMapImmutabilityWhenAlreadyJvmImmutable()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.003"/>
+  <testcase name="ensuresMapImmutabilityWhenAlreadyGoogleImmutable()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.002"/>
+  <testcase name="ensuresCollectionImmutabilityWhenAlreadyGoogleImmutableSortedSet()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.042"/>
+  <testcase name="ensuresCollectionImmutabilityWhenAlreadyJvmImmutableList()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.001"/>
+  <testcase name="ensuresMapImmutabilityWhenAlreadyMetadata()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.002"/>
+  <testcase name="ensuresCollectionImmutabilityWhenAlreadyGoogleImmutableMultiset()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.036"/>
+  <testcase name="ensuresCollectionImmutabilityWhenMutableHashSet()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.002"/>
+  <testcase name="ensuresCollectionImmutabilityWhenAlreadyGoogleImmutableList()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.001"/>
+  <testcase name="ensuresCollectionImmutabilityWhenAlreadyJvmImmutableSet()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.001"/>
+  <testcase name="ensuresMapImmutabilityWhenNotImmutable()" classname="com.github.tomakehurst.wiremock.common.ParameterUtilsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

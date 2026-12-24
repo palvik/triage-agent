@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" tests="20" skipped="20" failures="0" errors="0" timestamp="2026-12-24T11:36:28.127Z" hostname="localhost" time="0.001">
+  <properties/>
+  <testcase name="usesCorrectProxyRequestTimeout()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="doesNotPassThroughCorsResponseHeadersWhenStubCorsEnabled()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="removesAcceptEncodingIfNoneSupported()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="maintainsAcceptEncodingIfNoSupportedEncodingsSpecified()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="proxyUrlPrefixToRemove()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="passesThroughCorsResponseHeadersWhenStubCorsDisabled()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="acceptsAnyCertificateForStandardProxying()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="removeProxyRequestHeadersMixedCase()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="removeProxyRequestHeaders()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="rejectsSelfSignedCertificateForForwardProxyingByDefault()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="doesNotAddEntityIfEmptyBodyForwardProxy()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="doesNotAddEntityIfEmptyBodyReverseProxy()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="addsEmptyEntityIfEmptyBodyForwardProxyGET()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="addsEmptyEntityIfEmptyBodyForwardProxyPOST()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="additionalProxyRequestHeaders()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="addsEntityIfNotEmptyBodyForwardProxy()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="acceptsSelfSignedCertificateForForwardProxyingIfTrustAllProxyTargets()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="addsEntityIfNotEmptyBodyReverseProxy()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="limitsAcceptEncodingToSupportedEncodings()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="removeProxyRequestHeadersCaseInsensitive()" classname="com.github.tomakehurst.wiremock.http.ProxyResponseRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

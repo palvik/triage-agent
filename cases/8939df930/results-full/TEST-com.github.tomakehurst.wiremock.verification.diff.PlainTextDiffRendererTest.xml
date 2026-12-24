@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" tests="38" skipped="2" failures="0" errors="0" timestamp="2026-12-24T11:37:00.674Z" hostname="localhost" time="0.207">
+  <properties/>
+  <testcase name="suggestsUrlsMustStartWithSlashForRegexThatCannotMatchLeadingSlash()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="rendersWithDifferingFormParameters()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.013"/>
+  <testcase name="showsErrorInDiffWhenBodyIsEmptyAndPathExpressionResult()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.008"/>
+  <testcase name="handlesUrlsWithQueryStringAndNoPath()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.006"/>
+  <testcase name="showsErrorInDiffWhenExactMatchForMultipleValuesInQueryParamNotSatisfiedInStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.004"/>
+  <testcase name="showsErrorInDiffWhenWeightedSelfDescribingNamedCustomMatcherNotSatisfiedInMixedStubDoesNotShowCustomDiff()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.005"/>
+  <testcase name="rendersWithDifferingCookies()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="showsErrorInDiffWhenIncludesMatchForMultipleValuesInQueryParamNotSatisfiedInStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.005"/>
+  <testcase name="showsIsNoneOfMissingMethodMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.003"/>
+  <testcase name="showsErrorInDiffWhenInlineCustomMatcherNotSatisfiedInMixedStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.006"/>
+  <testcase name="showsErrorInDiffWhenMultipartExpectedButNotSent()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.005"/>
+  <testcase name="showsErrorInDiffWhenExactMatchForMultipleValuesInHeaderNotSatisfiedInStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.004"/>
+  <testcase name="showsMissingUrlMessageMethodIsOneOfVersion1()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="showsMissingUrlMessageMethodIsOneOfVersion2()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="wrapsLargeXmlBodiesAppropriatelyJre8()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="wrapsLargeXmlBodiesAppropriatelyJre11()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="showsIsOneOfMissingMethodMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.003"/>
+  <testcase name="showsErrorInDiffWhenBodyIsNotJsonAndPathExpressionResult()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.007"/>
+  <testcase name="showsErrorInDiffWhenIncludesMatchForMultipleValuesInHeaderNotSatisfiedInStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.003"/>
+  <testcase name="showsMissingHeaderMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="showsJsonPathMismatch()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.005"/>
+  <testcase name="doesNotIncorrectlyShowUrlPathParametersNonMatchMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.006"/>
+  <testcase name="showsErrorInDiffWhenNamedCustomMatcherNotSatisfiedInMixedStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.003"/>
+  <testcase name="doesNotSuggestUrlsMustStartWithSlashForRegexThatCanMatchLeadingSlash()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.001"/>
+  <testcase name="showsMissingUrlMessageMethodIsNoneOfVersion1()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.003"/>
+  <testcase name="showsMissingUrlMessageMethodIsNoneOfVersion2()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="showsUrlRegexUnescapedMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.005"/>
+  <testcase name="showsErrorInDiffWhenBodyDoesNotMatchJsonSchema()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.01"/>
+  <testcase name="wrapsLargeXmlBodiesAppropriatelyJre11Windows()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.023"/>
+  <testcase name="showsUrlPathParametersNonMatchMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.004"/>
+  <testcase name="rendersWithDifferingUrlHeaderAndJsonBody()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.008"/>
+  <testcase name="showsErrorInDiffWhenSelfDescribingNamedCustomMatcherNotSatisfiedInMixedStub()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="rendersWithDifferingQueryParameters()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.003"/>
+  <testcase name="showsMultipartDifference()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.008"/>
+  <testcase name="showsUrlTemplateNonMatchMessage()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.004"/>
+  <testcase name="showsAppropriateErrorInDiffWhenCustomMatcherIsUsedExclusively()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.002"/>
+  <testcase name="wrapsLargeJsonBodiesAppropriately()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.005"/>
+  <testcase name="showsXPathWithSubMatchMismatch()" classname="com.github.tomakehurst.wiremock.verification.diff.PlainTextDiffRendererTest" time="0.007"/>
+  <system-out><![CDATA[
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Query params diff                                          |
+                                                           |
+PUT                                                        | PUT
+[path] /thing                                              | /thing
+                                                           |
+Form: one = 1                                              | one: 2                                              <<<<< Form data does not match
+Form: two [contains] two things                            | two: wrong things                                   <<<<< Form data does not match
+Form: three [matches] [a-z]{5}                             | three: abcde
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+GET                                                        | GET
+[regex] /?q=correct                                        | /q=wrong                                            <<<<< URL does not match. When using a regex, "?" should be "\?"
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Standard and weighted custom matched stub                  |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+Expected x                                                 | Found y                                             <<<<< Not matched due to x != y
+Expected a                                                 | Found b                                             <<<<< Not matched due to a != b
+Expected c                                                 | Found d                                             <<<<< Not matched due to c != d
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Cookie diff                                                |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+Cookie: Cookie_1 [contains] one value                      | zero value                                          <<<<< Cookie does not match
+Cookie: Second_Cookie [matches] cookie two value [0-9]*    | cookie two value 123
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+noneOf: [GET, PUT]                                         | GET                                                 <<<<< HTTP method does not match
+/url                                                       | /url
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Standard and custom matched stub                           |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+[custom matcher]                                           |                                                     <<<<< custom matcher does not match
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Multipart request body stub                                |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+[Multipart request body]                                   |                                                     <<<<< [Multipart request body] is not present
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+oneOf: [GET, PUT]                                          | GET
+/url                                                       | /wrong-url                                          <<<<< URL does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+oneOf: [POST, PUT]                                         | GET                                                 <<<<< HTTP method does not match
+/url                                                       | /wrong-url                                          <<<<< URL does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+oneOf: [GET, PUT]                                          | POST                                                <<<<< HTTP method does not match
+/url                                                       | /url
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Missing header stub                                        |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+X-My-Header: correct value                                 |                                                     <<<<< Header is not present
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+$..seven                                                   | {                                                   <<<<< Body does not match
+                                                           |   "one" : {
+                                                           |     "two" : {
+                                                           |       "three" : {
+                                                           |         "four" : {
+                                                           |           "five" : {
+                                                           |             "six" : "match this"
+                                                           |           }
+                                                           |         }
+                                                           |       }
+                                                           |     }
+                                                           |   }
+                                                           | }
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Standard and custom matched stub                           |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+[custom matcher: my-custom-matcher]                        |                                                     <<<<< custom matcher does not match
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+noneOf: [GET, PUT]                                         | POST
+/url                                                       | /wrong-url                                          <<<<< URL does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+noneOf: [POST, PUT]                                        | PUT                                                 <<<<< HTTP method does not match
+/url                                                       | /wrong-url                                          <<<<< URL does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+GET                                                        | GET
+[regex] thing?query=value                                  | /thing                                              <<<<< URL does not match. When using a regex, "?" should be "\?". URLs must start with a /
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+The post stub with a really long name that ought to wrap   |
+and let us see exactly how that looks when it is done      |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+[equalToXml]                                               | <deep-things>                                       <<<<< Body does not match
+<deep-things>                                              |   <thing id="1">
+  <thing id="1">                                           | <thing id="2">
+    <thing id="2">                                         |       <thing id="3">
+      <thing                                               |         <thing id="4">
+id="3">                                                    | <thing id="5">
+        <thing id="4">                                     | <thing id="6">
+          <thing id="5">                                   |               Super long bit of text that
+<thing id="6">                                             | should push it way over the length limit!
+              Super wrong bit of text                      | </thing>
+that should push it way over the length limit!             |           </thing>
+</thing>                                                   |         </thing>
+          </thing>                                         |       </thing>
+        </thing>                                           |     </thing>
+      </thing>                                             |   </thing>
+    </thing>                                               | </deep-things>
+  </thing>                                                 |
+</deep-things>                                             |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+expected:
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+The post stub with a really long name that ought to wrap   |
+and let us see exactly how that looks when it is done      |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+[equalToXml]                                               | <deep-things>                                       <<<<< Body does not match
+<deep-things>                                              |   <thing id="1">
+  <thing id="1">                                           | <thing id="2">
+    <thing id="2">                                         |       <thing id="3">
+      <thing                                               |         <thing id="4">
+id="3">                                                    | <thing id="5">
+        <thing id="4">                                     | <thing id="6">
+          <thing id="5">                                   |               Super long bit of text that
+<thing id="6">                                             | should push it way over the length limit!
+              Super wrong bit of text                      | </thing>
+that should push it way over the length limit!             |           </thing>
+</thing>                                                   |         </thing>
+          </thing>                                         |       </thing>
+        </thing>                                           |     </thing>
+      </thing>                                             |   </thing>
+    </thing>                                               | </deep-things>
+  </thing>                                                 |
+</deep-things>                                             |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+output:
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+The post stub with a really long name that ought to wrap   |
+and let us see exactly how that looks when it is done      |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+[equalToXml]                                               | <deep-things>                                       <<<<< Body does not match
+<deep-things>                                              |   <thing id="1">
+  <thing id="1">                                           | <thing id="2">
+    <thing id="2">                                         |       <thing id="3">
+      <thing                                               |         <thing id="4">
+id="3">                                                    | <thing id="5">
+        <thing id="4">                                     | <thing id="6">
+          <thing id="5">                                   |               Super long bit of text that
+<thing id="6">                                             | should push it way over the length limit!
+              Super wrong bit of text                      | </thing>
+that should push it way over the length limit!             |           </thing>
+</thing>                                                   |         </thing>
+          </thing>                                         |       </thing>
+        </thing>                                           |     </thing>
+      </thing>                                             |   </thing>
+    </thing>                                               | </deep-things>
+  </thing>                                                 |
+</deep-things>                                             |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+GET                                                        | GET
+[path template] /contacts/{contactId}                      | /contacts/345
+                                                           |
+Path parameter: contactId = 123                            | 345                                                 <<<<< Path parameter does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+The post stub with a really long name that ought to wrap   |
+and let us see exactly how that looks when it is done      |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thin                                               <<<<< URL does not match
+                                                           |
+X-My-Header [contains] : correct value                     | X-My-Header: wrong value                            <<<<< Header does not match
+Accept [matches] : text/plain.*                            | Accept: text/plain
+                                                           |
+[equalToJson]                                              |                                                     <<<<< Body does not match
+{                                                          | {
+  "thing" : {                                              |   "thing" : {
+    "stuff" : [ 1, 2, 3 ]                                  |     "nothing" : { }
+  }                                                        |   }
+}                                                          | }
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Standard and custom matched stub                           |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+Property a: foo                                            | Property a: bar                                     <<<<< Not matched because of property a not matching
+Property b: foo                                            | Property b: bar                                     <<<<< Not matched because of property b not matching
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Query params diff                                          |
+                                                           |
+GET                                                        | GET
+[path] /thing                                              | /thing?one=2&two=wrong%20things&three=abcde
+                                                           |
+Query: one = 1                                             | one: 2                                              <<<<< Query does not match
+Query: two [contains] two things                           | two: wrong things                                   <<<<< Query does not match
+Query: three [matches] [a-z]{5}                            | three: abcde
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+Multipart request body stub                                |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+                                                           |
+[Multipart: part_one]                                      | [part_one]
+                                                           |
+Content-Disposition [contains] : name="part_one"           |                                                     <<<<< Header is not present
+X-My-Stuff [contains] : stuff_parts                        | X-My-Stuff: wrong value                             <<<<< Header does not match
+                                                           |
+[matches]                                                  |                                                     <<<<< Body does not match
+Some expected text.*                                       | Wrong body
+                                                           |
+[/Multipart]                                               | [/part_one]
+                                                           |
+                                                           |
+[Multipart: part_one]                                      | [part_two]
+                                                           |
+Content-Disposition [contains] : name="part_one"           |                                                     <<<<< Header is not present
+X-My-Stuff [contains] : stuff_parts                        |                                                     <<<<< Header is not present
+                                                           |
+[matches]                                                  |                                                     <<<<< Body does not match
+Some expected text.*                                       | Correct body
+                                                           |
+[/Multipart]                                               | [/part_two]
+                                                           |
+                                                           |
+[Multipart]                                                | [part_one]
+                                                           |
+X-More [contains] : stuff_parts                            |                                                     <<<<< Header is not present
+                                                           |
+[equalTo]                                                  |                                                     <<<<< Body does not match
+Correct body                                               | Wrong body
+                                                           |
+[/Multipart]                                               | [/part_one]
+                                                           |
+                                                           |
+[Multipart]                                                | [part_two]
+                                                           |
+X-More [contains] : stuff_parts                            |                                                     <<<<< Header is not present
+                                                           |
+[equalTo]                                                  |                                                     <<<<< Body does not match
+Correct body                                               | Correct body
+                                                           |
+[/Multipart]                                               | [/part_two]
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+GET                                                        | GET
+[path template] /contacts/{contactId}                      | /contracts/12345                                    <<<<< URL does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+ANY                                                        | POST
+(always)                                                   | /thing
+                                                           |
+[custom matcher]                                           |                                                     <<<<< custom matcher does not match
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+expected:
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+The post stub with a really long name that ought to wrap   |
+and let us see exactly how that looks when it is done      |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+Accept: text/plain                                         | Accept: text/plain
+                                                           |
+[equalToJson]                                              |                                                     <<<<< Body does not match
+{                                                          | {
+  "one" : {                                                |   "one" : {
+    "two" : {                                              |     "two" : {
+"three" : {                                                |       "three" : {
+        "four" : {                                         |         "four" : {
+          "five" : {                                       |           "five" : {
+"six" :                                                    |             "six" : "totally_the_wrong_value"
+"superduperlongvaluethatshouldwrapokregardless_superduper  |           }
+longvaluethatshouldwrapokregardless_superduperlongvalueth  |         }
+atshouldwrapokregardless_superduperlongvaluethatshouldwra  |       }
+pokregardless"                                             |     }
+          }                                                |   }
+        }                                                  | }
+      }                                                    |
+    }                                                      |
+}                                                          |
+}                                                          |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+actual:
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+The post stub with a really long name that ought to wrap   |
+and let us see exactly how that looks when it is done      |
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+Accept: text/plain                                         | Accept: text/plain
+                                                           |
+[equalToJson]                                              |                                                     <<<<< Body does not match
+{                                                          | {
+  "one" : {                                                |   "one" : {
+    "two" : {                                              |     "two" : {
+"three" : {                                                |       "three" : {
+        "four" : {                                         |         "four" : {
+          "five" : {                                       |           "five" : {
+"six" :                                                    |             "six" : "totally_the_wrong_value"
+"superduperlongvaluethatshouldwrapokregardless_superduper  |           }
+longvaluethatshouldwrapokregardless_superduperlongvalueth  |         }
+atshouldwrapokregardless_superduperlongvaluethatshouldwra  |       }
+pokregardless"                                             |     }
+          }                                                |   }
+        }                                                  | }
+      }                                                    |
+    }                                                      |
+}                                                          |
+}                                                          |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+POST                                                       | POST
+/thing                                                     | /thing
+                                                           |
+//thing/text() [equalTo] two                               | one                                                 <<<<< Body does not match
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

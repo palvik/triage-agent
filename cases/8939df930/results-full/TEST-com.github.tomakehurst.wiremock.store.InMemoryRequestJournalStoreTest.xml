@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.store.InMemoryRequestJournalStoreTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:55.716Z" hostname="localhost" time="0.084">
+  <properties/>
+  <testcase name="addWithMaxEntriesOfZeroLeavesStoreEmpty()" classname="com.github.tomakehurst.wiremock.store.InMemoryRequestJournalStoreTest" time="0.019"/>
+  <testcase name="addEvictsOldestEntryWhenExceedingMaxEntriesByOne()" classname="com.github.tomakehurst.wiremock.store.InMemoryRequestJournalStoreTest" time="0.027"/>
+  <testcase name="addWithNullMaxEntriesRetainsAllEntries()" classname="com.github.tomakehurst.wiremock.store.InMemoryRequestJournalStoreTest" time="0.018"/>
+  <testcase name="addDoesNotEvictWhenEntryCountEqualsMaxEntries()" classname="com.github.tomakehurst.wiremock.store.InMemoryRequestJournalStoreTest" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

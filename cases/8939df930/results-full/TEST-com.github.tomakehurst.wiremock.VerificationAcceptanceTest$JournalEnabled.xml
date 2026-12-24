@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" tests="89" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:26.106Z" hostname="localhost" time="1.612">
+  <properties/>
+  <testcase name="showsExpectedAndReceivedRequestsOnVerificationExceptionForExactly()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="verifiesLessThanOrExactlyCountWithLessRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.017"/>
+  <testcase name="verifiesPatchRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="doesNotVerifyLessThanOrExactlyCountWithMoreRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.021"/>
+  <testcase name="verifiesWithHeaders()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.016"/>
+  <testcase name="throwsVerificationExceptionWhenNoMatch()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.035"/>
+  <testcase name="failsVerificationWhenAbsentBodyPresent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.018"/>
+  <testcase name="doesNotVerifyLessThanCountWithEqualRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.017"/>
+  <testcase name="verifiesRequestBasedOnUrlPathPatternOnly()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="throwsVerificationExceptionOnUrlPathEqualsWhenExtraPathPresent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.015"/>
+  <testcase name="verifiesLessThanCountWithLessRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.014"/>
+  <testcase name="verifiesLessThanOrExactlyCountWithEqualRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.016"/>
+  <testcase name="verifiesRequestsViaRequestMatcherExtension()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.062"/>
+  <testcase name="removesEventsById()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.026"/>
+  <testcase name="throwsVerificitationExceptionWhenBodyMatches()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.016"/>
+  <testcase name="verifiesMoreThanCountWithMoreRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.021"/>
+  <testcase name="doesNotVerifyLessThanCountWithMoreRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.022"/>
+  <testcase name="throwsVerificationExceptionWhenHeadersDoNotMatch()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.016"/>
+  <testcase name="verifiesWithBodyEquallingXml()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.1"/>
+  <testcase name="queryParameterMatchingCopesWithSpaces()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="verifiesWithBody()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="showsExpectedRequestAndCountShortfallWhenNotEnoughMatchingRequestsAreReceived()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.011"/>
+  <testcase name="verifiesWithBodyEquallingNamespacedXpath()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.109"/>
+  <testcase name="verifiesBodyAbsent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="verifiesQueryParamAbsent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="verifiesMoreThanOrExactlyCountWithEqualRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.015"/>
+  <testcase name="doesNotVerifyMoreThanOrExactlyCountWithLessRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.015"/>
+  <testcase name="throwsVerificationExceptionOnUrlEqualsWhenQueryMissing()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="showsExpectedAndReceivedRequestsOnVerificationExceptionForLessThan()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="verifiesWithBodyDoesNotContainValue()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="queryRequestedForMatchesAnyHttpMethod()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.01"/>
+  <testcase name="verifiesRequestsViaCustomMatcher()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.01"/>
+  <testcase name="resetErasesCounters()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.019"/>
+  <testcase name="showsNearMissDiffWhenCountSpecifiedAndNoMatchingRequestsAreReceived()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.015"/>
+  <testcase name="verifiesHeaderAbsent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="findsRequestsWithMultiValueHeaders()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="removesEventsAssociatedWithStubsMatchingMetadata()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.026"/>
+  <testcase name="returnsEmptyListWhenNoEventsMatchedForRemoval()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.017"/>
+  <testcase name="throwsVerificationExceptionOnUrlPathPatternWhenOnlySuffixMatching()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="throwsVerificationExceptionOnUrlEqualsWhenExtraPathPresent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="verifiesRequestBasedOnUrlOnly()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="verifiesWithBodyEquallingJson()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="verifiesWithBodyEquallingJsonWithCompareMode()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="doesNotVerifyExactCountWithMoreRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.018"/>
+  <testcase name="showsExpectedRequestAndCountShortfallWhenWrongNumberOfMatchingRequestsAreReceived()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="failsVerificationWhenAbsentQueryParamPresent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="verifiesRequestsWithCountMatchingStrategy()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="failsVerificationWhenAbsentFormParamPresent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.022"/>
+  <testcase name="verifiesFormParamAbsent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.01"/>
+  <testcase name="failsVerificationWhenAbsentHeaderPresent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="doesNotVerifyMoreThanCountWithEqualRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.015"/>
+  <testcase name="doesNotVerifyMoreThanCountWithLessRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.014"/>
+  <testcase name="doesNothingWhenAttemptingToRemoveANonExistentServeEvent()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.022"/>
+  <testcase name="removesEventsPerSuppliedFilter()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.021"/>
+  <testcase name="verifiesWithCustomMatcherViaStaticDsl()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="verifiesWithBodyContainingString()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="verifiesRequestsViaCustomMatcherRemotely()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="verifiesWithHeaderDoesNotContainValue()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="verifiesWithMultiValueHeaders()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="doesNotVerifyExactCountWithLessRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.017"/>
+  <testcase name="verifiesWithQueryParam()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="copesWithAttemptedXmlBodyMatchWhenRequestHasNoXmlBody()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.021"/>
+  <testcase name="showsExpectedAndReceivedRequestsOnVerificationExceptionForMoreThan()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="throwsVerificationExceptionOnUrlPathEqualsWhenPathShorter()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="verifiesRequestsViaRequestMatcherExtensionRemotely()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.065"/>
+  <testcase name="showsExpectedAndReceivedRequestsOnVerificationExceptionForLessThanOrExactly()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.012"/>
+  <testcase name="verifyIsFalseWithQueryParamNotMatched()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="verifiesMoreThanOrExactlyCountWithMoreRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.017"/>
+  <testcase name="showsDiffWithNearestMissWhenNoRequestsMatchedAndNearMissesAreAvailable()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.015"/>
+  <testcase name="verifyIsFalseWhenExpectedQueryParamMissing()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.014"/>
+  <testcase name="verifiesWithBodyEquallingXpath()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="verifiesRequestBasedOnUrlPathOnly()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="verifiesExactlyThanCountWithExactRequests()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.016"/>
+  <testcase name="verifiesWithBodyContainingJson()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.062"/>
+  <testcase name="throwsVerificationExceptionOnUrlPathPatternWhenOnlyPrefixMatching()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.011"/>
+  <testcase name="verifiesArbitraryRequestCount()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.013"/>
+  <testcase name="anyRequestedForMatchesAnyHttpMethod()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.008"/>
+  <testcase name="throwsVerificationExceptionOnUrlEqualsWhenPathShorter()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.011"/>
+  <testcase name="[1] GET" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.009"/>
+  <testcase name="[2] POST" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[3] PUT" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[4] HEAD" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[5] TRACE" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[6] PATCH" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.006"/>
+  <testcase name="[7] OPTIONS" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[8] DELETE" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[9] ANY" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="[10] RANDOM" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.007"/>
+  <testcase name="showsNearMissDiffWhenCountMatchSpecifiedAndNoMatchingRequestsAreReceived()" classname="com.github.tomakehurst.wiremock.VerificationAcceptanceTest$JournalEnabled" time="0.014"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: src\test\resources
+Configuring WireMockServer with root directory: src\test\resources
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

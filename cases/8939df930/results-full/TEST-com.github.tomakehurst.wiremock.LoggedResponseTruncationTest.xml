@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.LoggedResponseTruncationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:06.529Z" hostname="localhost" time="0.039">
+  <properties/>
+  <testcase name="includesFullResponseBodyWhenBelowConfiguredThreshold()" classname="com.github.tomakehurst.wiremock.LoggedResponseTruncationTest" time="0.005"/>
+  <testcase name="includesFullResponseBodyWhenAtConfiguredThreshold()" classname="com.github.tomakehurst.wiremock.LoggedResponseTruncationTest" time="0.005"/>
+  <testcase name="truncatesResponseBodyWhenOverConfiguredThreshold()" classname="com.github.tomakehurst.wiremock.LoggedResponseTruncationTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

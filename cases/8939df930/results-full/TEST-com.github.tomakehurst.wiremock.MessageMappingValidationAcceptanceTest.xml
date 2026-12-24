@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MessageMappingValidationAcceptanceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:09.684Z" hostname="localhost" time="0.163">
+  <properties/>
+  <testcase name="fixedChannelTargetWithNoProviderNameReturns422()" classname="com.github.tomakehurst.wiremock.MessageMappingValidationAcceptanceTest" time="0.051"/>
+  <testcase name="sendActionWithNoMessageReturns422()" classname="com.github.tomakehurst.wiremock.MessageMappingValidationAcceptanceTest" time="0.012"/>
+  <testcase name="fixedChannelTargetWithNoChannelNameReturns422()" classname="com.github.tomakehurst.wiremock.MessageMappingValidationAcceptanceTest" time="0.011"/>
+  <testcase name="httpRequestTriggerWithNoRequestPatternReturns422()" classname="com.github.tomakehurst.wiremock.MessageMappingValidationAcceptanceTest" time="0.013"/>
+  <testcase name="httpStubTriggerWithNoStubIdReturns422()" classname="com.github.tomakehurst.wiremock.MessageMappingValidationAcceptanceTest" time="0.014"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

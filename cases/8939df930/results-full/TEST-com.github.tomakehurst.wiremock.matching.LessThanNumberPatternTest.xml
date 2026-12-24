@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.390Z" hostname="localhost" time="0.015">
+  <properties/>
+  <testcase name="failsForNoMatchOnLessThanInt()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.003"/>
+  <testcase name="noMatchOnNullValue()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.001"/>
+  <testcase name="succeedsForExactMatchOnLessThanFloat()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <testcase name="failsForNoMatchEqualOnLessThanFloat()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <testcase name="correctlySerialisesToJson()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.002"/>
+  <testcase name="succeedsForExactMatchOnLessThanInt()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.001"/>
+  <testcase name="failsForNoMatchOnLessThanFloat()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <testcase name="correctlyDeserialisesGreaterThanEqualWithExtraZerosFromJson()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <testcase name="noMatchOnStringValue()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <testcase name="correctlyDeserialisesGreaterThanEqualWithNumberFromJson()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.001"/>
+  <testcase name="failsForNoMatchEqualOnLessThanInt()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.001"/>
+  <testcase name="failsWhenDeserialisingGreaterThanEqualWithNonNumber()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesLessThanFromJson()" classname="com.github.tomakehurst.wiremock.matching.LessThanNumberPatternTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

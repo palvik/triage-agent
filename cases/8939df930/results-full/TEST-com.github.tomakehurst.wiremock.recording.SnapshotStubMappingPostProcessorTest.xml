@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingPostProcessorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.520Z" hostname="localhost" time="0.016">
+  <properties/>
+  <testcase name="processWithBodyExtractMatcherAndBodyExtractorShouldExtractsBodiesWhenMatched()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingPostProcessorTest" time="0.001"/>
+  <testcase name="processWithRecordRepeatsAsScenariosAndTransformerShouldRunTransformerBeforeScenarioProcessor()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingPostProcessorTest" time="0.003"/>
+  <testcase name="processWithTransformerShouldTransformStubMappingRequestUrls()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingPostProcessorTest" time="0.002"/>
+  <testcase name="processWithRecordRepeatsAsScenariosFalseShouldFilterRepeatedRequests()" classname="com.github.tomakehurst.wiremock.recording.SnapshotStubMappingPostProcessorTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

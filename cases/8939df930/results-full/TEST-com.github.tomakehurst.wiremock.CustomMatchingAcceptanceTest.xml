@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:03.670Z" hostname="localhost" time="0.71">
+  <properties/>
+  <testcase name="customRequestMatcherCanBeDefinedAsClass()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.067"/>
+  <testcase name="customMatcherDefinitionCanBeCombinedWithStandardMatchers()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.102"/>
+  <testcase name="customRequestMatcherCanBeSpecifiedAsNamedExtension()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.068"/>
+  <testcase name="customMatcherCanBeUsedDuringVerification()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.096"/>
+  <testcase name="customMatcherCanMakeUseOfPathParameters()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.087"/>
+  <testcase name="customRequestMatcherCanBeDefinedInline()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.075"/>
+  <testcase name="throwsExceptionIfInlineCustomMatcherUsedWithRemote()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.051"/>
+  <testcase name="namedCustomRequestMatcherCanBeCombinedWithStandardMatchers()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.077"/>
+  <testcase name="inlineCustomRequestMatcherCanBeCombinedWithStandardMatchers()" classname="com.github.tomakehurst.wiremock.CustomMatchingAcceptanceTest" time="0.069"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

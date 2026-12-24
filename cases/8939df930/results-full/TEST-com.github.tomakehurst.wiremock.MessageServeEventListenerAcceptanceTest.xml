@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:02.853Z" hostname="localhost" time="2.564">
+  <properties/>
+  <testcase name="globalListenerIsTriggeredForAnUnmatchedIncomingMessage()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.268"/>
+  <testcase name="perStubListenerIsNotTriggeredWhenNoStubReferencesIt()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.16"/>
+  <testcase name="globalListenerIsTriggeredWhenAMessageIsSentViaTheAdminApi()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.293"/>
+  <testcase name="perStubListenerIsTriggeredOnlyForStubsThatReferenceItWithTheirParameters()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.414"/>
+  <testcase name="globalListenerIsTriggeredInAllPhasesForAMatchedIncomingMessage()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.28"/>
+  <testcase name="perStubListenerCanBeRestrictedToSpecificPhases()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.299"/>
+  <testcase name="serveEventListenersCanBeSpecifiedInJsonWhenCreatingAMessageStub()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.311"/>
+  <testcase name="globalListenerIsTriggeredWhenAnHttpStubTriggersAMessage()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.28"/>
+  <testcase name="serveEventListenersAreSerialisedWithTheMessageStub()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.061"/>
+  <testcase name="continuesWithNoEffectWhenANonExistentListenerIsReferenced()" classname="com.github.tomakehurst.wiremock.MessageServeEventListenerAcceptanceTest" time="0.167"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

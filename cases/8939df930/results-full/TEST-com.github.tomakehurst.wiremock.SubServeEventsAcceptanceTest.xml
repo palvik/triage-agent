@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.SubServeEventsAcceptanceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:21.175Z" hostname="localhost" time="0.133">
+  <properties/>
+  <testcase name="nonMatchDiffsAreSavedAsSubEvents()" classname="com.github.tomakehurst.wiremock.SubServeEventsAcceptanceTest" time="0.015"/>
+  <testcase name="onlyAppendsOneMatchesJsonPathErrorSubEventPerOccurance()" classname="com.github.tomakehurst.wiremock.SubServeEventsAcceptanceTest" time="0.013"/>
+  <testcase name="errorsDuringMatchingAreCapturedInSubEvents()" classname="com.github.tomakehurst.wiremock.SubServeEventsAcceptanceTest" time="0.011"/>
+  <testcase name="onlyAppendsOneEqualToJsonErrorSubEventPerOccurance()" classname="com.github.tomakehurst.wiremock.SubServeEventsAcceptanceTest" time="0.011"/>
+  <testcase name="onlyAppendsOneXmlParsingSubEventPerOccurance()" classname="com.github.tomakehurst.wiremock.SubServeEventsAcceptanceTest" time="0.023"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:55.800Z" hostname="localhost" time="1.916">
+  <properties/>
+  <testcase name="computeValueConcurrently()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="1.597"/>
+  <testcase name="nonExistentKey()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.018"/>
+  <testcase name="getAllKeysReturnsTheCorrectKeys()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.04"/>
+  <testcase name="remove()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.044"/>
+  <testcase name="readListOfStrings()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.023"/>
+  <testcase name="readObject()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.033"/>
+  <testcase name="readString()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.02"/>
+  <testcase name="getPath()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.013"/>
+  <testcase name="clear()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.066"/>
+  <testcase name="writeObject()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.032"/>
+  <testcase name="writeString()" classname="com.github.tomakehurst.wiremock.store.files.FileSourceJsonObjectStoreTest" time="0.024"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

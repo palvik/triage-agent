@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" tests="36" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:58.753Z" hostname="localhost" time="0.521">
+  <properties/>
+  <testcase name="matchesXPathWithNamespacesValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.035"/>
+  <testcase name="matchesJsonPathWithSubMatcherValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.013"/>
+  <testcase name="matchesXPathWithSubMatcherValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="absentValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.002"/>
+  <testcase name="beforeWithMinimalParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.008"/>
+  <testcase name="equalToXmlWithAllParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.03"/>
+  <testcase name="equalToJsonWithMinimalParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="matchesJsonSchemaValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.009"/>
+  <testcase name="greaterThanEqualNumberValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.011"/>
+  <testcase name="beforeWithAllParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.008"/>
+  <testcase name="afterWithAllParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.005"/>
+  <testcase name="doesNotMatchValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.005"/>
+  <testcase name="lessThanNumberValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="afterValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.001"/>
+  <testcase name="equalToDateTimeWithMinimalParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="matchesJsonSchemaWithVersionValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.001"/>
+  <testcase name="greaterThanNumberValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.005"/>
+  <testcase name="hasExactlyValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="and_containsValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.005"/>
+  <testcase name="tmp()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.001"/>
+  <testcase name="doesNotContainValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="binaryEqualToValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="equalToXmlWithMinimalParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.002"/>
+  <testcase name="afterWithMinimalParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="simpleMatchesJsonPathValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="equalToJsonWithAllParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="equalToDateTimeWithAllParametersValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="not_equalToValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="lessThanEqualNumberValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="includesExactlyValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="simpleMatchesXPathValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.003"/>
+  <testcase name="or_containsValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.004"/>
+  <testcase name="containsValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.001"/>
+  <testcase name="equalToNumberValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.002"/>
+  <testcase name="matchesValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.002"/>
+  <testcase name="equalToValidates()" classname="com.github.tomakehurst.wiremock.ContentPatternsJsonValidityTest" time="0.002"/>
+  <system-out><![CDATA[{
+  "matchesXPath" : "//Order/Quantity",
+  "xPathNamespaces" : {
+    "one" : "https://example.com/one",
+    "two" : "https://example.com/two"
+  }
+}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

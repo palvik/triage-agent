@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:24.719Z" hostname="localhost" time="0.081">
+  <properties/>
+  <testcase name="listsTextFilesRecursively()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.006"/>
+  <testcase name="deleteThrowsExceptionWhenGivenPathNotUnderRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.004"/>
+  <testcase name="throwsExceptionWhenAttemptingToGetStreamForNonExistentFile()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.004"/>
+  <testcase name="listFilesRecursivelyThrowsExceptionWhenRootIsNotDir()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.002"/>
+  <testcase name="readBinaryFileThrowsExceptionWhenRelativePathIsOutsideRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="writesTextFileEvenWhenRootIsARelativePath()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="readTextFileThrowsExceptionWhenRelativePathIsOutsideRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="writeBinaryFileThrowsExceptionWhenGivenRelativePathNotUnderRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="writeTextFileThrowsExceptionWhenGivenAbsolutePathNotUnderRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="listFilesRecursivelyThrowsExceptionWhenLastPathNodeIsSimilarToRootButWithExtraCharacters()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="writeThrowsExceptionWhenRootIsNotDir()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.002"/>
+  <testcase name="lazilyCreatesTheRootDirectorWhenTextWriteAttempted(Path)" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.015"/>
+  <testcase name="readBinaryFileThrowsExceptionWhenAbsolutePathIsOutsideRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="lazilyCreatesTheRootDirectorWhenBinaryWriteAttempted(Path)" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.014"/>
+  <testcase name="readTextFileThrowsExceptionWhenAbsolutePathIsOutsideRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.004"/>
+  <testcase name="writeTextFileThrowsExceptionWhenGivenRelativePathNotUnderRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.003"/>
+  <testcase name="writeBinaryFileThrowsExceptionWhenGivenAbsolutePathNotUnderRoot()" classname="com.github.tomakehurst.wiremock.common.SingleRootFileSourceTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

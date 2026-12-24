@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" tests="56" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:30.020Z" hostname="localhost" time="3.918">
+  <properties/>
+  <testcase name="doesNotMatchWhenSameNodeOnSameLevelHasDifferentValues()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.062"/>
+  <testcase name="returnsExactMatchWhenDocumentsAreIdenticalOtherThanWhitespace()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.062"/>
+  <testcase name="noNamespaceAwarenessAllowsUnboundNamespacesOnElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.044"/>
+  <testcase name="strictNamespaceAwarenessDoesNotMatchWhenElementNamespaceUrisDifferUnlessExplicitlyExcluded()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.056"/>
+  <testcase name="logsASensibleErrorMessageWhenActualXmlIsBadlyFormed()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.053"/>
+  <testcase name="returnsMatchWhenTextNodeIsIgnored()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.203"/>
+  <testcase name="doesNotFetchDtdBecauseItCouldResultInAFailedMatch()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.057"/>
+  <testcase name="returnsMatchWhenTextNodeIsIgnored_DefaultDelimiters()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.074"/>
+  <testcase name="noNamespaceAwarenessDoesNotMatchWhenAttributeNamespaceUrisDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.078"/>
+  <testcase name="strictNamespaceAwarenessMatchesWhenElementNamespacePrefixesDifferUnless()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.063"/>
+  <testcase name="subEventIsReturnedOnXmlParsingError()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.061"/>
+  <testcase name="defaultXmlnsAttributesAreComparedWhenUsingNoNamespaceAwareness()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.071"/>
+  <testcase name="legacyNamespaceAwarenessReturnsExactMatchOnNamespacedXmlWhenNamespacePrefixesDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.102"/>
+  <testcase name="noNamespaceAwarenessAllowsUnboundNamespacesOnAttributes()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.058"/>
+  <testcase name="returnsNoMatchWhenDocumentsAreTotallyDifferent()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.062"/>
+  <testcase name="noNamespaceAwarenessDoesNotMatchWhenAttributeNamespacePrefixesDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.068"/>
+  <testcase name="deserializesEqualToXmlWithAllParameters()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.064"/>
+  <testcase name="returnsNoMatchAnd1DistanceWhenActualIsEmpty()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.068"/>
+  <testcase name="returnsExactMatchWhenElementsAreInDifferentOrder()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.064"/>
+  <testcase name="xmlnsNamespacedAttributesAreComparedWhenUsingNoNamespaceAwareness()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.068"/>
+  <testcase name="createEqualToXmlPatternWithPlaceholderFromWireMockClass()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.062"/>
+  <testcase name="serializesEqualToXmlWithAllParameters()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.062"/>
+  <testcase name="matchesIfCommentsDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.053"/>
+  <testcase name="defaultNamespaceUrisOfXmlnsAttributesAreComparedWhenUsingStrictNamespaceAwarenessUnlessExplicitlyExcluded()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.071"/>
+  <testcase name="createEqualToXmlPatternWithPlaceholderFromWireMockClass_DefaultDelimiters()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.055"/>
+  <testcase name="strictNamespaceAwarenessDoesNotMatchWhenAttributeNamespaceUrisDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.054"/>
+  <testcase name="strictNamespaceAwarenessDoesNotAllowUnboundNamespacesOnAttributes()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.053"/>
+  <testcase name="xmlnsNamespacedAttributesAreNotComparedWhenUsingLegacyNamespaceAwareness()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.076"/>
+  <testcase name="returnsLowDistanceWhenActualDocumentHasMissingElement()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.057"/>
+  <testcase name="legacyNamespaceAwarenessReturnsExactMatchOnNamespacedXml()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.085"/>
+  <testcase name="legacyNamespaceAwarenessAllowsUnboundNamespacesOnElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.078"/>
+  <testcase name="matchesIfTwoIdenticalChildNodesAreEmpty()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.057"/>
+  <testcase name="noNamespaceAwarenessDoesNotMatchWhenElementNamespacePrefixesDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.065"/>
+  <testcase name="legacyNamespaceAwarenessDoesNotReturnExactMatchWhenDefaultNamespaceUriDiffers()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.105"/>
+  <testcase name="ignoreOrderOfSameNodeOnSameLevel()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.064"/>
+  <testcase name="returnsNoMatchAnd1DistanceWhenActualIsNull()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.059"/>
+  <testcase name="legacyNamespaceAwarenessAllowsUnboundNamespacesOnAttributes()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.091"/>
+  <testcase name="defaultNamespaceUriComparisonCanBeExcludedOnLegacyNamespaceAwareness2()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.074"/>
+  <testcase name="noNamespaceAwarenessDoesNotMatchWhenElementNamespaceUrisDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.099"/>
+  <testcase name="matchesIfMultipleSameNodesOnSameLevelWithDifferentNodes()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.07"/>
+  <testcase name="legacyNamespaceAwarenessReturnsExactMatchWhenElementNamespacePrefixesAndTheirCorrespondingNamespaceUrisDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.086"/>
+  <testcase name="legacyNamespaceAwarenessDoesNotMatchWhenAttrNamespacePrefixesDifferButNamespaceUrisAreTheSame()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.085"/>
+  <testcase name="returnsExactMatchWhenDocumentsAreIdentical()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.056"/>
+  <testcase name="testEquals()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.055"/>
+  <testcase name="legacyNamespaceAwarenessReturnsExactMatchWhenElementNamespacePrefixesDifferButTheirCorrespondingNamespaceUrisAreTheSame()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.072"/>
+  <testcase name="returnsNoMatchAnd1DistanceWhenActualIsNotXml()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.052"/>
+  <testcase name="returnsNoMatchWhenTagNamesDifferAndContentIsSame()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.054"/>
+  <testcase name="dontIgnoreOrderOfSameNodeOnSameLevel()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.056"/>
+  <testcase name="legacyNamespaceAwarenessDoesNotMatchWhenAttrNamespacePrefixesAndNamespaceUrisDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.085"/>
+  <testcase name="deserializesEqualToXmlWithMinimalParameters()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.044"/>
+  <testcase name="strictNamespaceAwarenessMatchesWhenAttributeNamespacePrefixesDiffer()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.071"/>
+  <testcase name="xmlnsNamespacedAttributesAreNotComparedWhenUsingStrictNamespaceAwareness()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.054"/>
+  <testcase name="defaultNamespaceUriComparisonCanBeExcludedOnLegacyNamespaceAwareness()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.088"/>
+  <testcase name="getExpectedHandlesUndeclaredNamespacePrefixes()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.061"/>
+  <testcase name="strictNamespaceAwarenessDoesNotAllowUnboundNamespacesOnElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.054"/>
+  <testcase name="returnsExactMatchWhenAttributesAreInDifferentOrder()" classname="com.github.tomakehurst.wiremock.matching.EqualToXmlPatternTest" time="0.062"/>
+  <system-out><![CDATA[2026-12-24 22:36:30.072 Verbose logging enabled
+2026-12-24 22:36:30.134 Verbose logging enabled
+2026-12-24 22:36:30.181 Verbose logging enabled
+2026-12-24 22:36:30.181 
+2026-12-24 22:36:30.235 Verbose logging enabled
+2026-12-24 22:36:30.235 Expected namespace uri 'https://stuff.com' but was 'https://thing.com' - comparing <ns1:companyID...> at /companyID[1] to <ns1:companyID...> at /companyID[1] (DIFFERENT)
+2026-12-24 22:36:30.235 
+2026-12-24 22:36:30.291 Verbose logging enabled
+2026-12-24 22:36:30.340 Verbose logging enabled
+2026-12-24 22:36:30.498 
+2026-12-24 22:36:30.551 Verbose logging enabled
+2026-12-24 22:36:30.599 Verbose logging enabled
+2026-12-24 22:36:30.630 
+2026-12-24 22:36:30.681 Verbose logging enabled
+2026-12-24 22:36:30.709 
+2026-12-24 22:36:30.711 Expected attribute value 'https://thing.com' but was 'https://stuff.com' - comparing <companyID xmlns:ns1="https://thing.com"...> at /companyID[1]/@xmlns:ns1 to <companyID xmlns:ns1="https://stuff.com"...> at /companyID[1]/@xmlns:ns1 (DIFFERENT)
+2026-12-24 22:36:30.711 Expected attribute value 'https://thing.com' but was 'https://stuff.com' - comparing <companyID xmlns:ns1="https://thing.com"...> at /companyID[1]/@xmlns:ns1 to <companyID xmlns:ns1="https://stuff.com"...> at /companyID[1]/@xmlns:ns1 (DIFFERENT)
+2026-12-24 22:36:30.766 Verbose logging enabled
+2026-12-24 22:36:30.766 
+2026-12-24 22:36:30.772 
+2026-12-24 22:36:30.831 Verbose logging enabled
+2026-12-24 22:36:30.831 Failed to process XML. XML document structures must start and end within the same entity.
+Expected:
+<things />
+
+Actual:
+<wrong
+2026-12-24 22:36:30.895 Verbose logging enabled
+2026-12-24 22:36:30.902 
+2026-12-24 22:36:30.903 Expected attribute value 'http://thing.com' but was 'http://stuff.com' - comparing <GetValue xmlns="http://thing.com"...> at /GetValue[1]/@xmlns to <GetValue xmlns="http://stuff.com"...> at /GetValue[1]/@xmlns (DIFFERENT)
+2026-12-24 22:36:30.904 Expected attribute value 'http://thing.com' but was 'http://stuff.com' - comparing <GetValue xmlns="http://thing.com"...> at /GetValue[1]/@xmlns to <GetValue xmlns="http://stuff.com"...> at /GetValue[1]/@xmlns (DIFFERENT)
+2026-12-24 22:36:30.974 Verbose logging enabled
+2026-12-24 22:36:30.993 
+2026-12-24 22:36:31.067 Verbose logging enabled
+2026-12-24 22:36:31.067 
+2026-12-24 22:36:31.129 Verbose logging enabled
+2026-12-24 22:36:31.131 Expected child nodelist length '2' but was '0' - comparing <things...> at /things[1] to <no-things-at-all...> at /no-things-at-all[1] (DIFFERENT)
+Expected element tag name 'things' but was 'no-things-at-all' - comparing <things...> at /things[1] to <no-things-at-all...> at /no-things-at-all[1] (DIFFERENT)
+Expected child 'thing' but was 'null' - comparing <thing...> at /things[1]/thing[1] to <NULL> (DIFFERENT)
+Expected child 'thing' but was 'null' - comparing <thing...> at /things[1]/thing[2] to <NULL> (DIFFERENT)
+2026-12-24 22:36:31.189 Verbose logging enabled
+2026-12-24 22:36:31.189 
+2026-12-24 22:36:31.189 Expected attribute name '/companyID[1]/@ns1:abc' - comparing <companyID...> at /companyID[1]/@ns1:abc to <companyID...> at /companyID[1] (DIFFERENT)
+Expected attribute name '/companyID[1]/@xmlns:ns1' - comparing <companyID...> at /companyID[1]/@xmlns:ns1 to <companyID...> at /companyID[1] (DIFFERENT)
+2026-12-24 22:36:31.189 Expected attribute name '/companyID[1]/@ns1:abc' - comparing <companyID...> at /companyID[1]/@ns1:abc to <companyID...> at /companyID[1] (DIFFERENT)
+Expected attribute name '/companyID[1]/@xmlns:ns1' - comparing <companyID...> at /companyID[1]/@xmlns:ns1 to <companyID...> at /companyID[1] (DIFFERENT)
+2026-12-24 22:36:31.259 Verbose logging enabled
+2026-12-24 22:36:31.329 Verbose logging enabled
+2026-12-24 22:36:31.399 Verbose logging enabled
+2026-12-24 22:36:31.462 Verbose logging enabled
+2026-12-24 22:36:31.462 
+2026-12-24 22:36:31.462 Expected number of attributes '3' but was '4' - comparing <GetValue...> at /GetValue[1] to <GetValue...> at /GetValue[1] (DIFFERENT)
+Expected attribute value 'http://CIS/BIR/2014/07' but was 'http://CIS/BIR/PUBL/2014/07/DataContract' - comparing <GetValue xmlns:ns2="http://CIS/BIR/2014/07"...> at /GetValue[1]/@xmlns:ns2 to <GetValue xmlns:ns2="http://CIS/BIR/PUBL/2014/07/DataContract"...> at /GetValue[1]/@xmlns:ns2 (DIFFERENT)
+Expected attribute value 'http://CIS/BIR/PUBL/2014/07' but was 'http://CIS/BIR/2014/07' - comparing <GetValue xmlns:ns3="http://CIS/BIR/PUBL/2014/07"...> at /GetValue[1]/@xmlns:ns3 to <GetValue xmlns:ns3="http://CIS/BIR/2014/07"...> at /GetValue[1]/@xmlns:ns3 (DIFFERENT)
+2026-12-24 22:36:31.462 Expected number of attributes '3' but was '4' - comparing <GetValue...> at /GetValue[1] to <GetValue...> at /GetValue[1] (DIFFERENT)
+Expected attribute value 'http://CIS/BIR/2014/07' but was 'http://CIS/BIR/PUBL/2014/07/DataContract' - comparing <GetValue xmlns:ns2="http://CIS/BIR/2014/07"...> at /GetValue[1]/@xmlns:ns2 to <GetValue xmlns:ns2="http://CIS/BIR/PUBL/2014/07/DataContract"...> at /GetValue[1]/@xmlns:ns2 (DIFFERENT)
+Expected attribute value 'http://CIS/BIR/PUBL/2014/07' but was 'http://CIS/BIR/2014/07' - comparing <GetValue xmlns:ns3="http://CIS/BIR/PUBL/2014/07"...> at /GetValue[1]/@xmlns:ns3 to <GetValue xmlns:ns3="http://CIS/BIR/2014/07"...> at /GetValue[1]/@xmlns:ns3 (DIFFERENT)
+2026-12-24 22:36:31.528 Verbose logging enabled
+2026-12-24 22:36:31.590 Verbose logging enabled
+2026-12-24 22:36:31.648 Verbose logging enabled
+2026-12-24 22:36:31.713 Verbose logging enabled
+2026-12-24 22:36:31.715 Expected namespace uri 'http://thing.com' but was 'http://stuff.com' - comparing <GetValue...> at /GetValue[1] to <GetValue...> at /GetValue[1] (DIFFERENT)
+2026-12-24 22:36:31.717 
+2026-12-24 22:36:31.773 Verbose logging enabled
+2026-12-24 22:36:31.827 Verbose logging enabled
+2026-12-24 22:36:31.827 Expected attribute name '/companyID[1]/@abc' - comparing <companyID...> at /companyID[1]/@abc to <companyID...> at /companyID[1] (DIFFERENT)
+2026-12-24 22:36:31.882 Verbose logging enabled
+2026-12-24 22:36:31.946 Verbose logging enabled
+2026-12-24 22:36:32.023 Verbose logging enabled
+2026-12-24 22:36:32.023 Expected child nodelist length '2' but was '1' - comparing <things...> at /things[1] to <things...> at /things[1] (DIFFERENT)
+Expected child 'thing' but was 'null' - comparing <thing...> at /things[1]/thing[2] to <NULL> (DIFFERENT)
+2026-12-24 22:36:32.080 Verbose logging enabled
+2026-12-24 22:36:32.095 
+2026-12-24 22:36:32.166 Verbose logging enabled
+2026-12-24 22:36:32.192 
+2026-12-24 22:36:32.248 Verbose logging enabled
+2026-12-24 22:36:32.306 Verbose logging enabled
+2026-12-24 22:36:32.310 
+2026-12-24 22:36:32.312 Expected element tag name 'ns1:companyID' but was 'ns2:companyID' - comparing <ns1:companyID...> at /ns1:companyID[1] to <ns2:companyID...> at /ns2:companyID[1] (DIFFERENT)
+Expected attribute name '/ns1:companyID[1]/@xmlns:ns1' - comparing <ns1:companyID...> at /ns1:companyID[1]/@xmlns:ns1 to <ns2:companyID...> at /ns2:companyID[1] (DIFFERENT)
+2026-12-24 22:36:32.312 Expected element tag name 'ns1:companyID' but was 'ns2:companyID' - comparing <ns1:companyID...> at /ns1:companyID[1] to <ns2:companyID...> at /ns2:companyID[1] (DIFFERENT)
+Expected attribute name '/ns1:companyID[1]/@xmlns:ns1' - comparing <ns1:companyID...> at /ns1:companyID[1]/@xmlns:ns1 to <ns2:companyID...> at /ns2:companyID[1] (DIFFERENT)
+2026-12-24 22:36:32.366 Verbose logging enabled
+2026-12-24 22:36:32.482 Verbose logging enabled
+2026-12-24 22:36:32.545 Verbose logging enabled
+2026-12-24 22:36:32.608 Verbose logging enabled
+2026-12-24 22:36:32.640 
+2026-12-24 22:36:32.696 Verbose logging enabled
+2026-12-24 22:36:32.778 Verbose logging enabled
+2026-12-24 22:36:32.808 
+2026-12-24 22:36:32.809 Expected attribute value 'https://thing.com' but was 'https://stuff.com' - comparing <ns1:companyID xmlns:ns1="https://thing.com"...> at /ns1:companyID[1]/@xmlns:ns1 to <ns1:companyID xmlns:ns1="https://stuff.com"...> at /ns1:companyID[1]/@xmlns:ns1 (DIFFERENT)
+2026-12-24 22:36:32.810 Expected attribute value 'https://thing.com' but was 'https://stuff.com' - comparing <ns1:companyID xmlns:ns1="https://thing.com"...> at /ns1:companyID[1]/@xmlns:ns1 to <ns1:companyID xmlns:ns1="https://stuff.com"...> at /ns1:companyID[1]/@xmlns:ns1 (DIFFERENT)
+2026-12-24 22:36:32.874 Verbose logging enabled
+2026-12-24 22:36:32.947 Verbose logging enabled
+2026-12-24 22:36:33.025 Verbose logging enabled
+2026-12-24 22:36:33.054 Expected attribute name '/stuff[1]/thing[1]/@attr' - comparing <thing...> at /stuff[1]/thing[1]/@attr to <thing...> at /stuff[1]/thing[1] (DIFFERENT)
+2026-12-24 22:36:33.112 Verbose logging enabled
+2026-12-24 22:36:33.168 Verbose logging enabled
+2026-12-24 22:36:33.224 Verbose logging enabled
+2026-12-24 22:36:33.295 Verbose logging enabled
+2026-12-24 22:36:33.297 Failed to process XML. Content is not allowed in prolog.
+Expected:
+<things>
+    <thing characteristic="tepid"/>
+    <thing characteristic="tedious"/>
+</things>
+
+Actual:
+{ "markup": "wrong" }
+2026-12-24 22:36:33.297 Failed to process XML. Content is not allowed in prolog.
+Expected:
+<things>
+    <thing characteristic="tepid"/>
+    <thing characteristic="tedious"/>
+</things>
+
+Actual:
+{ "markup": "wrong" }
+2026-12-24 22:36:33.348 Verbose logging enabled
+2026-12-24 22:36:33.348 Expected element tag name 'one' but was 'two' - comparing <one...> at /one[1] to <two...> at /two[1] (DIFFERENT)
+2026-12-24 22:36:33.403 Verbose logging enabled
+2026-12-24 22:36:33.464 Verbose logging enabled
+2026-12-24 22:36:33.490 Expected attribute name '/stuff[1]/thing[1]/@attr' - comparing <thing...> at /stuff[1]/thing[1]/@attr to <thing...> at /stuff[1]/thing[1] (DIFFERENT)
+2026-12-24 22:36:33.541 Verbose logging enabled
+2026-12-24 22:36:33.602 Verbose logging enabled
+2026-12-24 22:36:33.602 
+2026-12-24 22:36:33.602 
+2026-12-24 22:36:33.658 Verbose logging enabled
+2026-12-24 22:36:33.658 Expected number of attributes '3' but was '4' - comparing <GetValue...> at /GetValue[1] to <GetValue...> at /GetValue[1] (DIFFERENT)
+Expected attribute value 'http://CIS/BIR/2014/07' but was 'http://CIS/BIR/PUBL/2014/07/DataContract' - comparing <GetValue xmlns:ns2="http://CIS/BIR/2014/07"...> at /GetValue[1]/@xmlns:ns2 to <GetValue xmlns:ns2="http://CIS/BIR/PUBL/2014/07/DataContract"...> at /GetValue[1]/@xmlns:ns2 (DIFFERENT)
+Expected attribute value 'http://CIS/BIR/PUBL/2014/07' but was 'http://CIS/BIR/2014/07' - comparing <GetValue xmlns:ns3="http://CIS/BIR/PUBL/2014/07"...> at /GetValue[1]/@xmlns:ns3 to <GetValue xmlns:ns3="http://CIS/BIR/2014/07"...> at /GetValue[1]/@xmlns:ns3 (DIFFERENT)
+2026-12-24 22:36:33.664 
+2026-12-24 22:36:33.711 Verbose logging enabled
+2026-12-24 22:36:33.749 Expected namespace uri 'http://CIS/BIR/PUBL/2014/07/DataContract' but was 'null' - comparing <GetValue...> at /GetValue[1] to <GetValue...> at /GetValue[1] (DIFFERENT)
+2026-12-24 22:36:33.751 
+2026-12-24 22:36:33.808 Verbose logging enabled
+2026-12-24 22:36:33.866 Verbose logging enabled
+2026-12-24 22:36:33.929 Verbose logging enabled
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

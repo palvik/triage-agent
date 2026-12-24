@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" tests="136" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:36:17.628Z" hostname="localhost" time="3.535">
+  <properties/>
+  <testcase name="cannotCreateMultipleStubMappingsWithTheSameId()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.075"/>
+  <testcase name="matchesInRequestBodyOnLiteralZonedDate()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.052"/>
+  <testcase name="mappingWithExactUrlWithBodyAndQueryMethodMatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.029"/>
+  <testcase name="highPriorityMappingMatchedFirst()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.037"/>
+  <testcase name="stubbingArbitraryMethod()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.028"/>
+  <testcase name="removesASingleStubMappingById()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.034"/>
+  <testcase name="matchingOnRequestBodyWithEqualTo()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.039"/>
+  <testcase name="removesASingleStubMapping()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.029"/>
+  <testcase name="doesNotMatchIfSpecifiedAbsentQueryParameterIsPresentInRequest()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.036"/>
+  <testcase name="matchesOnQueryParametersNotContaining()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.036"/>
+  <testcase name="doesNotMatchOnUrlPathPatternWhenPathShorter()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.025"/>
+  <testcase name="doesNotMatchPathWithSpacesRequestedAsEncodedSpaces()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.025"/>
+  <testcase name="matchesWithMultipleFormParams()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.045"/>
+  <testcase name="doesNotMatchPathWithSpacesRequestedAsPluses()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchesMultipleValuesForHeaderUsingIncludesMatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.025"/>
+  <testcase name="testStubWithInvalidIsOneOfRequestMethods()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.028"/>
+  <testcase name="matchingOnRequestBodyWithNotContaining()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.032"/>
+  <testcase name="getsASingleStubMappingById()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.024"/>
+  <testcase name="copesWithRequestCharactersThatReallyShouldBeEscapedWhenMatchingOnExactUrlPath()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchingOnMultipartRequestBodyWithAdvancedXPath()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.222"/>
+  <testcase name="matchesQueryParametersWithLogicalOr()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.04"/>
+  <testcase name="stubMappingsCanOptionallyBeNamed()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.029"/>
+  <testcase name="doesNotIgnoreXmlWhenPlaceholderMatchingIsFalse()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.222"/>
+  <testcase name="doesNotMatchOnUrlPathWhenExtraPathElementsPresent()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.02"/>
+  <testcase name="matchingOnMultipartRequestBodyWithAContainsAndANegativeRegex()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.031"/>
+  <testcase name="matchingOnRequestBodyWithAContainsAndANegativeRegex()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.029"/>
+  <testcase name="defaultsResponseWhenUnspecifiied()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.019"/>
+  <testcase name="testStubWithIsNoneOfAndAnyRequestMethod()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.032"/>
+  <testcase name="matchingOnMultipartRequestBodyWithTwoRegexes()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.05"/>
+  <testcase name="mappingWithCaseInsensitiveHeaderMatchers()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchXmlBodyWhenTextNodeIsIgnored()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="settingStatusMessage()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <testcase name="returnsContentTypeResponseHeaderEncodingInCorrectCase()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="testStubWithIsOneOfRequestMethods()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.031"/>
+  <testcase name="[1] ?q=1&amp;q=2&amp;q=3, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.031"/>
+  <testcase name="[2] ?q=1&amp;q=3&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.059"/>
+  <testcase name="[3] ?q=2&amp;q=3&amp;q=1, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.03"/>
+  <testcase name="[4] ?q=2&amp;q=1&amp;q=3, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.018"/>
+  <testcase name="[5] ?q=3&amp;q=1&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.018"/>
+  <testcase name="[6] ?q=3&amp;q=2&amp;q=1, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="[7] ?q=3&amp;q=1&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.019"/>
+  <testcase name="[8] , 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.02"/>
+  <testcase name="[9] ?q=wrong, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.024"/>
+  <testcase name="[10] ?q=1&amp;q=2&amp;q=3&amp;q=4, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.024"/>
+  <testcase name="[11] ?q=1&amp;q=4&amp;q=5&amp;q=6, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.024"/>
+  <testcase name="[12] ?q=1&amp;q=1&amp;q=1&amp;q=1, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="copesWithEmptyRequestHeaderValueWhenMatchingOnEqualTo()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="matchesMultipleValuesForHeaderUsingIncludesMatchReturnsNotFound()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.021"/>
+  <testcase name="copesWithInvalidFormEncoding()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.022"/>
+  <testcase name="matchingOnMultipartRequestBodyWithFilenameWithMultipleParts()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.026"/>
+  <testcase name="testStubWithInvalidIsNoneOfRequestMethods()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="assignsAnIdAndReturnsNewlyCreatedStubMapping()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="default200ResponseWhenStatusCodeNotSpecified()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.016"/>
+  <testcase name="[1] ?q=1&amp;q=2&amp;q=3, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.016"/>
+  <testcase name="[2] ?q=1&amp;q=3&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.018"/>
+  <testcase name="[3] ?q=2&amp;q=3&amp;q=1, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="[4] ?q=2&amp;q=1&amp;q=3, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.016"/>
+  <testcase name="[5] ?q=3&amp;q=1&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="[6] ?q=3&amp;q=2&amp;q=1, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.016"/>
+  <testcase name="[7] ?q=3&amp;q=1&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="[8] ?q=1&amp;q=2&amp;q=3&amp;q=4, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="[9] , 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="[10] ?q=wrong, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="[11] ?q=1&amp;q=4&amp;q=5&amp;q=6, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.018"/>
+  <testcase name="[12] ?q=1&amp;q=1&amp;q=1&amp;q=1, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesPathWithSpacesAsPlusesRequestedAsEncodedSpaces()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesQueryParamsWithUnencodedSpacesRequestedAsPluses()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="matchesOnNowOffsetDate()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.026"/>
+  <testcase name="matchingOnMultipartRequestBodyWithBinaryEqualTo()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchesMultipleValuesForHeaderUsingExactMatchReturnsNotFound()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.016"/>
+  <testcase name="matchingOnRequestBodyWithAdvancedXPath()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchesMultipleValuesForHeaderUsingExactMatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchesCookiesUnencoded()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.028"/>
+  <testcase name="matchesOnUrlPathPatternAndQueryParameters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="matchesOnUrlPathAndMultipleQueryParameters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="mappingWithExactUrlAndMethodMatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="stubbingPatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="copesWithRequestCharactersThatReallyShouldBeEscapedWhenMatchingOnWholeUrlRegex()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="matchesWithLogicalAnd()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.027"/>
+  <testcase name="matchesFormParamForGet()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.018"/>
+  <testcase name="matchesFormParamUnencoded()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchingOnRequestBodyWithBinaryEqualTo()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.018"/>
+  <testcase name="doesNotMatchPathWithEncodedSpacesRequestedAsPluses()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchesHeadersWithLogicalOr()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.027"/>
+  <testcase name="matchesQueryParamsUnencoded()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchesNoValuesForHeaders()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.011"/>
+  <testcase name="testStubWithIsNoneOfRequestMethods()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.019"/>
+  <testcase name="returningBinaryBody()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="matchingOnRequestBodyWithAdvancedJsonPath()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchesFormParamWithKeyInArrayStyle()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="matchesFormParamForDelete()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="doesNotMatchIfSpecifiedQueryParameterNotInRequest()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="returnsConfiguredNumberOfContentTypeHeaders()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="matchingOnMultipartRequestBodyWithAdvancedJsonPath()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.029"/>
+  <testcase name="matchesIfSpecifiedAbsentQueryParameterIsAbsentFromRequest()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="doesNotMatchOnUrlPathWhenPathShorter()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="matchingOnMultipartRequestBodyWithEqualTo()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.025"/>
+  <testcase name="mappingWithUrlContainingQueryParameters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="doesNotMatchUnnormalisedRequestContentTypeHeaderValue()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="doesNotMatchPathWithEncodedSpacesRequestedAsEncodedSpaces()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchesQueryParameterOnLiteralZonedDate()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="jsonResponseWithStringValue()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="matchesOnUrlPathAndQueryParameters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchingUrlPathsWithEscapeCharacters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.011"/>
+  <testcase name="matchesIfRequestContainsHeaderNotSpecified()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="matchingUrlsWithEscapeCharacters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.011"/>
+  <testcase name="[1] ?q=1&amp;q=2&amp;q=3, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="[2] ?q=1&amp;q=3&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="[3] ?q=2&amp;q=3&amp;q=1, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="[4] ?q=2&amp;q=1&amp;q=3, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="[5] ?q=3&amp;q=1&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="[6] ?q=3&amp;q=2&amp;q=1, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="[7] ?q=3&amp;q=1&amp;q=2, 200" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.011"/>
+  <testcase name="[8] , 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="[9] ?q=wrong, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="[10] ?q=1&amp;q=2&amp;q=3&amp;q=4, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="[11] ?q=1&amp;q=4&amp;q=5&amp;q=6, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="[12] ?q=1&amp;q=1&amp;q=1&amp;q=1, 404" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="matchingOnRequestBodyWithTwoRegexes()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <testcase name="doesNotMatchOnAbsentHeader()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="mappingWithHeaderMatchers()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="mappingWithExactUrlWithBodyAndHeadersAndQueryMethodMatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="jsonResponseWithObjectValue()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="matchesOnUrlPathPatternAndMultipleQueryParameters()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.014"/>
+  <testcase name="matchesPathWithSpacesAsPlusesRequestedAsPluses()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="listingAllStubMappings()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="matchesNormalisedRequestContentTypeHeaderValue()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.012"/>
+  <testcase name="responseBodyLoadedFromFile()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.019"/>
+  <testcase name="queryParamCanBeMatchedAsNotAbsent()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.019"/>
+  <testcase name="mappingWithExactUrlWithNoBodyAndQueryMethodMatch()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.013"/>
+  <testcase name="matchingOnMultipartRequestBodyWithFilename()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.02"/>
+  <testcase name="matchesQueryCharactersThatStriclyShouldBeEscapedInEitherForm()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.036"/>
+  <testcase name="doesNotAttemptToMatchXmlBodyWhenStubMappingDoesNotHaveOne()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.016"/>
+  <testcase name="doesNotMatchOnUrlPathPatternWhenExtraPathPresent()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.015"/>
+  <testcase name="testStubWithIsOneOfAndAnyRequestMethod()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.017"/>
+  <testcase name="matchingOnMultipartRequestBodyWithNotContaining()" classname="com.github.tomakehurst.wiremock.StubbingAcceptanceTest" time="0.023"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\test-file-root
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

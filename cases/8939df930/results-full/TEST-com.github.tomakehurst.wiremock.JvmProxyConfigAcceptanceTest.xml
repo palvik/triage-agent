@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.JvmProxyConfigAcceptanceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:08.131Z" hostname="localhost" time="0.758">
+  <properties/>
+  <testcase name="configuresHttpProxyingOnlyFromAWireMockServer()" classname="com.github.tomakehurst.wiremock.JvmProxyConfigAcceptanceTest" time="0.113"/>
+  <testcase name="restoresPreviousSettings()" classname="com.github.tomakehurst.wiremock.JvmProxyConfigAcceptanceTest" time="0.052"/>
+  <testcase name="configuresHttpsProxyingOnlyFromAWireMockServer()" classname="com.github.tomakehurst.wiremock.JvmProxyConfigAcceptanceTest" time="0.584"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

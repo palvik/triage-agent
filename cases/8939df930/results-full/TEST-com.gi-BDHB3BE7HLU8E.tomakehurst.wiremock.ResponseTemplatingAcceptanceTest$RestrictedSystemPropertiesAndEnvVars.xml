@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$RestrictedSystemPropertiesAndEnvVars" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:28.209Z" hostname="localhost" time="0.108">
+  <properties/>
+  <testcase name="appliesResponseTemplateWithHostname()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$RestrictedSystemPropertiesAndEnvVars" time="0.012"/>
+  <testcase name="appliesResponseTemplateShouldNotEmptyWithExistingSystemValue()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$RestrictedSystemPropertiesAndEnvVars" time="0.014"/>
+  <testcase name="rendersPermittedSystemProperty()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$RestrictedSystemPropertiesAndEnvVars" time="0.011"/>
+  <testcase name="refusesToRenderForbiddenSystemProperty()" classname="com.github.tomakehurst.wiremock.ResponseTemplatingAcceptanceTest$RestrictedSystemPropertiesAndEnvVars" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

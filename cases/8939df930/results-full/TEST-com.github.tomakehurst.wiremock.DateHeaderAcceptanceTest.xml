@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.DateHeaderAcceptanceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:57.962Z" hostname="localhost" time="0.178">
+  <properties/>
+  <testcase name="returnsOnlyStubbedDateHeader()" classname="com.github.tomakehurst.wiremock.DateHeaderAcceptanceTest" time="0.091"/>
+  <testcase name="returnsNoDateHeaderIfNotStubbed()" classname="com.github.tomakehurst.wiremock.DateHeaderAcceptanceTest" time="0.013"/>
+  <system-out><![CDATA[Configuring WireMockServer with root directory: C:\dev\my\naya-final-project\triage-agent\cases\_worktrees\8939df930\build\resources\test\empty
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WireMockServerTests" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:37.865Z" hostname="localhost" time="0.426">
+  <properties/>
+  <testcase name="buildsBaseHttpsUrl()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.062"/>
+  <testcase name="returnsOptionsWhenCallingGetOptions()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.038"/>
+  <testcase name="buildsQualifiedHttpsUrlFromPath()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.053"/>
+  <testcase name="buildsBaseHttpUrl()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.048"/>
+  <testcase name="buildsQualifiedHttpUrlFromPath()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.05"/>
+  <testcase name="instantiationWithEmptyFileSource()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.064"/>
+  <testcase name="addFilenameTemplateAsOptionAndValidFormat()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.045"/>
+  <testcase name="serverCanBeStartedFluently()" classname="com.github.tomakehurst.wiremock.WireMockServerTests" time="0.065"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

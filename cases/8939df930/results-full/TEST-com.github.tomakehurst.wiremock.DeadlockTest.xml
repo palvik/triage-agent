@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.DeadlockTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:00.180Z" hostname="localhost" time="0.609">
+  <properties/>
+  <testcase name="test1Timeout()" classname="com.github.tomakehurst.wiremock.DeadlockTest" time="0.52"/>
+  <testcase name="test2GetContent()" classname="com.github.tomakehurst.wiremock.DeadlockTest" time="0.013"/>
+  <system-out><![CDATA[test timeout start
+downloadContentAndMeasure urlDir=/timeoutdownloaded at ms 0test timeout end
+test content start
+test content stub
+downloadContentAndMeasure urlDir=/contentdownloaded at ms 0test content end
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

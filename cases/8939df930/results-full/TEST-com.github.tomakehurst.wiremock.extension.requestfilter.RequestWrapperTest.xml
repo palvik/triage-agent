@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:47.924Z" hostname="localhost" time="0.025">
+  <properties/>
+  <testcase name="transformsSpecifiedHeaders()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.004"/>
+  <testcase name="transformsTheUrl()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <testcase name="removesSpecifiedHeaders()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <testcase name="transformsSpecifiedCookies()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.002"/>
+  <testcase name="removesSpecifiedCookies()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.0"/>
+  <testcase name="transformsAStringBody()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.002"/>
+  <testcase name="transformsMultiparts()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.003"/>
+  <testcase name="transformsAUrlWithNoPath()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <testcase name="transformsABinaryBody()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.002"/>
+  <testcase name="containsHeaderChecksAreCaseInsensitive()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <testcase name="addsSpecifiedHeaders()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <testcase name="addsSpecifiedCookies()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <testcase name="changesTheRequestMethod()" classname="com.github.tomakehurst.wiremock.extension.requestfilter.RequestWrapperTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

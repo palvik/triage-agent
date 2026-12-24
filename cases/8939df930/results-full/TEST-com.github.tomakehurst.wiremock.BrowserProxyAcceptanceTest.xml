@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:35:56.579Z" hostname="localhost" time="1.991">
+  <properties/>
+  <testcase name="canProxyHttp()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" time="0.835"/>
+  <testcase name="returnNotConfiguredResponseOnPassThroughDisabled()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" time="0.111"/>
+  <testcase name="returnStubbedResponseOnPassThroughDisabled()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" time="0.088"/>
+  <testcase name="disablingPassThroughDoesNotAffectReverseProxying()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" time="0.105"/>
+  <testcase name="passesQueryParameters()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" time="0.106"/>
+  <testcase name="returnStubbedResponseOnPassThroughEnabled()" classname="com.github.tomakehurst.wiremock.BrowserProxyAcceptanceTest" time="0.114"/>
+  <system-out><![CDATA[executing request to http://localhost:59525/whatever(http://localhost:59525) via http://localhost:8111
+executing request to http://localhost:59525/something(http://localhost:59525) via http://localhost:8111
+executing request to http://localhost:59525/whatever(http://localhost:59525) via http://localhost:8111
+executing request to http://localhost:59525/search?q=things&limit=10(http://localhost:59525) via http://localhost:8111
+executing request to http://localhost:59525/whatever(http://localhost:59525) via http://localhost:8111
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:35.546Z" hostname="localhost" time="0.095">
+  <properties/>
+  <testcase name="get_single_stream()" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.003"/>
+  <testcase name="returns_file_path_when_backed_by_file_source()" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.001"/>
+  <testcase name="delete_file(Path)" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.021"/>
+  <testcase name="write_binary_file(Path)" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.014"/>
+  <testcase name="delete_all_files(Path)" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.027"/>
+  <testcase name="write_text_file(Path)" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.014"/>
+  <testcase name="list_all_files_returns_paths_relative_to_root_of_file_source()" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.006"/>
+  <testcase name="get_single_file_bytes()" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.004"/>
+  <testcase name="returns_empty_string_when_not_backed_by_file_source()" classname="com.github.tomakehurst.wiremock.store.files.BlobStoreFileSourceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

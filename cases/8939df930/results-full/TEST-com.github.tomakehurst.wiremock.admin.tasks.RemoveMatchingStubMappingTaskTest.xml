@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.admin.tasks.RemoveMatchingStubMappingTaskTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:24.684Z" hostname="localhost" time="0.004">
+  <properties/>
+  <testcase name="removesMultipleMappingsInASingleRequest()" classname="com.github.tomakehurst.wiremock.admin.tasks.RemoveMatchingStubMappingTaskTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

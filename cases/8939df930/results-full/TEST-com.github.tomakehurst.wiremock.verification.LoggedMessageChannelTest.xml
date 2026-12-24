@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:08.387Z" hostname="localhost" time="0.023">
+  <properties/>
+  <testcase name="fixedChannelRoundTripsViaJson()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.001"/>
+  <testcase name="serialisesRequestInitiatedChannel()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.003"/>
+  <testcase name="requestInitiatedChannelRoundTripsViaJson()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.002"/>
+  <testcase name="serialisesFixedChannel()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.002"/>
+  <testcase name="createFromFixedChannelProducesLoggedFixedChannel()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.001"/>
+  <testcase name="deserialisesFixedChannelFromJson()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.002"/>
+  <testcase name="fixedChannelTransformProducesUpdatedCopy()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.002"/>
+  <testcase name="deserialisesRequestInitiatedChannelFromJson()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.001"/>
+  <testcase name="requestInitiatedChannelTransformProducesUpdatedCopy()" classname="com.github.tomakehurst.wiremock.verification.LoggedMessageChannelTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

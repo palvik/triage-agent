@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.RegexValuePatternTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:34.115Z" hostname="localhost" time="0.003">
+  <properties/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.RegexValuePatternTest" time="0.0"/>
+  <testcase name="correctlySerialisesMatchesAsJson()" classname="com.github.tomakehurst.wiremock.matching.RegexValuePatternTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesMatchesFromJson()" classname="com.github.tomakehurst.wiremock.matching.RegexValuePatternTest" time="0.001"/>
+  <testcase name="noMatchWhenValueIsNull()" classname="com.github.tomakehurst.wiremock.matching.RegexValuePatternTest" time="0.0"/>
+  <system-out><![CDATA[{
+  "matches" : "something"
+}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.HttpHeadersTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:49.250Z" hostname="localhost" time="0.03">
+  <properties/>
+  <testcase name="toStringWhenHeadersEmpty()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.0"/>
+  <testcase name="correctlyDeserializesWithMultiValueHeader()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.002"/>
+  <testcase name="correctlyDeserializesWithSingleValueHeader()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="keyMatchingIsCaseInsensitive()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="headersCannotBeMutatedByBuilder()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="builderSetReplacesExistingHeaderValues()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.005"/>
+  <testcase name="correctlySerializesMultiValueHeader()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.002"/>
+  <testcase name="builderRemoveRemovesExistingHeaderValues()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.003"/>
+  <testcase name="returnsHeaderWhenPresent()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.0"/>
+  <testcase name="shouldEqualWhenIdentical()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.0"/>
+  <testcase name="createsCopy()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.002"/>
+  <testcase name="builderSetAllReplacesAllExistingHeaders()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="builderRemoveAllRemovesAllExistingHeaders()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="builderAddAllAddsToExistingHeaders()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.002"/>
+  <testcase name="toStringWhenHeadersPresent()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="builderAddAddsToExistingHeaderValues()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.002"/>
+  <testcase name="returnsAbsentHttpHeaderWhenHeaderNotPresent()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <testcase name="correctlySerializesSingleValueHeader()" classname="com.github.tomakehurst.wiremock.http.HttpHeadersTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

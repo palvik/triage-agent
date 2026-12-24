@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:06.369Z" hostname="localhost" time="0.021">
+  <properties/>
+  <testcase name="correctlyDeserialisesGreaterThanEqualFromJson()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.003"/>
+  <testcase name="succeedsForExactMatchOnGreaterThanInt()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="noMatchOnNullValue()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="succeedsForNoMatchEqualOnGreaterThanFloat()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="succeedsForExactMatchOnGreaterThanFloat()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="correctlySerialisesToJson()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.003"/>
+  <testcase name="correctlyDeserialisesGreaterThanEqualWithExtraZerosFromJson()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="noMatchOnStringValue()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.0"/>
+  <testcase name="correctlyDeserialisesGreaterThanEqualWithNumberFromJson()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="failsWhenDeserialisingGreaterThanEqualWithNonNumber()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.002"/>
+  <testcase name="succeedsForNoMatchEqualOnGreaterThanInt()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.001"/>
+  <testcase name="failsForNoMatchOnGreaterThanFloat()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.0"/>
+  <testcase name="failsForNoMatchOnGreaterThanInt()" classname="com.github.tomakehurst.wiremock.matching.GreaterThanEqualNumberPatternTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

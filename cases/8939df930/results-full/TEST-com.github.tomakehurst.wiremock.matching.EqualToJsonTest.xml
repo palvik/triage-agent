@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" tests="37" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:51.123Z" hostname="localhost" time="0.124">
+  <properties/>
+  <testcase name="returns0DistanceForExactMatchForSingleLevelObject()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.003"/>
+  <testcase name="doesNotMatchEmptyArraysWhenNotIgnoringExtraElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.012"/>
+  <testcase name="returnsExactMatchWhenObjectPropertyOrderDiffers()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesFromJsonStringWhenAdditionalParamsAbsent()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="doesNotBreakWhenComparingTopLevelArraysOfDifferentSizesWithCommonElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.019"/>
+  <testcase name="doesNotMatchEmptyObjectWhenIgnoringExtraArrayElementsAndNotIgnoringExtraElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="returnsNon0DistanceForPartialMatchForSingleLevelObject()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.003"/>
+  <testcase name="returnsLargeDistanceWhenActualDocIsAnEmptyArray()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="ignoresArrayOrderDifferenceWhenConfigured()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.009"/>
+  <testcase name="returnsLargeDistanceWhenExpectedDocIsAnEmptyObject()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="doesNotBreakWhenComparingNestedArraysOfDifferentSizes()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="ignoresExtraElementsWhenParameterIsPresentsWithoutIgnoreArrayOrder()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesFromJsonStringWhenAdditionalParamsPresent()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="returnsLargeDistanceWhenActualDocIsAnEmptyObject()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="doesNotMatchWhenValueIsEmptyString()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="correctlyDeserialisesFromJsonValueWhenAdditionalParamsPresent()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="returnsLargeDistanceForTotallyDifferentDocuments()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.003"/>
+  <testcase name="doesNotMatchEmptyArrayWhenIgnoringExtraArrayElementsAndNotIgnoringExtraElements()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.003"/>
+  <testcase name="returnsNoExactMatchForVerySimilarNestedDocs()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="supportsPlaceholders()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="treatsTwoTopLevelsArraysWithDifferingOrderAsSameWhenIgnoringOrder()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.003"/>
+  <testcase name="ignoresNestedArrayOrderDifferenceWhenConfigured()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="doesNotMatchWhenValueIsNotJson()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="correctlySerialisesToJsonWhenAdditionalParamsPresentAndConstructedWithString()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="correctlySerialisesToJsonWhenAdditionalParamsAbsent()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="returnsLargeDistanceWhenExpectedDocIsAnEmptyArray()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="returnsNonMatchWhenArrayOrderDiffers()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="correctlyDeserialisesFromJsonValueWhenAdditionalParamsAbsent()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="ignoresExtraObjectAttributesAndArrayOrderWhenConfigured()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <testcase name="supportsRegexPlaceholders()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="correctlySerialisesToJsonValueWhenAdditionalParamsPresentAndConstructedWithJsonValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="correctlySerialisesToJsonWhenAdditionalParamsAbsentAndConstructedWithJsonValue()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="doesNotMatchWhenValueIsNull()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="ignoresExtraObjectAttributesWhenConfigured()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.001"/>
+  <testcase name="subEventIsReturnedOnJsonParsingError()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.007"/>
+  <testcase name="returnsMediumDistanceWhenSubtreeIsMissingFromActual()" classname="com.github.tomakehurst.wiremock.matching.EqualToJsonTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

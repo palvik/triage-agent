@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:51.115Z" hostname="localhost" time="0.007">
+  <properties/>
+  <testcase name="serialisesCorrectly()" classname="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" time="0.001"/>
+  <testcase name="returns0WhenExactlyEqual()" classname="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" time="0.001"/>
+  <testcase name="returnsNonMatchWheActualIsNull()" classname="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" time="0.001"/>
+  <testcase name="deserializesCorrectly()" classname="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" time="0.001"/>
+  <testcase name="returns1ForNonMatch()" classname="com.github.tomakehurst.wiremock.matching.BinaryEqualToPatternPatternTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

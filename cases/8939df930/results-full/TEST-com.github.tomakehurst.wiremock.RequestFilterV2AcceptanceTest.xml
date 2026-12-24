@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:08.652Z" hostname="localhost" time="0.696">
+  <properties/>
+  <testcase name="v1FilterCanStillStopExecution()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.069"/>
+  <testcase name="filtersAreChained()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.063"/>
+  <testcase name="filterCanBeAppliedToStubsAndAdmin()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.084"/>
+  <testcase name="wrappedRequestsAreUsedWhenProxying()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.132"/>
+  <testcase name="filterCanStopWithResponse()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.072"/>
+  <testcase name="filterCanContinueWithModifiedRequest()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.079"/>
+  <testcase name="filterCanBeAppliedToAdmin()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.062"/>
+  <testcase name="filterCanBeAppliedToStubs()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.059"/>
+  <testcase name="stubRequestFilterCanAddSubEvents()" classname="com.github.tomakehurst.wiremock.RequestFilterV2AcceptanceTest" time="0.067"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

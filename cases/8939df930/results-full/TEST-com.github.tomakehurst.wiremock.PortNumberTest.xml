@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.PortNumberTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:10.982Z" hostname="localhost" time="0.351">
+  <properties/>
+  <testcase name="configuringPortZeroPicksArbitraryPort()" classname="com.github.tomakehurst.wiremock.PortNumberTest" time="0.078"/>
+  <testcase name="unstartedServerThrowsExceptionWhenAttemptingToRetrieveHttpsPort()" classname="com.github.tomakehurst.wiremock.PortNumberTest" time="0.042"/>
+  <testcase name="configuredPortIsReportedListeningPort()" classname="com.github.tomakehurst.wiremock.PortNumberTest" time="0.059"/>
+  <testcase name="serverWithoutHttpsThrowsExceptionWhenAttemptingToRetrieveHttpsPort()" classname="com.github.tomakehurst.wiremock.PortNumberTest" time="0.057"/>
+  <testcase name="unstartedServerThrowsExceptionWhenAttemptingToRetrievePort()" classname="com.github.tomakehurst.wiremock.PortNumberTest" time="0.041"/>
+  <testcase name="canRunOnAnotherPortThan8080()" classname="com.github.tomakehurst.wiremock.PortNumberTest" time="0.07"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

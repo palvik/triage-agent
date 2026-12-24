@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest$WebSocketIdleTimeoutTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:46.636Z" hostname="localhost" time="3.198">
+  <properties/>
+  <testcase name="websocketConnectionClosesAfterIdleTimeout()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest$WebSocketIdleTimeoutTest" time="1.601"/>
+  <testcase name="websocketConnectionStaysOpenWithActivity()" classname="com.github.tomakehurst.wiremock.WebsocketConnectionAcceptanceTest$WebSocketIdleTimeoutTest" time="1.593"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

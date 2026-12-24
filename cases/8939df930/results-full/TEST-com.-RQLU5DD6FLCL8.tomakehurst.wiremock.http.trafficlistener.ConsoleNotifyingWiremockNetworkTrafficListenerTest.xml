@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.http.trafficlistener.ConsoleNotifyingWiremockNetworkTrafficListenerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:03.379Z" hostname="localhost" time="0.026">
+  <properties/>
+  <testcase name="defaultConstructor_notifiesToSystemOutAndUsesUTF8Charset()" classname="com.github.tomakehurst.wiremock.http.trafficlistener.ConsoleNotifyingWiremockNetworkTrafficListenerTest" time="0.012"/>
+  <testcase name="charsetConstructor_notifiesToSystemOutAndUsesSpecifiedCharset()" classname="com.github.tomakehurst.wiremock.http.trafficlistener.ConsoleNotifyingWiremockNetworkTrafficListenerTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

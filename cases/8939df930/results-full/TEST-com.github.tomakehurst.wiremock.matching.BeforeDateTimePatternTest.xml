@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" tests="30" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:37:05.862Z" hostname="localhost" time="0.138">
+  <properties/>
+  <testcase name="matchesZonedRFC1123ActualDate()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.021"/>
+  <testcase name="truncatesActualDateToSpecifiedUnit()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.017"/>
+  <testcase name="matchesAgainstOffsetFromNow()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.003"/>
+  <testcase name="returnsAReasonableDistanceWhenNoMatchForLocalExpectedLocalActual()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.013"/>
+  <testcase name="returnsAReasonableDistanceWhenNoMatchForZonedExpectedZonedActual()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.003"/>
+  <testcase name="matchesZonedDoubleDigitDayAsctimeActualDate()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.008"/>
+  <testcase name="deserialisesOffsetWithSeparateAmountAndUnitAttributesFromJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="acceptsJavaZonedDateTimeAsExpected()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="objectsShouldBeEqualOnSameExpectedValue()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesLocalISO8601BeforeLocalLiteralDateTime()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesZonedISO8601BeforeLocalLiteralDateTime()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="acceptsJavaLocalDateTimeAsExpected()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesNonUTCZonedISO8601ActualDate()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="serialisesOffsetWithExpectedAndActualTruncationFormToJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.004"/>
+  <testcase name="truncatesExpectedDateToSpecifiedUnit()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="returnsAReasonableDistanceWhenNoMatchForLocalExpectedZonedActual()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="doesNotMatchWhenActualValueIsNull()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="deserialisesPositiveOffsetAndTruncateFormFromJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesAgainstNow()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="serialisesLiteralDateTimeAndFormatFormToJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.004"/>
+  <testcase name="deserialisesNegativeOffsetFormFromJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesZonedISO8601BeforeZonedLiteralDateTime()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="doesNotMatchWhenExpectedValueUnparseable()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.003"/>
+  <testcase name="deserialisesLiteralDateAndTimeWithFormatFromJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesZonedExpectedWithLocalActual()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="serialisesOffsetWithActualTruncationFormToJson()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.003"/>
+  <testcase name="matchesActualDateAccordingToSpecifiedFormat()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <testcase name="matchesZonedRFC1036ActualDate()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.009"/>
+  <testcase name="doesNotMatchWhenActualValueUnparseable()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.001"/>
+  <testcase name="matchesZonedSingleDigitDayAsctimeActualDate()" classname="com.github.tomakehurst.wiremock.matching.BeforeDateTimePatternTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

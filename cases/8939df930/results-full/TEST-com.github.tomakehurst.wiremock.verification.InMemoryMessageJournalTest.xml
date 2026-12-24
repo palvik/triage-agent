@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:59.905Z" hostname="localhost" time="0.358">
+  <properties/>
+  <testcase name="removeEventsMatchingRemovesMatchingEvents()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.006"/>
+  <testcase name="getAllMessageServeEventsReturnsAllEvents()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.0"/>
+  <testcase name="discardsOldEventsWhenJournalSizeIsLimited()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="waitForEventsReturnsImmediatelyIfEnoughEventsExist()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.002"/>
+  <testcase name="waitForEventsReturnsPartialIfTimeoutBeforeEnoughEvents()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.12"/>
+  <testcase name="getMessageServeEventByIdReturnsCorrectEvent()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="removeEventRemovesSpecificEvent()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="receivedEventHasCorrectEventType()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="unmatchedEventHasNoStubMapping()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.002"/>
+  <testcase name="matchedEventContainsStubMapping()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="resettingTheJournalClearsAllEntries()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="waitForEventReturnsEmptyIfNoMatchAndTimeout()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.106"/>
+  <testcase name="waitForEventReturnsImmediatelyIfEventExists()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.001"/>
+  <testcase name="sentEventHasCorrectEventType()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.0"/>
+  <testcase name="returnsAllLoggedEventsWhenNoJournalSizeLimit()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.0"/>
+  <testcase name="getEventsMatchingReturnsMatchingEvents()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.002"/>
+  <testcase name="waitForEventWaitsForNewEvent()" classname="com.github.tomakehurst.wiremock.verification.InMemoryMessageJournalTest" time="0.105"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-24T11:36:24.688Z" hostname="localhost" time="0.005">
+  <properties/>
+  <testcase name="shouldMatchEqualToCorrectly()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.001"/>
+  <testcase name="shouldMatchGreaterThanCorrectly()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <testcase name="shouldMatchLessThanOrEqualCorrectly()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <testcase name="shouldCorrectlyObtainFriendlyNameForLessThanMode()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <testcase name="shouldCorrectlyObtainFriendlyNameForGreaterThanOrEqualMode()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.001"/>
+  <testcase name="shouldCorrectlyObtainFriendlyNameForEqualMode()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <testcase name="shouldCorrectlyObtainFriendlyNameForLessThanOrEqualMode()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.001"/>
+  <testcase name="shouldMatchLessThanCorrectly()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <testcase name="shouldCorrectlyObtainFriendlyNameForGreaterThanMode()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <testcase name="shouldMatchGreaterThanOrEqualCorrectly()" classname="com.github.tomakehurst.wiremock.client.CountMatchingStrategyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

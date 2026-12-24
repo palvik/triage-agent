@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.github.tomakehurst.wiremock.jetty.archunit.UnusedCodeTest" tests="3" skipped="1" failures="0" errors="0" timestamp="2026-12-24T11:35:41.153Z" hostname="localhost" time="11.507">
+  <properties/>
+  <testcase name="classesShouldNotBeUnused" classname="com.github.tomakehurst.wiremock.jetty.archunit.UnusedCodeTest" time="11.409"/>
+  <testcase name="methodsShouldNotBeUnused" classname="com.github.tomakehurst.wiremock.jetty.archunit.UnusedCodeTest" time="0.002">
+    <skipped/>
+  </testcase>
+  <testcase name="nonPublicMethodsShouldNotBeUnusedFrozen" classname="com.github.tomakehurst.wiremock.jetty.archunit.UnusedCodeTest" time="0.083"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
