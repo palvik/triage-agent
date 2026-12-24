@@ -104,4 +104,4 @@ LLM: OpenAI `gpt-6-luna` (решено 23.12; до этого `gpt-4.1-mini`, е
   by hand, not a real nightly run, not in git): Allure report -> `python -m triage.run out/nightly --jira` (8 groups, 6 drafts, 40-45 s)
   -> approve 5, reject the 4th (`Parameters.one`, the same mistake as the 3rd) -> 5 bugs for 5 causes -> `cases/8939df930 --jira`
   -> comment. No Allure report with the agent's analysis in the demo (Pavel: it repeats the Jira bug). Before each rehearsal:
-  `python tools/jira_cleanup.py --close`. The earlier version is `final.pptx` + `demo-script.md`.
+  `python tools/jira_cleanup.py --close`. It is the only deck kept (Pavel, 24.12); `demo-script.md` is the older demo plan.
