@@ -97,8 +97,11 @@ LLM: OpenAI `gpt-6-luna` (решено 23.12; до этого `gpt-4.1-mini`, е
 
 ## Final presentation (24.12)
 
-- **Final deck and demo script (24.12):** `docs/Test Failure Triage Agent - final.pptx` (slides 1-9 main, 10-17 backup, speaker notes
-  with timing) and `docs/demo-script.md` (Russian: preparation, commands, fallbacks, likely questions). Demo: `268453e46` ->
-  Approve -> bug in AUT -> same run again -> comment; `8939df930` -> comment in PROD-2; Allure. Before each rehearsal close the
-  AUT issue: `python tools/jira_cleanup.py --close --label triage-group-d7e2842f`. Saved outputs and Allure reports:
-  `triage-agent/out/demo-backup/` (not in git).
+- **Final deck and demo script (24.12, new version in the afternoon):** `docs/Test Failure Triage Agent - final (demo last).pptx`
+  (Alon's order: problem, architecture and lessons, demo last; slides 1-9 main, 10-17 backup, speaker notes with timing),
+  `docs/presentation-script.md` (preparation, commands, fallbacks, questions) and `docs/speech-ru.txt` (teleprompter text, Russian).
+  Demo: one combined run `triage-agent/out/nightly` (all 5 golden cases: 194 tests, 10 failed, one diff with five changes; put together
+  by hand, not a real nightly run, not in git): Allure report -> `python -m triage.run out/nightly --jira` (8 groups, 6 drafts, 40-45 s)
+  -> approve 5, reject the 4th (`Parameters.one`, the same mistake as the 3rd) -> 5 bugs for 5 causes -> `cases/8939df930 --jira`
+  -> comment. No Allure report with the agent's analysis in the demo (Pavel: it repeats the Jira bug). Before each rehearsal:
+  `python tools/jira_cleanup.py --close`. The earlier version is `final.pptx` + `demo-script.md`.

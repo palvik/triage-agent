@@ -152,7 +152,7 @@ tools/             make_product_case.py (golden cases), jira_cleanup.py, exec_re
 playground/        fixed vs. buggy WireMock jars and repro scripts
 tests/             pytest
 eval/runs/         evaluation results (JSON)
-docs/              project brief (Russian), course map, consultation deck
+docs/              project brief, course map, decks, demo script and speech (Russian)
 ```
 
 ## Getting started
